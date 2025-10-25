@@ -1,0 +1,1719 @@
+[2025-10-24 12:36:27 +0000] [33975] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 12:36:27 +0000] [33975] [INFO] Listening at: http://127.0.0.1:8000 (33975)
+[2025-10-24 12:36:27 +0000] [33975] [INFO] Using worker: sync
+[2025-10-24 12:36:27 +0000] [34005] [INFO] Booting worker with pid: 34005
+[2025-10-24 12:36:28 +0000] [34006] [INFO] Booting worker with pid: 34006
+[2025-10-24 12:36:28 +0000] [34007] [INFO] Booting worker with pid: 34007
+[2025-10-24 12:36:28 +0000] [34016] [INFO] Booting worker with pid: 34016
+[2025-10-24 12:36:28 +0000] [34017] [INFO] Booting worker with pid: 34017
+[2025-10-24 12:36:28 +0000] [34018] [INFO] Booting worker with pid: 34018
+[2025-10-24 12:36:28 +0000] [34019] [INFO] Booting worker with pid: 34019
+[2025-10-24 12:36:28 +0000] [34020] [INFO] Booting worker with pid: 34020
+[2025-10-24 12:36:28 +0000] [34021] [INFO] Booting worker with pid: 34021
+[2025-10-24 12:36:28 +0000] [34022] [INFO] Booting worker with pid: 34022
+[2025-10-24 12:36:28 +0000] [34023] [INFO] Booting worker with pid: 34023
+[2025-10-24 12:36:28 +0000] [34024] [INFO] Booting worker with pid: 34024
+[2025-10-24 12:36:28 +0000] [34025] [INFO] Booting worker with pid: 34025
+[2025-10-24 12:36:28 +0000] [34026] [INFO] Booting worker with pid: 34026
+[2025-10-24 12:36:28 +0000] [34027] [INFO] Booting worker with pid: 34027
+[2025-10-24 12:36:28 +0000] [34031] [INFO] Booting worker with pid: 34031
+[2025-10-24 12:36:28 +0000] [34032] [INFO] Booting worker with pid: 34032
+[2025-10-24 12:38:01 +0000] [33975] [INFO] Handling signal: term
+[2025-10-24 12:38:01 +0000] [34007] [INFO] Worker exiting (pid: 34007)
+[2025-10-24 12:38:01 +0000] [34006] [INFO] Worker exiting (pid: 34006)
+[2025-10-24 12:38:01 +0000] [34016] [INFO] Worker exiting (pid: 34016)
+[2025-10-24 12:38:01 +0000] [34005] [INFO] Worker exiting (pid: 34005)
+[2025-10-24 12:38:01 +0000] [34019] [INFO] Worker exiting (pid: 34019)
+[2025-10-24 12:38:01 +0000] [34017] [INFO] Worker exiting (pid: 34017)
+[2025-10-24 12:38:01 +0000] [34018] [INFO] Worker exiting (pid: 34018)
+[2025-10-24 12:38:01 +0000] [34020] [INFO] Worker exiting (pid: 34020)
+[2025-10-24 12:38:01 +0000] [34027] [INFO] Worker exiting (pid: 34027)
+[2025-10-24 12:38:01 +0000] [34023] [INFO] Worker exiting (pid: 34023)
+[2025-10-24 12:38:01 +0000] [34022] [INFO] Worker exiting (pid: 34022)
+[2025-10-24 12:38:01 +0000] [34021] [INFO] Worker exiting (pid: 34021)
+[2025-10-24 12:38:01 +0000] [34024] [INFO] Worker exiting (pid: 34024)
+[2025-10-24 12:38:01 +0000] [34025] [INFO] Worker exiting (pid: 34025)
+[2025-10-24 12:38:01 +0000] [34026] [INFO] Worker exiting (pid: 34026)
+[2025-10-24 12:38:01 +0000] [34032] [INFO] Worker exiting (pid: 34032)
+[2025-10-24 12:38:01 +0000] [34031] [INFO] Worker exiting (pid: 34031)
+[2025-10-24 12:38:01 +0000] [33975] [INFO] Shutting down: Master
+[2025-10-24 12:38:03 +0000] [34657] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 12:38:03 +0000] [34657] [INFO] Listening at: http://127.0.0.1:8000 (34657)
+[2025-10-24 12:38:03 +0000] [34657] [INFO] Using worker: sync
+[2025-10-24 12:38:03 +0000] [34678] [INFO] Booting worker with pid: 34678
+[2025-10-24 12:38:03 +0000] [34679] [INFO] Booting worker with pid: 34679
+[2025-10-24 12:38:03 +0000] [34680] [INFO] Booting worker with pid: 34680
+[2025-10-24 12:38:03 +0000] [34681] [INFO] Booting worker with pid: 34681
+[2025-10-24 12:38:03 +0000] [34682] [INFO] Booting worker with pid: 34682
+[2025-10-24 12:38:03 +0000] [34683] [INFO] Booting worker with pid: 34683
+[2025-10-24 12:38:04 +0000] [34684] [INFO] Booting worker with pid: 34684
+[2025-10-24 12:38:04 +0000] [34688] [INFO] Booting worker with pid: 34688
+[2025-10-24 12:38:04 +0000] [34690] [INFO] Booting worker with pid: 34690
+[2025-10-24 12:38:04 +0000] [34698] [INFO] Booting worker with pid: 34698
+[2025-10-24 12:38:04 +0000] [34699] [INFO] Booting worker with pid: 34699
+[2025-10-24 12:38:04 +0000] [34700] [INFO] Booting worker with pid: 34700
+[2025-10-24 12:38:04 +0000] [34701] [INFO] Booting worker with pid: 34701
+[2025-10-24 12:38:04 +0000] [34702] [INFO] Booting worker with pid: 34702
+[2025-10-24 12:38:04 +0000] [34703] [INFO] Booting worker with pid: 34703
+[2025-10-24 12:38:04 +0000] [34707] [INFO] Booting worker with pid: 34707
+[2025-10-24 12:38:04 +0000] [34708] [INFO] Booting worker with pid: 34708
+[2025-10-24 12:38:22 +0000] [34657] [INFO] Handling signal: term
+[2025-10-24 12:38:22 +0000] [34678] [INFO] Worker exiting (pid: 34678)
+[2025-10-24 12:38:22 +0000] [34680] [INFO] Worker exiting (pid: 34680)
+[2025-10-24 12:38:22 +0000] [34679] [INFO] Worker exiting (pid: 34679)
+[2025-10-24 12:38:22 +0000] [34681] [INFO] Worker exiting (pid: 34681)
+[2025-10-24 12:38:22 +0000] [34682] [INFO] Worker exiting (pid: 34682)
+[2025-10-24 12:38:22 +0000] [34707] [INFO] Worker exiting (pid: 34707)
+[2025-10-24 12:38:22 +0000] [34683] [INFO] Worker exiting (pid: 34683)
+[2025-10-24 12:38:22 +0000] [34684] [INFO] Worker exiting (pid: 34684)
+[2025-10-24 12:38:22 +0000] [34703] [INFO] Worker exiting (pid: 34703)
+[2025-10-24 12:38:22 +0000] [34708] [INFO] Worker exiting (pid: 34708)
+[2025-10-24 12:38:22 +0000] [34688] [INFO] Worker exiting (pid: 34688)
+[2025-10-24 12:38:22 +0000] [34698] [INFO] Worker exiting (pid: 34698)
+[2025-10-24 12:38:22 +0000] [34690] [INFO] Worker exiting (pid: 34690)
+[2025-10-24 12:38:22 +0000] [34699] [INFO] Worker exiting (pid: 34699)
+[2025-10-24 12:38:22 +0000] [34701] [INFO] Worker exiting (pid: 34701)
+[2025-10-24 12:38:22 +0000] [34700] [INFO] Worker exiting (pid: 34700)
+[2025-10-24 12:38:22 +0000] [34702] [INFO] Worker exiting (pid: 34702)
+[2025-10-24 12:38:22 +0000] [34657] [INFO] Shutting down: Master
+[2025-10-24 12:38:23 +0000] [34824] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 12:38:23 +0000] [34824] [INFO] Listening at: http://127.0.0.1:8000 (34824)
+[2025-10-24 12:38:23 +0000] [34824] [INFO] Using worker: sync
+[2025-10-24 12:38:23 +0000] [34834] [INFO] Booting worker with pid: 34834
+[2025-10-24 12:38:23 +0000] [34835] [INFO] Booting worker with pid: 34835
+[2025-10-24 12:38:23 +0000] [34840] [INFO] Booting worker with pid: 34840
+[2025-10-24 12:38:23 +0000] [34841] [INFO] Booting worker with pid: 34841
+[2025-10-24 12:38:23 +0000] [34842] [INFO] Booting worker with pid: 34842
+[2025-10-24 12:38:24 +0000] [34845] [INFO] Booting worker with pid: 34845
+[2025-10-24 12:38:24 +0000] [34855] [INFO] Booting worker with pid: 34855
+[2025-10-24 12:38:24 +0000] [34856] [INFO] Booting worker with pid: 34856
+[2025-10-24 12:38:24 +0000] [34860] [INFO] Booting worker with pid: 34860
+[2025-10-24 12:38:24 +0000] [34862] [INFO] Booting worker with pid: 34862
+[2025-10-24 12:38:24 +0000] [34865] [INFO] Booting worker with pid: 34865
+[2025-10-24 12:38:24 +0000] [34869] [INFO] Booting worker with pid: 34869
+[2025-10-24 12:38:24 +0000] [34870] [INFO] Booting worker with pid: 34870
+[2025-10-24 12:38:24 +0000] [34874] [INFO] Booting worker with pid: 34874
+[2025-10-24 12:38:24 +0000] [34875] [INFO] Booting worker with pid: 34875
+[2025-10-24 12:38:24 +0000] [34876] [INFO] Booting worker with pid: 34876
+[2025-10-24 12:38:24 +0000] [34883] [INFO] Booting worker with pid: 34883
+[2025-10-24 12:40:36 +0000] [34824] [INFO] Handling signal: term
+[2025-10-24 12:40:36 +0000] [34842] [INFO] Worker exiting (pid: 34842)
+[2025-10-24 12:40:36 +0000] [34841] [INFO] Worker exiting (pid: 34841)
+[2025-10-24 12:40:36 +0000] [34840] [INFO] Worker exiting (pid: 34840)
+[2025-10-24 12:40:36 +0000] [34834] [INFO] Worker exiting (pid: 34834)
+[2025-10-24 12:40:36 +0000] [34855] [INFO] Worker exiting (pid: 34855)
+[2025-10-24 12:40:36 +0000] [34835] [INFO] Worker exiting (pid: 34835)
+[2025-10-24 12:40:36 +0000] [34845] [INFO] Worker exiting (pid: 34845)
+[2025-10-24 12:40:36 +0000] [34865] [INFO] Worker exiting (pid: 34865)
+[2025-10-24 12:40:36 +0000] [34860] [INFO] Worker exiting (pid: 34860)
+[2025-10-24 12:40:36 +0000] [34856] [INFO] Worker exiting (pid: 34856)
+[2025-10-24 12:40:36 +0000] [34875] [INFO] Worker exiting (pid: 34875)
+[2025-10-24 12:40:36 +0000] [34869] [INFO] Worker exiting (pid: 34869)
+[2025-10-24 12:40:36 +0000] [34870] [INFO] Worker exiting (pid: 34870)
+[2025-10-24 12:40:36 +0000] [34862] [INFO] Worker exiting (pid: 34862)
+[2025-10-24 12:40:36 +0000] [34883] [INFO] Worker exiting (pid: 34883)
+[2025-10-24 12:40:36 +0000] [34874] [INFO] Worker exiting (pid: 34874)
+[2025-10-24 12:40:36 +0000] [34876] [INFO] Worker exiting (pid: 34876)
+[2025-10-24 12:40:37 +0000] [34824] [INFO] Shutting down: Master
+[2025-10-24 12:40:39 +0000] [35539] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 12:40:39 +0000] [35539] [INFO] Listening at: http://127.0.0.1:8000 (35539)
+[2025-10-24 12:40:39 +0000] [35539] [INFO] Using worker: sync
+[2025-10-24 12:40:39 +0000] [35558] [INFO] Booting worker with pid: 35558
+[2025-10-24 12:40:39 +0000] [35562] [INFO] Booting worker with pid: 35562
+[2025-10-24 12:40:39 +0000] [35563] [INFO] Booting worker with pid: 35563
+[2025-10-24 12:40:39 +0000] [35564] [INFO] Booting worker with pid: 35564
+[2025-10-24 12:40:39 +0000] [35565] [INFO] Booting worker with pid: 35565
+[2025-10-24 12:40:39 +0000] [35566] [INFO] Booting worker with pid: 35566
+[2025-10-24 12:40:39 +0000] [35570] [INFO] Booting worker with pid: 35570
+[2025-10-24 12:40:39 +0000] [35571] [INFO] Booting worker with pid: 35571
+[2025-10-24 12:40:39 +0000] [35572] [INFO] Booting worker with pid: 35572
+[2025-10-24 12:40:39 +0000] [35579] [INFO] Booting worker with pid: 35579
+[2025-10-24 12:40:40 +0000] [35580] [INFO] Booting worker with pid: 35580
+[2025-10-24 12:40:40 +0000] [35581] [INFO] Booting worker with pid: 35581
+[2025-10-24 12:40:40 +0000] [35582] [INFO] Booting worker with pid: 35582
+[2025-10-24 12:40:40 +0000] [35583] [INFO] Booting worker with pid: 35583
+[2025-10-24 12:40:40 +0000] [35584] [INFO] Booting worker with pid: 35584
+[2025-10-24 12:40:40 +0000] [35585] [INFO] Booting worker with pid: 35585
+[2025-10-24 12:40:40 +0000] [35586] [INFO] Booting worker with pid: 35586
+[2025-10-24 12:41:40 +0000] [35539] [INFO] Handling signal: term
+[2025-10-24 12:41:40 +0000] [35570] [INFO] Worker exiting (pid: 35570)
+[2025-10-24 12:41:40 +0000] [35565] [INFO] Worker exiting (pid: 35565)
+[2025-10-24 12:41:40 +0000] [35564] [INFO] Worker exiting (pid: 35564)
+[2025-10-24 12:41:40 +0000] [35566] [INFO] Worker exiting (pid: 35566)
+[2025-10-24 12:41:40 +0000] [35563] [INFO] Worker exiting (pid: 35563)
+[2025-10-24 12:41:40 +0000] [35562] [INFO] Worker exiting (pid: 35562)
+[2025-10-24 12:41:40 +0000] [35558] [INFO] Worker exiting (pid: 35558)
+[2025-10-24 12:41:40 +0000] [35585] [INFO] Worker exiting (pid: 35585)
+[2025-10-24 12:41:40 +0000] [35582] [INFO] Worker exiting (pid: 35582)
+[2025-10-24 12:41:40 +0000] [35571] [INFO] Worker exiting (pid: 35571)
+[2025-10-24 12:41:40 +0000] [35584] [INFO] Worker exiting (pid: 35584)
+[2025-10-24 12:41:40 +0000] [35572] [INFO] Worker exiting (pid: 35572)
+[2025-10-24 12:41:40 +0000] [35581] [INFO] Worker exiting (pid: 35581)
+[2025-10-24 12:41:40 +0000] [35579] [INFO] Worker exiting (pid: 35579)
+[2025-10-24 12:41:40 +0000] [35580] [INFO] Worker exiting (pid: 35580)
+[2025-10-24 12:41:40 +0000] [35583] [INFO] Worker exiting (pid: 35583)
+[2025-10-24 12:41:40 +0000] [35586] [INFO] Worker exiting (pid: 35586)
+[2025-10-24 12:41:40 +0000] [35539] [INFO] Shutting down: Master
+[2025-10-24 12:41:44 +0000] [35992] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 12:41:44 +0000] [35992] [INFO] Listening at: http://127.0.0.1:8000 (35992)
+[2025-10-24 12:41:44 +0000] [35992] [INFO] Using worker: sync
+[2025-10-24 12:41:44 +0000] [36012] [INFO] Booting worker with pid: 36012
+[2025-10-24 12:41:44 +0000] [36013] [INFO] Booting worker with pid: 36013
+[2025-10-24 12:41:44 +0000] [36014] [INFO] Booting worker with pid: 36014
+[2025-10-24 12:41:44 +0000] [36021] [INFO] Booting worker with pid: 36021
+[2025-10-24 12:41:45 +0000] [36022] [INFO] Booting worker with pid: 36022
+[2025-10-24 12:41:45 +0000] [36024] [INFO] Booting worker with pid: 36024
+[2025-10-24 12:41:45 +0000] [36033] [INFO] Booting worker with pid: 36033
+[2025-10-24 12:41:45 +0000] [36034] [INFO] Booting worker with pid: 36034
+[2025-10-24 12:41:45 +0000] [36035] [INFO] Booting worker with pid: 36035
+[2025-10-24 12:41:45 +0000] [36036] [INFO] Booting worker with pid: 36036
+[2025-10-24 12:41:45 +0000] [36037] [INFO] Booting worker with pid: 36037
+[2025-10-24 12:41:45 +0000] [36038] [INFO] Booting worker with pid: 36038
+[2025-10-24 12:41:45 +0000] [36039] [INFO] Booting worker with pid: 36039
+[2025-10-24 12:41:45 +0000] [36040] [INFO] Booting worker with pid: 36040
+[2025-10-24 12:41:45 +0000] [36041] [INFO] Booting worker with pid: 36041
+[2025-10-24 12:41:45 +0000] [36042] [INFO] Booting worker with pid: 36042
+[2025-10-24 12:41:45 +0000] [36054] [INFO] Booting worker with pid: 36054
+[2025-10-24 12:56:06 +0000] [35992] [INFO] Handling signal: term
+[2025-10-24 12:56:06 +0000] [36024] [INFO] Worker exiting (pid: 36024)
+[2025-10-24 12:56:06 +0000] [36012] [INFO] Worker exiting (pid: 36012)
+[2025-10-24 12:56:06 +0000] [36039] [INFO] Worker exiting (pid: 36039)
+[2025-10-24 12:56:06 +0000] [36013] [INFO] Worker exiting (pid: 36013)
+[2025-10-24 12:56:06 +0000] [36022] [INFO] Worker exiting (pid: 36022)
+[2025-10-24 12:56:06 +0000] [36038] [INFO] Worker exiting (pid: 36038)
+[2025-10-24 12:56:06 +0000] [36033] [INFO] Worker exiting (pid: 36033)
+[2025-10-24 12:56:06 +0000] [36021] [INFO] Worker exiting (pid: 36021)
+[2025-10-24 12:56:06 +0000] [36042] [INFO] Worker exiting (pid: 36042)
+[2025-10-24 12:56:06 +0000] [36036] [INFO] Worker exiting (pid: 36036)
+[2025-10-24 12:56:06 +0000] [36054] [INFO] Worker exiting (pid: 36054)
+[2025-10-24 12:56:06 +0000] [36035] [INFO] Worker exiting (pid: 36035)
+[2025-10-24 12:56:06 +0000] [36014] [INFO] Worker exiting (pid: 36014)
+[2025-10-24 12:56:06 +0000] [36034] [INFO] Worker exiting (pid: 36034)
+[2025-10-24 12:56:06 +0000] [36037] [INFO] Worker exiting (pid: 36037)
+[2025-10-24 12:56:06 +0000] [36040] [INFO] Worker exiting (pid: 36040)
+[2025-10-24 12:56:06 +0000] [36041] [INFO] Worker exiting (pid: 36041)
+[2025-10-24 12:56:07 +0000] [35992] [INFO] Shutting down: Master
+[2025-10-24 12:56:09 +0000] [40126] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 12:56:09 +0000] [40126] [INFO] Listening at: http://127.0.0.1:8000 (40126)
+[2025-10-24 12:56:09 +0000] [40126] [INFO] Using worker: sync
+[2025-10-24 12:56:09 +0000] [40168] [INFO] Booting worker with pid: 40168
+[2025-10-24 12:56:09 +0000] [40170] [INFO] Booting worker with pid: 40170
+[2025-10-24 12:56:09 +0000] [40171] [INFO] Booting worker with pid: 40171
+[2025-10-24 12:56:09 +0000] [40172] [INFO] Booting worker with pid: 40172
+[2025-10-24 12:56:09 +0000] [40173] [INFO] Booting worker with pid: 40173
+[2025-10-24 12:56:09 +0000] [40174] [INFO] Booting worker with pid: 40174
+[2025-10-24 12:56:09 +0000] [40175] [INFO] Booting worker with pid: 40175
+[2025-10-24 12:56:09 +0000] [40176] [INFO] Booting worker with pid: 40176
+[2025-10-24 12:56:09 +0000] [40177] [INFO] Booting worker with pid: 40177
+[2025-10-24 12:56:10 +0000] [40178] [INFO] Booting worker with pid: 40178
+[2025-10-24 12:56:10 +0000] [40179] [INFO] Booting worker with pid: 40179
+[2025-10-24 12:56:10 +0000] [40180] [INFO] Booting worker with pid: 40180
+[2025-10-24 12:56:10 +0000] [40181] [INFO] Booting worker with pid: 40181
+[2025-10-24 12:56:10 +0000] [40182] [INFO] Booting worker with pid: 40182
+[2025-10-24 12:56:10 +0000] [40183] [INFO] Booting worker with pid: 40183
+[2025-10-24 12:56:10 +0000] [40184] [INFO] Booting worker with pid: 40184
+[2025-10-24 12:56:10 +0000] [40185] [INFO] Booting worker with pid: 40185
+[2025-10-24 12:56:47 +0000] [40170] [ERROR] Error handling request /
+Traceback (most recent call last):
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/app.py", line 100, in application
+    init_request(request)
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/app.py", line 173, in init_request
+    frappe.init(site=site, sites_path=_sites_path, force=True)
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/__init__.py", line 258, in init
+    setup_module_map(include_all_apps=not (frappe.request or frappe.job or frappe.flags.in_migrate))
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/__init__.py", line 1666, in setup_module_map
+    apps = get_installed_apps(_ensure_on_bench=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/utils/caching.py", line 47, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/__init__.py", line 1553, in get_installed_apps
+    installed = json.loads(db.get_global("installed_apps") or "[]")
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/database/database.py", line 1133, in get_global
+    return self.get_default(key, user)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/database/database.py", line 1137, in get_default
+    d = self.get_defaults(key, parent)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/database/database.py", line 1153, in get_defaults
+    defaults = frappe.defaults.get_defaults_for(parent)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/defaults.py", line 244, in get_defaults_for
+    .run(as_dict=True)
+     ^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/query_builder/utils.py", line 87, in execute_query
+    result = frappe.db.sql(query, params, *args, **kwargs)  # nosemgrep
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/database/database.py", line 207, in sql
+    self.connect()
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/database/database.py", line 112, in connect
+    self._conn: MariadbConnection | PostgresConnection = self.get_connection()
+                                                         ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/database/mariadb/database.py", line 108, in get_connection
+    conn = self._get_connection()
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/database/mariadb/database.py", line 114, in _get_connection
+    return self.create_connection()
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/database/mariadb/database.py", line 117, in create_connection
+    return pymysql.connect(**self.get_connection_settings())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/env/lib/python3.12/site-packages/pymysql/connections.py", line 361, in __init__
+    self.connect()
+  File "/home/shubham/frappe-bench/env/lib/python3.12/site-packages/pymysql/connections.py", line 669, in connect
+    self._request_authentication()
+  File "/home/shubham/frappe-bench/env/lib/python3.12/site-packages/pymysql/connections.py", line 957, in _request_authentication
+    auth_packet = self._read_packet()
+                  ^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/env/lib/python3.12/site-packages/pymysql/connections.py", line 775, in _read_packet
+    packet.raise_for_error()
+  File "/home/shubham/frappe-bench/env/lib/python3.12/site-packages/pymysql/protocol.py", line 219, in raise_for_error
+    err.raise_mysql_exception(self._data)
+  File "/home/shubham/frappe-bench/env/lib/python3.12/site-packages/pymysql/err.py", line 150, in raise_mysql_exception
+    raise errorclass(errno, errval)
+pymysql.err.OperationalError: (1698, "Access denied for user '_a3143c890a806087'@'localhost'")
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/shubham/frappe-bench/env/lib/python3.12/site-packages/gunicorn/workers/sync.py", line 134, in handle
+    self.handle_request(listener, req, client, addr)
+  File "/home/shubham/frappe-bench/env/lib/python3.12/site-packages/gunicorn/workers/sync.py", line 177, in handle_request
+    respiter = self.wsgi(environ, resp.start_response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/app.py", line 80, in application
+    app(environ, start_response),
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/env/lib/python3.12/site-packages/werkzeug/wrappers/request.py", line 190, in application
+    resp = f(*args[:-2] + (request,))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/app.py", line 133, in application
+    response = handle_exception(e)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/permissions.py", line 883, in wrapper
+    return fn(e, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/app.py", line 322, in handle_exception
+    allow_traceback = frappe.get_system_settings("allow_error_traceback") if frappe.db else False
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/__init__.py", line 2355, in get_system_settings
+    local.system_settings = system_settings = get_cached_doc("System Settings")
+                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/__init__.py", line 1182, in get_cached_doc
+    doc = get_doc(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/__init__.py", line 1308, in get_doc
+    return frappe.model.document.get_doc(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/model/document.py", line 83, in get_doc
+    controller = get_controller(doctype)
+                 ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/model/base_document.py", line 71, in get_controller
+    site_controllers[doctype] = import_controller(doctype)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/model/base_document.py", line 82, in import_controller
+    doctype_info = frappe.db.get_value("DocType", doctype, ("module", "custom", "is_tree"), as_dict=True)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/database/database.py", line 514, in get_value
+    result = self.get_values(
+             ^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/database/database.py", line 618, in get_values
+    out = self._get_values_from_table(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/database/database.py", line 891, in _get_values_from_table
+    return query.run(as_dict=as_dict, debug=debug, update=update, run=run, pluck=pluck)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/query_builder/utils.py", line 87, in execute_query
+    result = frappe.db.sql(query, params, *args, **kwargs)  # nosemgrep
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/database/database.py", line 207, in sql
+    self.connect()
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/database/database.py", line 112, in connect
+    self._conn: MariadbConnection | PostgresConnection = self.get_connection()
+                                                         ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/database/mariadb/database.py", line 108, in get_connection
+    conn = self._get_connection()
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/database/mariadb/database.py", line 114, in _get_connection
+    return self.create_connection()
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/database/mariadb/database.py", line 117, in create_connection
+    return pymysql.connect(**self.get_connection_settings())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/env/lib/python3.12/site-packages/pymysql/connections.py", line 361, in __init__
+    self.connect()
+  File "/home/shubham/frappe-bench/env/lib/python3.12/site-packages/pymysql/connections.py", line 669, in connect
+    self._request_authentication()
+  File "/home/shubham/frappe-bench/env/lib/python3.12/site-packages/pymysql/connections.py", line 957, in _request_authentication
+    auth_packet = self._read_packet()
+                  ^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/env/lib/python3.12/site-packages/pymysql/connections.py", line 775, in _read_packet
+    packet.raise_for_error()
+  File "/home/shubham/frappe-bench/env/lib/python3.12/site-packages/pymysql/protocol.py", line 219, in raise_for_error
+    err.raise_mysql_exception(self._data)
+  File "/home/shubham/frappe-bench/env/lib/python3.12/site-packages/pymysql/err.py", line 150, in raise_mysql_exception
+    raise errorclass(errno, errval)
+pymysql.err.OperationalError: (1698, "Access denied for user '_a3143c890a806087'@'localhost'")
+[2025-10-24 12:56:48 +0000] [40174] [ERROR] Error handling request /favicon.ico
+Traceback (most recent call last):
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/app.py", line 100, in application
+    init_request(request)
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/app.py", line 173, in init_request
+    frappe.init(site=site, sites_path=_sites_path, force=True)
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/__init__.py", line 258, in init
+    setup_module_map(include_all_apps=not (frappe.request or frappe.job or frappe.flags.in_migrate))
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/__init__.py", line 1666, in setup_module_map
+    apps = get_installed_apps(_ensure_on_bench=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/utils/caching.py", line 47, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/__init__.py", line 1553, in get_installed_apps
+    installed = json.loads(db.get_global("installed_apps") or "[]")
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/database/database.py", line 1133, in get_global
+    return self.get_default(key, user)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/database/database.py", line 1137, in get_default
+    d = self.get_defaults(key, parent)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/database/database.py", line 1153, in get_defaults
+    defaults = frappe.defaults.get_defaults_for(parent)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/defaults.py", line 244, in get_defaults_for
+    .run(as_dict=True)
+     ^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/query_builder/utils.py", line 87, in execute_query
+    result = frappe.db.sql(query, params, *args, **kwargs)  # nosemgrep
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/database/database.py", line 207, in sql
+    self.connect()
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/database/database.py", line 112, in connect
+    self._conn: MariadbConnection | PostgresConnection = self.get_connection()
+                                                         ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/database/mariadb/database.py", line 108, in get_connection
+    conn = self._get_connection()
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/database/mariadb/database.py", line 114, in _get_connection
+    return self.create_connection()
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/database/mariadb/database.py", line 117, in create_connection
+    return pymysql.connect(**self.get_connection_settings())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/env/lib/python3.12/site-packages/pymysql/connections.py", line 361, in __init__
+    self.connect()
+  File "/home/shubham/frappe-bench/env/lib/python3.12/site-packages/pymysql/connections.py", line 669, in connect
+    self._request_authentication()
+  File "/home/shubham/frappe-bench/env/lib/python3.12/site-packages/pymysql/connections.py", line 957, in _request_authentication
+    auth_packet = self._read_packet()
+                  ^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/env/lib/python3.12/site-packages/pymysql/connections.py", line 775, in _read_packet
+    packet.raise_for_error()
+  File "/home/shubham/frappe-bench/env/lib/python3.12/site-packages/pymysql/protocol.py", line 219, in raise_for_error
+    err.raise_mysql_exception(self._data)
+  File "/home/shubham/frappe-bench/env/lib/python3.12/site-packages/pymysql/err.py", line 150, in raise_mysql_exception
+    raise errorclass(errno, errval)
+pymysql.err.OperationalError: (1698, "Access denied for user '_a3143c890a806087'@'localhost'")
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/shubham/frappe-bench/env/lib/python3.12/site-packages/gunicorn/workers/sync.py", line 134, in handle
+    self.handle_request(listener, req, client, addr)
+  File "/home/shubham/frappe-bench/env/lib/python3.12/site-packages/gunicorn/workers/sync.py", line 177, in handle_request
+    respiter = self.wsgi(environ, resp.start_response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/app.py", line 80, in application
+    app(environ, start_response),
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/env/lib/python3.12/site-packages/werkzeug/wrappers/request.py", line 190, in application
+    resp = f(*args[:-2] + (request,))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/app.py", line 133, in application
+    response = handle_exception(e)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/permissions.py", line 883, in wrapper
+    return fn(e, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/app.py", line 322, in handle_exception
+    allow_traceback = frappe.get_system_settings("allow_error_traceback") if frappe.db else False
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/__init__.py", line 2355, in get_system_settings
+    local.system_settings = system_settings = get_cached_doc("System Settings")
+                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/__init__.py", line 1182, in get_cached_doc
+    doc = get_doc(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/__init__.py", line 1308, in get_doc
+    return frappe.model.document.get_doc(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/model/document.py", line 83, in get_doc
+    controller = get_controller(doctype)
+                 ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/model/base_document.py", line 71, in get_controller
+    site_controllers[doctype] = import_controller(doctype)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/model/base_document.py", line 82, in import_controller
+    doctype_info = frappe.db.get_value("DocType", doctype, ("module", "custom", "is_tree"), as_dict=True)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/database/database.py", line 514, in get_value
+    result = self.get_values(
+             ^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/database/database.py", line 618, in get_values
+    out = self._get_values_from_table(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/database/database.py", line 891, in _get_values_from_table
+    return query.run(as_dict=as_dict, debug=debug, update=update, run=run, pluck=pluck)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/query_builder/utils.py", line 87, in execute_query
+    result = frappe.db.sql(query, params, *args, **kwargs)  # nosemgrep
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/database/database.py", line 207, in sql
+    self.connect()
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/database/database.py", line 112, in connect
+    self._conn: MariadbConnection | PostgresConnection = self.get_connection()
+                                                         ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/database/mariadb/database.py", line 108, in get_connection
+    conn = self._get_connection()
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/database/mariadb/database.py", line 114, in _get_connection
+    return self.create_connection()
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/apps/frappe/frappe/database/mariadb/database.py", line 117, in create_connection
+    return pymysql.connect(**self.get_connection_settings())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/env/lib/python3.12/site-packages/pymysql/connections.py", line 361, in __init__
+    self.connect()
+  File "/home/shubham/frappe-bench/env/lib/python3.12/site-packages/pymysql/connections.py", line 669, in connect
+    self._request_authentication()
+  File "/home/shubham/frappe-bench/env/lib/python3.12/site-packages/pymysql/connections.py", line 957, in _request_authentication
+    auth_packet = self._read_packet()
+                  ^^^^^^^^^^^^^^^^^^^
+  File "/home/shubham/frappe-bench/env/lib/python3.12/site-packages/pymysql/connections.py", line 775, in _read_packet
+    packet.raise_for_error()
+  File "/home/shubham/frappe-bench/env/lib/python3.12/site-packages/pymysql/protocol.py", line 219, in raise_for_error
+    err.raise_mysql_exception(self._data)
+  File "/home/shubham/frappe-bench/env/lib/python3.12/site-packages/pymysql/err.py", line 150, in raise_mysql_exception
+    raise errorclass(errno, errval)
+pymysql.err.OperationalError: (1698, "Access denied for user '_a3143c890a806087'@'localhost'")
+[2025-10-24 13:53:27 +0000] [40126] [INFO] Handling signal: term
+[2025-10-24 13:53:27 +0000] [40172] [INFO] Worker exiting (pid: 40172)
+[2025-10-24 13:53:27 +0000] [40173] [INFO] Worker exiting (pid: 40173)
+[2025-10-24 13:53:27 +0000] [40181] [INFO] Worker exiting (pid: 40181)
+[2025-10-24 13:53:27 +0000] [40179] [INFO] Worker exiting (pid: 40179)
+[2025-10-24 13:53:27 +0000] [40180] [INFO] Worker exiting (pid: 40180)
+[2025-10-24 13:53:27 +0000] [40168] [INFO] Worker exiting (pid: 40168)
+[2025-10-24 13:53:27 +0000] [40183] [INFO] Worker exiting (pid: 40183)
+[2025-10-24 13:53:27 +0000] [40170] [INFO] Worker exiting (pid: 40170)
+[2025-10-24 13:53:27 +0000] [40175] [INFO] Worker exiting (pid: 40175)
+[2025-10-24 13:53:27 +0000] [40182] [INFO] Worker exiting (pid: 40182)
+[2025-10-24 13:53:27 +0000] [40174] [INFO] Worker exiting (pid: 40174)
+[2025-10-24 13:53:27 +0000] [40184] [INFO] Worker exiting (pid: 40184)
+[2025-10-24 13:53:27 +0000] [40178] [INFO] Worker exiting (pid: 40178)
+[2025-10-24 13:53:27 +0000] [40177] [INFO] Worker exiting (pid: 40177)
+[2025-10-24 13:53:27 +0000] [40176] [INFO] Worker exiting (pid: 40176)
+[2025-10-24 13:53:27 +0000] [40185] [INFO] Worker exiting (pid: 40185)
+[2025-10-24 13:53:27 +0000] [40171] [INFO] Worker exiting (pid: 40171)
+[2025-10-24 13:53:28 +0000] [40126] [INFO] Shutting down: Master
+[2025-10-24 13:53:29 +0000] [57489] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 13:53:29 +0000] [57489] [INFO] Listening at: http://127.0.0.1:8000 (57489)
+[2025-10-24 13:53:29 +0000] [57489] [INFO] Using worker: sync
+[2025-10-24 13:53:29 +0000] [57497] [INFO] Booting worker with pid: 57497
+[2025-10-24 13:53:29 +0000] [57498] [INFO] Booting worker with pid: 57498
+[2025-10-24 13:53:29 +0000] [57499] [INFO] Booting worker with pid: 57499
+[2025-10-24 13:53:29 +0000] [57500] [INFO] Booting worker with pid: 57500
+[2025-10-24 13:53:29 +0000] [57504] [INFO] Booting worker with pid: 57504
+[2025-10-24 13:53:29 +0000] [57505] [INFO] Booting worker with pid: 57505
+[2025-10-24 13:53:29 +0000] [57506] [INFO] Booting worker with pid: 57506
+[2025-10-24 13:53:29 +0000] [57507] [INFO] Booting worker with pid: 57507
+[2025-10-24 13:53:30 +0000] [57508] [INFO] Booting worker with pid: 57508
+[2025-10-24 13:53:30 +0000] [57509] [INFO] Booting worker with pid: 57509
+[2025-10-24 13:53:30 +0000] [57510] [INFO] Booting worker with pid: 57510
+[2025-10-24 13:53:30 +0000] [57514] [INFO] Booting worker with pid: 57514
+[2025-10-24 13:53:30 +0000] [57519] [INFO] Booting worker with pid: 57519
+[2025-10-24 13:53:30 +0000] [57522] [INFO] Booting worker with pid: 57522
+[2025-10-24 13:53:30 +0000] [57532] [INFO] Booting worker with pid: 57532
+[2025-10-24 13:53:30 +0000] [57537] [INFO] Booting worker with pid: 57537
+[2025-10-24 13:53:30 +0000] [57538] [INFO] Booting worker with pid: 57538
+[2025-10-24 13:58:00 +0000] [57489] [INFO] Handling signal: term
+[2025-10-24 13:58:00 +0000] [57498] [INFO] Worker exiting (pid: 57498)
+[2025-10-24 13:58:00 +0000] [57497] [INFO] Worker exiting (pid: 57497)
+[2025-10-24 13:58:00 +0000] [57506] [INFO] Worker exiting (pid: 57506)
+[2025-10-24 13:58:00 +0000] [57505] [INFO] Worker exiting (pid: 57505)
+[2025-10-24 13:58:00 +0000] [57504] [INFO] Worker exiting (pid: 57504)
+[2025-10-24 13:58:00 +0000] [57499] [INFO] Worker exiting (pid: 57499)
+[2025-10-24 13:58:00 +0000] [57500] [INFO] Worker exiting (pid: 57500)
+[2025-10-24 13:58:00 +0000] [57507] [INFO] Worker exiting (pid: 57507)
+[2025-10-24 13:58:00 +0000] [57509] [INFO] Worker exiting (pid: 57509)
+[2025-10-24 13:58:00 +0000] [57508] [INFO] Worker exiting (pid: 57508)
+[2025-10-24 13:58:00 +0000] [57510] [INFO] Worker exiting (pid: 57510)
+[2025-10-24 13:58:00 +0000] [57514] [INFO] Worker exiting (pid: 57514)
+[2025-10-24 13:58:00 +0000] [57519] [INFO] Worker exiting (pid: 57519)
+[2025-10-24 13:58:00 +0000] [57522] [INFO] Worker exiting (pid: 57522)
+[2025-10-24 13:58:00 +0000] [57532] [INFO] Worker exiting (pid: 57532)
+[2025-10-24 13:58:00 +0000] [57537] [INFO] Worker exiting (pid: 57537)
+[2025-10-24 13:58:00 +0000] [57538] [INFO] Worker exiting (pid: 57538)
+[2025-10-24 13:58:00 +0000] [57489] [INFO] Shutting down: Master
+[2025-10-24 13:58:02 +0000] [58757] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 13:58:02 +0000] [58757] [INFO] Listening at: http://127.0.0.1:8000 (58757)
+[2025-10-24 13:58:02 +0000] [58757] [INFO] Using worker: sync
+[2025-10-24 13:58:02 +0000] [58782] [INFO] Booting worker with pid: 58782
+[2025-10-24 13:58:02 +0000] [58783] [INFO] Booting worker with pid: 58783
+[2025-10-24 13:58:02 +0000] [58784] [INFO] Booting worker with pid: 58784
+[2025-10-24 13:58:02 +0000] [58785] [INFO] Booting worker with pid: 58785
+[2025-10-24 13:58:02 +0000] [58786] [INFO] Booting worker with pid: 58786
+[2025-10-24 13:58:02 +0000] [58790] [INFO] Booting worker with pid: 58790
+[2025-10-24 13:58:02 +0000] [58791] [INFO] Booting worker with pid: 58791
+[2025-10-24 13:58:03 +0000] [58792] [INFO] Booting worker with pid: 58792
+[2025-10-24 13:58:03 +0000] [58793] [INFO] Booting worker with pid: 58793
+[2025-10-24 13:58:03 +0000] [58794] [INFO] Booting worker with pid: 58794
+[2025-10-24 13:58:03 +0000] [58795] [INFO] Booting worker with pid: 58795
+[2025-10-24 13:58:03 +0000] [58796] [INFO] Booting worker with pid: 58796
+[2025-10-24 13:58:03 +0000] [58800] [INFO] Booting worker with pid: 58800
+[2025-10-24 13:58:03 +0000] [58801] [INFO] Booting worker with pid: 58801
+[2025-10-24 13:58:03 +0000] [58808] [INFO] Booting worker with pid: 58808
+[2025-10-24 13:58:03 +0000] [58809] [INFO] Booting worker with pid: 58809
+[2025-10-24 13:58:03 +0000] [58810] [INFO] Booting worker with pid: 58810
+[2025-10-24 14:00:48 +0000] [58757] [INFO] Handling signal: term
+[2025-10-24 14:00:48 +0000] [58782] [INFO] Worker exiting (pid: 58782)
+[2025-10-24 14:00:48 +0000] [58783] [INFO] Worker exiting (pid: 58783)
+[2025-10-24 14:00:48 +0000] [58784] [INFO] Worker exiting (pid: 58784)
+[2025-10-24 14:00:48 +0000] [58790] [INFO] Worker exiting (pid: 58790)
+[2025-10-24 14:00:48 +0000] [58785] [INFO] Worker exiting (pid: 58785)
+[2025-10-24 14:00:48 +0000] [58786] [INFO] Worker exiting (pid: 58786)
+[2025-10-24 14:00:48 +0000] [58791] [INFO] Worker exiting (pid: 58791)
+[2025-10-24 14:00:48 +0000] [58794] [INFO] Worker exiting (pid: 58794)
+[2025-10-24 14:00:48 +0000] [58796] [INFO] Worker exiting (pid: 58796)
+[2025-10-24 14:00:48 +0000] [58793] [INFO] Worker exiting (pid: 58793)
+[2025-10-24 14:00:48 +0000] [58792] [INFO] Worker exiting (pid: 58792)
+[2025-10-24 14:00:48 +0000] [58795] [INFO] Worker exiting (pid: 58795)
+[2025-10-24 14:00:48 +0000] [58801] [INFO] Worker exiting (pid: 58801)
+[2025-10-24 14:00:48 +0000] [58810] [INFO] Worker exiting (pid: 58810)
+[2025-10-24 14:00:48 +0000] [58808] [INFO] Worker exiting (pid: 58808)
+[2025-10-24 14:00:48 +0000] [58800] [INFO] Worker exiting (pid: 58800)
+[2025-10-24 14:00:48 +0000] [58809] [INFO] Worker exiting (pid: 58809)
+[2025-10-24 14:00:49 +0000] [58757] [INFO] Shutting down: Master
+[2025-10-24 14:00:50 +0000] [59471] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 14:00:50 +0000] [59471] [INFO] Listening at: http://127.0.0.1:8000 (59471)
+[2025-10-24 14:00:50 +0000] [59471] [INFO] Using worker: sync
+[2025-10-24 14:00:50 +0000] [59479] [INFO] Booting worker with pid: 59479
+[2025-10-24 14:00:50 +0000] [59480] [INFO] Booting worker with pid: 59480
+[2025-10-24 14:00:50 +0000] [59481] [INFO] Booting worker with pid: 59481
+[2025-10-24 14:00:51 +0000] [59482] [INFO] Booting worker with pid: 59482
+[2025-10-24 14:00:51 +0000] [59483] [INFO] Booting worker with pid: 59483
+[2025-10-24 14:00:51 +0000] [59485] [INFO] Booting worker with pid: 59485
+[2025-10-24 14:00:51 +0000] [59488] [INFO] Booting worker with pid: 59488
+[2025-10-24 14:00:51 +0000] [59489] [INFO] Booting worker with pid: 59489
+[2025-10-24 14:00:51 +0000] [59490] [INFO] Booting worker with pid: 59490
+[2025-10-24 14:00:51 +0000] [59491] [INFO] Booting worker with pid: 59491
+[2025-10-24 14:00:51 +0000] [59492] [INFO] Booting worker with pid: 59492
+[2025-10-24 14:00:51 +0000] [59493] [INFO] Booting worker with pid: 59493
+[2025-10-24 14:00:51 +0000] [59494] [INFO] Booting worker with pid: 59494
+[2025-10-24 14:00:51 +0000] [59495] [INFO] Booting worker with pid: 59495
+[2025-10-24 14:00:51 +0000] [59496] [INFO] Booting worker with pid: 59496
+[2025-10-24 14:00:51 +0000] [59497] [INFO] Booting worker with pid: 59497
+[2025-10-24 14:00:51 +0000] [59501] [INFO] Booting worker with pid: 59501
+[2025-10-24 14:39:46 +0000] [59471] [INFO] Handling signal: term
+[2025-10-24 14:39:46 +0000] [59481] [INFO] Worker exiting (pid: 59481)
+[2025-10-24 14:39:46 +0000] [59482] [INFO] Worker exiting (pid: 59482)
+[2025-10-24 14:39:46 +0000] [59483] [INFO] Worker exiting (pid: 59483)
+[2025-10-24 14:39:46 +0000] [59480] [INFO] Worker exiting (pid: 59480)
+[2025-10-24 14:39:46 +0000] [59485] [INFO] Worker exiting (pid: 59485)
+[2025-10-24 14:39:46 +0000] [59501] [INFO] Worker exiting (pid: 59501)
+[2025-10-24 14:39:46 +0000] [59491] [INFO] Worker exiting (pid: 59491)
+[2025-10-24 14:39:46 +0000] [59495] [INFO] Worker exiting (pid: 59495)
+[2025-10-24 14:39:46 +0000] [59492] [INFO] Worker exiting (pid: 59492)
+[2025-10-24 14:39:46 +0000] [59494] [INFO] Worker exiting (pid: 59494)
+[2025-10-24 14:39:46 +0000] [59490] [INFO] Worker exiting (pid: 59490)
+[2025-10-24 14:39:46 +0000] [59479] [INFO] Worker exiting (pid: 59479)
+[2025-10-24 14:39:46 +0000] [59496] [INFO] Worker exiting (pid: 59496)
+[2025-10-24 14:39:46 +0000] [59497] [INFO] Worker exiting (pid: 59497)
+[2025-10-24 14:39:46 +0000] [59493] [INFO] Worker exiting (pid: 59493)
+[2025-10-24 14:39:46 +0000] [59489] [INFO] Worker exiting (pid: 59489)
+[2025-10-24 14:39:46 +0000] [59488] [INFO] Worker exiting (pid: 59488)
+[2025-10-24 14:39:47 +0000] [59471] [INFO] Shutting down: Master
+[2025-10-24 18:01:18 +0000] [96207] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 18:01:18 +0000] [96207] [INFO] Listening at: http://127.0.0.1:8000 (96207)
+[2025-10-24 18:01:18 +0000] [96207] [INFO] Using worker: sync
+[2025-10-24 18:01:18 +0000] [96245] [INFO] Booting worker with pid: 96245
+[2025-10-24 18:01:18 +0000] [96246] [INFO] Booting worker with pid: 96246
+[2025-10-24 18:01:18 +0000] [96247] [INFO] Booting worker with pid: 96247
+[2025-10-24 18:01:18 +0000] [96248] [INFO] Booting worker with pid: 96248
+[2025-10-24 18:01:18 +0000] [96249] [INFO] Booting worker with pid: 96249
+[2025-10-24 18:01:18 +0000] [96250] [INFO] Booting worker with pid: 96250
+[2025-10-24 18:01:18 +0000] [96251] [INFO] Booting worker with pid: 96251
+[2025-10-24 18:01:18 +0000] [96252] [INFO] Booting worker with pid: 96252
+[2025-10-24 18:01:19 +0000] [96253] [INFO] Booting worker with pid: 96253
+[2025-10-24 18:01:19 +0000] [96254] [INFO] Booting worker with pid: 96254
+[2025-10-24 18:01:19 +0000] [96255] [INFO] Booting worker with pid: 96255
+[2025-10-24 18:01:19 +0000] [96256] [INFO] Booting worker with pid: 96256
+[2025-10-24 18:01:19 +0000] [96257] [INFO] Booting worker with pid: 96257
+[2025-10-24 18:01:19 +0000] [96258] [INFO] Booting worker with pid: 96258
+[2025-10-24 18:01:19 +0000] [96259] [INFO] Booting worker with pid: 96259
+[2025-10-24 18:01:19 +0000] [96260] [INFO] Booting worker with pid: 96260
+[2025-10-24 18:01:19 +0000] [96261] [INFO] Booting worker with pid: 96261
+[2025-10-24 18:04:01 +0000] [96207] [INFO] Handling signal: term
+[2025-10-24 18:04:01 +0000] [96251] [INFO] Worker exiting (pid: 96251)
+[2025-10-24 18:04:01 +0000] [96250] [INFO] Worker exiting (pid: 96250)
+[2025-10-24 18:04:01 +0000] [96245] [INFO] Worker exiting (pid: 96245)
+[2025-10-24 18:04:01 +0000] [96249] [INFO] Worker exiting (pid: 96249)
+[2025-10-24 18:04:01 +0000] [96247] [INFO] Worker exiting (pid: 96247)
+[2025-10-24 18:04:01 +0000] [96246] [INFO] Worker exiting (pid: 96246)
+[2025-10-24 18:04:01 +0000] [96248] [INFO] Worker exiting (pid: 96248)
+[2025-10-24 18:04:01 +0000] [96253] [INFO] Worker exiting (pid: 96253)
+[2025-10-24 18:04:01 +0000] [96260] [INFO] Worker exiting (pid: 96260)
+[2025-10-24 18:04:01 +0000] [96255] [INFO] Worker exiting (pid: 96255)
+[2025-10-24 18:04:01 +0000] [96252] [INFO] Worker exiting (pid: 96252)
+[2025-10-24 18:04:01 +0000] [96258] [INFO] Worker exiting (pid: 96258)
+[2025-10-24 18:04:01 +0000] [96254] [INFO] Worker exiting (pid: 96254)
+[2025-10-24 18:04:01 +0000] [96257] [INFO] Worker exiting (pid: 96257)
+[2025-10-24 18:04:01 +0000] [96259] [INFO] Worker exiting (pid: 96259)
+[2025-10-24 18:04:01 +0000] [96256] [INFO] Worker exiting (pid: 96256)
+[2025-10-24 18:04:01 +0000] [96261] [INFO] Worker exiting (pid: 96261)
+[2025-10-24 18:04:01 +0000] [96207] [INFO] Shutting down: Master
+[2025-10-24 18:04:03 +0000] [96944] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 18:04:03 +0000] [96944] [INFO] Listening at: http://127.0.0.1:8000 (96944)
+[2025-10-24 18:04:03 +0000] [96944] [INFO] Using worker: sync
+[2025-10-24 18:04:03 +0000] [96980] [INFO] Booting worker with pid: 96980
+[2025-10-24 18:04:03 +0000] [96981] [INFO] Booting worker with pid: 96981
+[2025-10-24 18:04:03 +0000] [96982] [INFO] Booting worker with pid: 96982
+[2025-10-24 18:04:03 +0000] [96983] [INFO] Booting worker with pid: 96983
+[2025-10-24 18:04:03 +0000] [96984] [INFO] Booting worker with pid: 96984
+[2025-10-24 18:04:03 +0000] [96985] [INFO] Booting worker with pid: 96985
+[2025-10-24 18:04:03 +0000] [96986] [INFO] Booting worker with pid: 96986
+[2025-10-24 18:04:03 +0000] [96987] [INFO] Booting worker with pid: 96987
+[2025-10-24 18:04:04 +0000] [96988] [INFO] Booting worker with pid: 96988
+[2025-10-24 18:04:04 +0000] [96989] [INFO] Booting worker with pid: 96989
+[2025-10-24 18:04:04 +0000] [96990] [INFO] Booting worker with pid: 96990
+[2025-10-24 18:04:04 +0000] [96991] [INFO] Booting worker with pid: 96991
+[2025-10-24 18:04:04 +0000] [96992] [INFO] Booting worker with pid: 96992
+[2025-10-24 18:04:04 +0000] [96993] [INFO] Booting worker with pid: 96993
+[2025-10-24 18:04:04 +0000] [96994] [INFO] Booting worker with pid: 96994
+[2025-10-24 18:04:04 +0000] [96995] [INFO] Booting worker with pid: 96995
+[2025-10-24 18:04:04 +0000] [96996] [INFO] Booting worker with pid: 96996
+[2025-10-24 18:05:08 +0000] [96944] [INFO] Handling signal: term
+[2025-10-24 18:05:08 +0000] [96980] [INFO] Worker exiting (pid: 96980)
+[2025-10-24 18:05:08 +0000] [96983] [INFO] Worker exiting (pid: 96983)
+[2025-10-24 18:05:08 +0000] [96982] [INFO] Worker exiting (pid: 96982)
+[2025-10-24 18:05:08 +0000] [96981] [INFO] Worker exiting (pid: 96981)
+[2025-10-24 18:05:08 +0000] [96984] [INFO] Worker exiting (pid: 96984)
+[2025-10-24 18:05:08 +0000] [96985] [INFO] Worker exiting (pid: 96985)
+[2025-10-24 18:05:08 +0000] [96986] [INFO] Worker exiting (pid: 96986)
+[2025-10-24 18:05:08 +0000] [96992] [INFO] Worker exiting (pid: 96992)
+[2025-10-24 18:05:08 +0000] [96988] [INFO] Worker exiting (pid: 96988)
+[2025-10-24 18:05:08 +0000] [96989] [INFO] Worker exiting (pid: 96989)
+[2025-10-24 18:05:08 +0000] [96987] [INFO] Worker exiting (pid: 96987)
+[2025-10-24 18:05:08 +0000] [96993] [INFO] Worker exiting (pid: 96993)
+[2025-10-24 18:05:08 +0000] [96990] [INFO] Worker exiting (pid: 96990)
+[2025-10-24 18:05:08 +0000] [96991] [INFO] Worker exiting (pid: 96991)
+[2025-10-24 18:05:08 +0000] [96994] [INFO] Worker exiting (pid: 96994)
+[2025-10-24 18:05:08 +0000] [96995] [INFO] Worker exiting (pid: 96995)
+[2025-10-24 18:05:08 +0000] [96996] [INFO] Worker exiting (pid: 96996)
+[2025-10-24 18:05:08 +0000] [96944] [INFO] Shutting down: Master
+[2025-10-24 18:05:12 +0000] [97298] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 18:05:12 +0000] [97298] [INFO] Listening at: http://127.0.0.1:8000 (97298)
+[2025-10-24 18:05:12 +0000] [97298] [INFO] Using worker: sync
+[2025-10-24 18:05:12 +0000] [97331] [INFO] Booting worker with pid: 97331
+[2025-10-24 18:05:12 +0000] [97332] [INFO] Booting worker with pid: 97332
+[2025-10-24 18:05:12 +0000] [97333] [INFO] Booting worker with pid: 97333
+[2025-10-24 18:05:12 +0000] [97334] [INFO] Booting worker with pid: 97334
+[2025-10-24 18:05:12 +0000] [97335] [INFO] Booting worker with pid: 97335
+[2025-10-24 18:05:12 +0000] [97336] [INFO] Booting worker with pid: 97336
+[2025-10-24 18:05:12 +0000] [97337] [INFO] Booting worker with pid: 97337
+[2025-10-24 18:05:12 +0000] [97338] [INFO] Booting worker with pid: 97338
+[2025-10-24 18:05:12 +0000] [97339] [INFO] Booting worker with pid: 97339
+[2025-10-24 18:05:12 +0000] [97340] [INFO] Booting worker with pid: 97340
+[2025-10-24 18:05:12 +0000] [97341] [INFO] Booting worker with pid: 97341
+[2025-10-24 18:05:12 +0000] [97342] [INFO] Booting worker with pid: 97342
+[2025-10-24 18:05:12 +0000] [97343] [INFO] Booting worker with pid: 97343
+[2025-10-24 18:05:12 +0000] [97344] [INFO] Booting worker with pid: 97344
+[2025-10-24 18:05:12 +0000] [97345] [INFO] Booting worker with pid: 97345
+[2025-10-24 18:05:12 +0000] [97346] [INFO] Booting worker with pid: 97346
+[2025-10-24 18:05:12 +0000] [97347] [INFO] Booting worker with pid: 97347
+[2025-10-24 18:22:45 +0000] [438] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 18:22:45 +0000] [438] [INFO] Listening at: http://127.0.0.1:8000 (438)
+[2025-10-24 18:22:45 +0000] [438] [INFO] Using worker: sync
+[2025-10-24 18:22:45 +0000] [545] [INFO] Booting worker with pid: 545
+[2025-10-24 18:22:45 +0000] [546] [INFO] Booting worker with pid: 546
+[2025-10-24 18:22:45 +0000] [547] [INFO] Booting worker with pid: 547
+[2025-10-24 18:22:45 +0000] [548] [INFO] Booting worker with pid: 548
+[2025-10-24 18:22:45 +0000] [549] [INFO] Booting worker with pid: 549
+[2025-10-24 18:22:45 +0000] [550] [INFO] Booting worker with pid: 550
+[2025-10-24 18:22:46 +0000] [551] [INFO] Booting worker with pid: 551
+[2025-10-24 18:22:46 +0000] [552] [INFO] Booting worker with pid: 552
+[2025-10-24 18:22:46 +0000] [553] [INFO] Booting worker with pid: 553
+[2025-10-24 18:22:46 +0000] [554] [INFO] Booting worker with pid: 554
+[2025-10-24 18:22:46 +0000] [555] [INFO] Booting worker with pid: 555
+[2025-10-24 18:22:46 +0000] [556] [INFO] Booting worker with pid: 556
+[2025-10-24 18:22:46 +0000] [557] [INFO] Booting worker with pid: 557
+[2025-10-24 18:22:46 +0000] [558] [INFO] Booting worker with pid: 558
+[2025-10-24 18:22:46 +0000] [559] [INFO] Booting worker with pid: 559
+[2025-10-24 18:22:46 +0000] [560] [INFO] Booting worker with pid: 560
+[2025-10-24 18:22:46 +0000] [561] [INFO] Booting worker with pid: 561
+[2025-10-24 18:26:03 +0000] [859] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 18:26:03 +0000] [859] [INFO] Listening at: http://127.0.0.1:8000 (859)
+[2025-10-24 18:26:03 +0000] [859] [INFO] Using worker: sync
+[2025-10-24 18:26:03 +0000] [860] [INFO] Booting worker with pid: 860
+[2025-10-24 18:26:03 +0000] [861] [INFO] Booting worker with pid: 861
+[2025-10-24 18:26:03 +0000] [862] [INFO] Booting worker with pid: 862
+[2025-10-24 18:26:03 +0000] [863] [INFO] Booting worker with pid: 863
+[2025-10-24 18:26:03 +0000] [864] [INFO] Booting worker with pid: 864
+[2025-10-24 18:26:03 +0000] [865] [INFO] Booting worker with pid: 865
+[2025-10-24 18:26:03 +0000] [866] [INFO] Booting worker with pid: 866
+[2025-10-24 18:26:03 +0000] [867] [INFO] Booting worker with pid: 867
+[2025-10-24 18:26:03 +0000] [868] [INFO] Booting worker with pid: 868
+[2025-10-24 18:26:03 +0000] [869] [INFO] Booting worker with pid: 869
+[2025-10-24 18:26:03 +0000] [870] [INFO] Booting worker with pid: 870
+[2025-10-24 18:26:03 +0000] [871] [INFO] Booting worker with pid: 871
+[2025-10-24 18:26:03 +0000] [872] [INFO] Booting worker with pid: 872
+[2025-10-24 18:26:03 +0000] [873] [INFO] Booting worker with pid: 873
+[2025-10-24 18:26:03 +0000] [874] [INFO] Booting worker with pid: 874
+[2025-10-24 18:26:03 +0000] [875] [INFO] Booting worker with pid: 875
+[2025-10-24 18:26:03 +0000] [876] [INFO] Booting worker with pid: 876
+[2025-10-24 18:26:57 +0000] [859] [INFO] Handling signal: term
+[2025-10-24 18:26:57 +0000] [860] [INFO] Worker exiting (pid: 860)
+[2025-10-24 18:26:57 +0000] [863] [INFO] Worker exiting (pid: 863)
+[2025-10-24 18:26:57 +0000] [861] [INFO] Worker exiting (pid: 861)
+[2025-10-24 18:26:57 +0000] [865] [INFO] Worker exiting (pid: 865)
+[2025-10-24 18:26:57 +0000] [867] [INFO] Worker exiting (pid: 867)
+[2025-10-24 18:26:57 +0000] [869] [INFO] Worker exiting (pid: 869)
+[2025-10-24 18:26:57 +0000] [873] [INFO] Worker exiting (pid: 873)
+[2025-10-24 18:26:57 +0000] [871] [INFO] Worker exiting (pid: 871)
+[2025-10-24 18:26:57 +0000] [870] [INFO] Worker exiting (pid: 870)
+[2025-10-24 18:26:57 +0000] [862] [INFO] Worker exiting (pid: 862)
+[2025-10-24 18:26:57 +0000] [875] [INFO] Worker exiting (pid: 875)
+[2025-10-24 18:26:57 +0000] [864] [INFO] Worker exiting (pid: 864)
+[2025-10-24 18:26:57 +0000] [866] [INFO] Worker exiting (pid: 866)
+[2025-10-24 18:26:57 +0000] [868] [INFO] Worker exiting (pid: 868)
+[2025-10-24 18:26:57 +0000] [872] [INFO] Worker exiting (pid: 872)
+[2025-10-24 18:26:57 +0000] [874] [INFO] Worker exiting (pid: 874)
+[2025-10-24 18:26:57 +0000] [876] [INFO] Worker exiting (pid: 876)
+[2025-10-24 18:26:57 +0000] [859] [INFO] Shutting down: Master
+[2025-10-24 18:30:42 +0000] [1151] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 18:30:42 +0000] [1151] [INFO] Listening at: http://127.0.0.1:8000 (1151)
+[2025-10-24 18:30:42 +0000] [1151] [INFO] Using worker: sync
+[2025-10-24 18:30:42 +0000] [1178] [INFO] Booting worker with pid: 1178
+[2025-10-24 18:30:42 +0000] [1179] [INFO] Booting worker with pid: 1179
+[2025-10-24 18:30:42 +0000] [1180] [INFO] Booting worker with pid: 1180
+[2025-10-24 18:30:42 +0000] [1181] [INFO] Booting worker with pid: 1181
+[2025-10-24 18:30:43 +0000] [1182] [INFO] Booting worker with pid: 1182
+[2025-10-24 18:30:43 +0000] [1183] [INFO] Booting worker with pid: 1183
+[2025-10-24 18:30:43 +0000] [1184] [INFO] Booting worker with pid: 1184
+[2025-10-24 18:30:43 +0000] [1185] [INFO] Booting worker with pid: 1185
+[2025-10-24 18:30:43 +0000] [1186] [INFO] Booting worker with pid: 1186
+[2025-10-24 18:30:43 +0000] [1187] [INFO] Booting worker with pid: 1187
+[2025-10-24 18:30:43 +0000] [1188] [INFO] Booting worker with pid: 1188
+[2025-10-24 18:30:43 +0000] [1189] [INFO] Booting worker with pid: 1189
+[2025-10-24 18:30:43 +0000] [1190] [INFO] Booting worker with pid: 1190
+[2025-10-24 18:30:43 +0000] [1191] [INFO] Booting worker with pid: 1191
+[2025-10-24 18:30:43 +0000] [1192] [INFO] Booting worker with pid: 1192
+[2025-10-24 18:30:43 +0000] [1193] [INFO] Booting worker with pid: 1193
+[2025-10-24 18:30:43 +0000] [1194] [INFO] Booting worker with pid: 1194
+[2025-10-24 18:48:05 +0000] [1179] [INFO] Worker exiting (pid: 1179)
+[2025-10-24 18:48:05 +0000] [1186] [INFO] Worker exiting (pid: 1186)
+[2025-10-24 18:48:05 +0000] [1190] [INFO] Worker exiting (pid: 1190)
+[2025-10-24 18:48:05 +0000] [1151] [INFO] Handling signal: term
+[2025-10-24 18:48:05 +0000] [1178] [INFO] Worker exiting (pid: 1178)
+[2025-10-24 18:48:05 +0000] [1181] [INFO] Worker exiting (pid: 1181)
+[2025-10-24 18:48:05 +0000] [1180] [INFO] Worker exiting (pid: 1180)
+[2025-10-24 18:48:05 +0000] [1192] [INFO] Worker exiting (pid: 1192)
+[2025-10-24 18:48:05 +0000] [1183] [INFO] Worker exiting (pid: 1183)
+[2025-10-24 18:48:05 +0000] [1182] [INFO] Worker exiting (pid: 1182)
+[2025-10-24 18:48:05 +0000] [1185] [INFO] Worker exiting (pid: 1185)
+[2025-10-24 18:48:05 +0000] [1191] [INFO] Worker exiting (pid: 1191)
+[2025-10-24 18:48:05 +0000] [1184] [INFO] Worker exiting (pid: 1184)
+[2025-10-24 18:48:05 +0000] [1193] [INFO] Worker exiting (pid: 1193)
+[2025-10-24 18:48:05 +0000] [1187] [INFO] Worker exiting (pid: 1187)
+[2025-10-24 18:48:05 +0000] [1189] [INFO] Worker exiting (pid: 1189)
+[2025-10-24 18:48:05 +0000] [1151] [ERROR] Worker (pid:1192) was sent SIGTERM!
+[2025-10-24 18:48:05 +0000] [1194] [INFO] Worker exiting (pid: 1194)
+[2025-10-24 18:48:05 +0000] [1188] [INFO] Worker exiting (pid: 1188)
+[2025-10-24 18:48:06 +0000] [1151] [INFO] Shutting down: Master
+[2025-10-24 18:49:00 +0000] [2703] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 18:49:00 +0000] [2703] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:49:00 +0000] [2703] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:49:01 +0000] [2703] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:49:01 +0000] [2703] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:49:02 +0000] [2703] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:49:02 +0000] [2703] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:49:03 +0000] [2703] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:49:03 +0000] [2703] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:49:04 +0000] [2703] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:49:04 +0000] [2703] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:49:05 +0000] [2703] [ERROR] Can't connect to ('127.0.0.1', 8000)
+[2025-10-24 18:49:07 +0000] [2751] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 18:49:07 +0000] [2751] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:49:07 +0000] [2751] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:49:08 +0000] [2751] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:49:08 +0000] [2751] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:49:09 +0000] [2751] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:49:09 +0000] [2751] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:49:10 +0000] [2751] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:49:10 +0000] [2751] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:49:11 +0000] [2751] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:49:11 +0000] [2751] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:49:12 +0000] [2751] [ERROR] Can't connect to ('127.0.0.1', 8000)
+[2025-10-24 18:49:13 +0000] [2780] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 18:49:13 +0000] [2780] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:49:13 +0000] [2780] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:49:14 +0000] [2780] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:49:14 +0000] [2780] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:49:15 +0000] [2780] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:49:15 +0000] [2780] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:49:16 +0000] [2780] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:49:16 +0000] [2780] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:49:17 +0000] [2780] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:49:17 +0000] [2780] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:49:18 +0000] [2780] [ERROR] Can't connect to ('127.0.0.1', 8000)
+[2025-10-24 18:49:19 +0000] [2790] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 18:49:19 +0000] [2790] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:49:19 +0000] [2790] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:49:20 +0000] [2790] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:49:20 +0000] [2790] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:49:21 +0000] [2790] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:49:21 +0000] [2790] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:49:22 +0000] [2790] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:49:22 +0000] [2790] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:49:23 +0000] [2790] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:49:23 +0000] [2790] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:49:24 +0000] [2790] [ERROR] Can't connect to ('127.0.0.1', 8000)
+[2025-10-24 18:49:25 +0000] [2800] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 18:49:25 +0000] [2800] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:49:25 +0000] [2800] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:49:26 +0000] [2800] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:49:26 +0000] [2800] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:49:27 +0000] [2800] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:49:27 +0000] [2800] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:49:28 +0000] [2800] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:49:28 +0000] [2800] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:49:29 +0000] [2800] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:49:29 +0000] [2800] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:49:30 +0000] [2800] [ERROR] Can't connect to ('127.0.0.1', 8000)
+[2025-10-24 18:49:32 +0000] [2827] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 18:49:32 +0000] [2827] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:49:32 +0000] [2827] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:49:33 +0000] [2827] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:49:33 +0000] [2827] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:49:34 +0000] [2827] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:49:34 +0000] [2827] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:49:35 +0000] [2827] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:49:35 +0000] [2827] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:49:36 +0000] [2827] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:49:36 +0000] [2827] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:49:37 +0000] [2827] [ERROR] Can't connect to ('127.0.0.1', 8000)
+[2025-10-24 18:49:39 +0000] [2851] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 18:49:39 +0000] [2851] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:49:39 +0000] [2851] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:49:40 +0000] [2851] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:49:40 +0000] [2851] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:49:41 +0000] [2851] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:49:41 +0000] [2851] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:49:42 +0000] [2851] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:49:42 +0000] [2851] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:49:43 +0000] [2851] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:49:43 +0000] [2851] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:49:44 +0000] [2851] [ERROR] Can't connect to ('127.0.0.1', 8000)
+[2025-10-24 18:49:45 +0000] [2859] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 18:49:45 +0000] [2859] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:49:45 +0000] [2859] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:49:46 +0000] [2859] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:49:46 +0000] [2859] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:49:47 +0000] [2859] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:49:47 +0000] [2859] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:49:48 +0000] [2859] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:49:48 +0000] [2859] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:49:49 +0000] [2859] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:49:49 +0000] [2859] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:49:50 +0000] [2859] [ERROR] Can't connect to ('127.0.0.1', 8000)
+[2025-10-24 18:49:51 +0000] [2918] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 18:49:51 +0000] [2918] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:49:51 +0000] [2918] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:49:52 +0000] [2918] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:49:52 +0000] [2918] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:49:53 +0000] [2918] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:49:53 +0000] [2918] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:49:54 +0000] [2918] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:49:54 +0000] [2918] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:49:56 +0000] [2918] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:49:56 +0000] [2918] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:49:57 +0000] [2918] [ERROR] Can't connect to ('127.0.0.1', 8000)
+[2025-10-24 18:49:59 +0000] [2924] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 18:49:59 +0000] [2924] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:49:59 +0000] [2924] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:50:00 +0000] [2924] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:50:00 +0000] [2924] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:50:01 +0000] [2924] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:50:01 +0000] [2924] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:50:02 +0000] [2924] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:50:02 +0000] [2924] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:50:03 +0000] [2924] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:50:03 +0000] [2924] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:50:04 +0000] [2924] [ERROR] Can't connect to ('127.0.0.1', 8000)
+[2025-10-24 18:50:05 +0000] [2954] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 18:50:05 +0000] [2954] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:50:05 +0000] [2954] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:50:06 +0000] [2954] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:50:06 +0000] [2954] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:50:07 +0000] [2954] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:50:07 +0000] [2954] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:50:08 +0000] [2954] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:50:08 +0000] [2954] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:50:09 +0000] [2954] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:50:09 +0000] [2954] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:50:10 +0000] [2954] [ERROR] Can't connect to ('127.0.0.1', 8000)
+[2025-10-24 18:50:12 +0000] [2959] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 18:50:12 +0000] [2959] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:50:12 +0000] [2959] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:50:13 +0000] [2959] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:50:13 +0000] [2959] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:50:14 +0000] [2959] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:50:14 +0000] [2959] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:50:15 +0000] [2959] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:50:15 +0000] [2959] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:50:16 +0000] [2959] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:50:16 +0000] [2959] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:50:17 +0000] [2959] [ERROR] Can't connect to ('127.0.0.1', 8000)
+[2025-10-24 18:50:19 +0000] [2960] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 18:50:19 +0000] [2960] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:50:19 +0000] [2960] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:50:20 +0000] [2960] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:50:20 +0000] [2960] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:50:21 +0000] [2960] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:50:21 +0000] [2960] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:50:22 +0000] [2960] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:50:22 +0000] [2960] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:50:23 +0000] [2960] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:50:23 +0000] [2960] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:50:24 +0000] [2960] [ERROR] Can't connect to ('127.0.0.1', 8000)
+[2025-10-24 18:50:26 +0000] [2961] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 18:50:26 +0000] [2961] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:50:26 +0000] [2961] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:50:27 +0000] [2961] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:50:27 +0000] [2961] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:50:28 +0000] [2961] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:50:28 +0000] [2961] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:50:29 +0000] [2961] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:50:29 +0000] [2961] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:50:30 +0000] [2961] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:50:30 +0000] [2961] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:50:31 +0000] [2961] [ERROR] Can't connect to ('127.0.0.1', 8000)
+[2025-10-24 18:50:32 +0000] [2984] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 18:50:32 +0000] [2984] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:50:32 +0000] [2984] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:50:33 +0000] [2984] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:50:33 +0000] [2984] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:50:34 +0000] [2984] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:50:34 +0000] [2984] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:50:35 +0000] [2984] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:50:35 +0000] [2984] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:50:36 +0000] [2984] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:50:36 +0000] [2984] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:50:37 +0000] [2984] [ERROR] Can't connect to ('127.0.0.1', 8000)
+[2025-10-24 18:50:39 +0000] [2989] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 18:50:39 +0000] [2989] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:50:39 +0000] [2989] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:50:40 +0000] [2989] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:50:40 +0000] [2989] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:50:41 +0000] [2989] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:50:41 +0000] [2989] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:50:42 +0000] [2989] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:50:42 +0000] [2989] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:50:43 +0000] [2989] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:50:43 +0000] [2989] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:50:44 +0000] [2989] [ERROR] Can't connect to ('127.0.0.1', 8000)
+[2025-10-24 18:50:46 +0000] [2990] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 18:50:46 +0000] [2990] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:50:46 +0000] [2990] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:50:47 +0000] [2990] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:50:47 +0000] [2990] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:50:48 +0000] [2990] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:50:48 +0000] [2990] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:50:49 +0000] [2990] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:50:49 +0000] [2990] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:50:50 +0000] [2990] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:50:50 +0000] [2990] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:50:51 +0000] [2990] [ERROR] Can't connect to ('127.0.0.1', 8000)
+[2025-10-24 18:50:53 +0000] [2991] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 18:50:53 +0000] [2991] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:50:53 +0000] [2991] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:50:54 +0000] [2991] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:50:54 +0000] [2991] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:50:55 +0000] [2991] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:50:55 +0000] [2991] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:50:56 +0000] [2991] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:50:56 +0000] [2991] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:50:57 +0000] [2991] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:50:57 +0000] [2991] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:50:58 +0000] [2991] [ERROR] Can't connect to ('127.0.0.1', 8000)
+[2025-10-24 18:50:59 +0000] [3008] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 18:50:59 +0000] [3008] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:50:59 +0000] [3008] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:51:01 +0000] [3008] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:51:01 +0000] [3008] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:51:02 +0000] [3008] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:51:02 +0000] [3008] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:51:03 +0000] [3008] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:51:03 +0000] [3008] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:51:04 +0000] [3008] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:51:04 +0000] [3008] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:51:05 +0000] [3008] [ERROR] Can't connect to ('127.0.0.1', 8000)
+[2025-10-24 18:51:07 +0000] [3015] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 18:51:07 +0000] [3015] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:51:07 +0000] [3015] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:51:08 +0000] [3015] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:51:08 +0000] [3015] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:51:09 +0000] [3015] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:51:09 +0000] [3015] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:51:10 +0000] [3015] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:51:10 +0000] [3015] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:51:11 +0000] [3015] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:51:11 +0000] [3015] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:51:12 +0000] [3015] [ERROR] Can't connect to ('127.0.0.1', 8000)
+[2025-10-24 18:51:14 +0000] [3020] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 18:51:14 +0000] [3020] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:51:14 +0000] [3020] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:51:15 +0000] [3020] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:51:15 +0000] [3020] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:51:16 +0000] [3020] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:51:16 +0000] [3020] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:51:17 +0000] [3020] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:51:17 +0000] [3020] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:51:18 +0000] [3020] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:51:18 +0000] [3020] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:51:19 +0000] [3020] [ERROR] Can't connect to ('127.0.0.1', 8000)
+[2025-10-24 18:51:20 +0000] [3021] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 18:51:20 +0000] [3021] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:51:20 +0000] [3021] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:51:21 +0000] [3021] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:51:21 +0000] [3021] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:51:22 +0000] [3021] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:51:22 +0000] [3021] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:51:23 +0000] [3021] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:51:23 +0000] [3021] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:51:24 +0000] [3021] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:51:24 +0000] [3021] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:51:25 +0000] [3021] [ERROR] Can't connect to ('127.0.0.1', 8000)
+[2025-10-24 18:51:27 +0000] [3035] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 18:51:27 +0000] [3035] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:51:27 +0000] [3035] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:51:28 +0000] [3035] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:51:28 +0000] [3035] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:51:29 +0000] [3035] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:51:29 +0000] [3035] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:51:30 +0000] [3035] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:51:30 +0000] [3035] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:51:31 +0000] [3035] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:51:31 +0000] [3035] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:51:32 +0000] [3035] [ERROR] Can't connect to ('127.0.0.1', 8000)
+[2025-10-24 18:51:34 +0000] [3117] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 18:51:34 +0000] [3117] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:51:34 +0000] [3117] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:51:35 +0000] [3117] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:51:35 +0000] [3117] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:51:36 +0000] [3117] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:51:36 +0000] [3117] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:51:37 +0000] [3117] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:51:37 +0000] [3117] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:51:38 +0000] [3117] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:51:38 +0000] [3117] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:51:39 +0000] [3117] [ERROR] Can't connect to ('127.0.0.1', 8000)
+[2025-10-24 18:51:41 +0000] [3175] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 18:51:41 +0000] [3175] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:51:41 +0000] [3175] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:51:42 +0000] [3175] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:51:42 +0000] [3175] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:51:43 +0000] [3175] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:51:43 +0000] [3175] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:51:44 +0000] [3175] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:51:44 +0000] [3175] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:51:45 +0000] [3175] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:51:45 +0000] [3175] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:51:46 +0000] [3175] [ERROR] Can't connect to ('127.0.0.1', 8000)
+[2025-10-24 18:51:48 +0000] [3177] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 18:51:48 +0000] [3177] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:51:48 +0000] [3177] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:51:49 +0000] [3177] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:51:49 +0000] [3177] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:51:50 +0000] [3177] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:51:50 +0000] [3177] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:51:51 +0000] [3177] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:51:51 +0000] [3177] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:51:52 +0000] [3177] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:51:52 +0000] [3177] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:51:53 +0000] [3177] [ERROR] Can't connect to ('127.0.0.1', 8000)
+[2025-10-24 18:51:54 +0000] [3178] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 18:51:54 +0000] [3178] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:51:54 +0000] [3178] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:51:55 +0000] [3178] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:51:55 +0000] [3178] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:51:56 +0000] [3178] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:51:56 +0000] [3178] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:51:57 +0000] [3178] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:51:57 +0000] [3178] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:51:58 +0000] [3178] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:51:58 +0000] [3178] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:51:59 +0000] [3178] [ERROR] Can't connect to ('127.0.0.1', 8000)
+[2025-10-24 18:52:01 +0000] [3180] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 18:52:01 +0000] [3180] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:52:01 +0000] [3180] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:52:02 +0000] [3180] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:52:02 +0000] [3180] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:52:03 +0000] [3180] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:52:03 +0000] [3180] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:52:04 +0000] [3180] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:52:04 +0000] [3180] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:52:05 +0000] [3180] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:52:05 +0000] [3180] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:52:06 +0000] [3180] [ERROR] Can't connect to ('127.0.0.1', 8000)
+[2025-10-24 18:52:08 +0000] [3181] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 18:52:08 +0000] [3181] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:52:08 +0000] [3181] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:52:09 +0000] [3181] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:52:09 +0000] [3181] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:52:10 +0000] [3181] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:52:10 +0000] [3181] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:52:11 +0000] [3181] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:52:11 +0000] [3181] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:52:12 +0000] [3181] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:52:12 +0000] [3181] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:52:13 +0000] [3181] [ERROR] Can't connect to ('127.0.0.1', 8000)
+[2025-10-24 18:52:15 +0000] [3184] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 18:52:15 +0000] [3184] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:52:15 +0000] [3184] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:52:16 +0000] [3184] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:52:16 +0000] [3184] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:52:17 +0000] [3184] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 18:52:17 +0000] [3184] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 18:52:18 +0000] [3184] [INFO] Listening at: http://127.0.0.1:8000 (3184)
+[2025-10-24 18:52:18 +0000] [3184] [INFO] Using worker: sync
+[2025-10-24 18:52:18 +0000] [3185] [INFO] Booting worker with pid: 3185
+[2025-10-24 18:52:18 +0000] [3186] [INFO] Booting worker with pid: 3186
+[2025-10-24 18:52:18 +0000] [3187] [INFO] Booting worker with pid: 3187
+[2025-10-24 18:52:18 +0000] [3188] [INFO] Booting worker with pid: 3188
+[2025-10-24 18:52:18 +0000] [3189] [INFO] Booting worker with pid: 3189
+[2025-10-24 18:52:18 +0000] [3190] [INFO] Booting worker with pid: 3190
+[2025-10-24 18:52:18 +0000] [3191] [INFO] Booting worker with pid: 3191
+[2025-10-24 18:52:18 +0000] [3192] [INFO] Booting worker with pid: 3192
+[2025-10-24 18:52:18 +0000] [3193] [INFO] Booting worker with pid: 3193
+[2025-10-24 18:52:19 +0000] [3194] [INFO] Booting worker with pid: 3194
+[2025-10-24 18:52:19 +0000] [3195] [INFO] Booting worker with pid: 3195
+[2025-10-24 18:52:19 +0000] [3196] [INFO] Booting worker with pid: 3196
+[2025-10-24 18:52:19 +0000] [3197] [INFO] Booting worker with pid: 3197
+[2025-10-24 18:52:19 +0000] [3198] [INFO] Booting worker with pid: 3198
+[2025-10-24 18:52:19 +0000] [3199] [INFO] Booting worker with pid: 3199
+[2025-10-24 18:52:19 +0000] [3200] [INFO] Booting worker with pid: 3200
+[2025-10-24 18:52:19 +0000] [3201] [INFO] Booting worker with pid: 3201
+[2025-10-24 18:56:08 +0000] [3190] [INFO] Worker exiting (pid: 3190)
+[2025-10-24 18:56:08 +0000] [3185] [INFO] Worker exiting (pid: 3185)
+[2025-10-24 18:56:08 +0000] [3189] [INFO] Worker exiting (pid: 3189)
+[2025-10-24 18:56:08 +0000] [3188] [INFO] Worker exiting (pid: 3188)
+[2025-10-24 18:56:08 +0000] [3186] [INFO] Worker exiting (pid: 3186)
+[2025-10-24 18:56:08 +0000] [3187] [INFO] Worker exiting (pid: 3187)
+[2025-10-24 18:56:08 +0000] [3191] [INFO] Worker exiting (pid: 3191)
+[2025-10-24 18:56:08 +0000] [3194] [INFO] Worker exiting (pid: 3194)
+[2025-10-24 18:56:08 +0000] [3196] [INFO] Worker exiting (pid: 3196)
+[2025-10-24 18:56:08 +0000] [3192] [INFO] Worker exiting (pid: 3192)
+[2025-10-24 18:56:08 +0000] [3184] [INFO] Handling signal: term
+[2025-10-24 18:56:08 +0000] [3199] [INFO] Worker exiting (pid: 3199)
+[2025-10-24 18:56:08 +0000] [3198] [INFO] Worker exiting (pid: 3198)
+[2025-10-24 18:56:08 +0000] [3193] [INFO] Worker exiting (pid: 3193)
+[2025-10-24 18:56:08 +0000] [3200] [INFO] Worker exiting (pid: 3200)
+[2025-10-24 18:56:08 +0000] [3195] [INFO] Worker exiting (pid: 3195)
+[2025-10-24 18:56:08 +0000] [3184] [ERROR] Worker (pid:3188) was sent SIGTERM!
+[2025-10-24 18:56:08 +0000] [3184] [ERROR] Worker (pid:3191) was sent SIGTERM!
+[2025-10-24 18:56:08 +0000] [3184] [ERROR] Worker (pid:3192) was sent SIGTERM!
+[2025-10-24 18:56:08 +0000] [3184] [ERROR] Worker (pid:3194) was sent SIGTERM!
+[2025-10-24 18:56:08 +0000] [3184] [ERROR] Worker (pid:3186) was sent SIGTERM!
+[2025-10-24 18:56:08 +0000] [3197] [INFO] Worker exiting (pid: 3197)
+[2025-10-24 18:56:08 +0000] [3201] [INFO] Worker exiting (pid: 3201)
+[2025-10-24 18:56:09 +0000] [3184] [INFO] Shutting down: Master
+[2025-10-24 18:56:11 +0000] [4532] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 18:56:11 +0000] [4532] [INFO] Listening at: http://127.0.0.1:8000 (4532)
+[2025-10-24 18:56:11 +0000] [4532] [INFO] Using worker: sync
+[2025-10-24 18:56:11 +0000] [4542] [INFO] Booting worker with pid: 4542
+[2025-10-24 18:56:11 +0000] [4543] [INFO] Booting worker with pid: 4543
+[2025-10-24 18:56:11 +0000] [4544] [INFO] Booting worker with pid: 4544
+[2025-10-24 18:56:11 +0000] [4545] [INFO] Booting worker with pid: 4545
+[2025-10-24 18:56:11 +0000] [4546] [INFO] Booting worker with pid: 4546
+[2025-10-24 18:56:11 +0000] [4547] [INFO] Booting worker with pid: 4547
+[2025-10-24 18:56:11 +0000] [4548] [INFO] Booting worker with pid: 4548
+[2025-10-24 18:56:11 +0000] [4549] [INFO] Booting worker with pid: 4549
+[2025-10-24 18:56:11 +0000] [4550] [INFO] Booting worker with pid: 4550
+[2025-10-24 18:56:11 +0000] [4551] [INFO] Booting worker with pid: 4551
+[2025-10-24 18:56:11 +0000] [4552] [INFO] Booting worker with pid: 4552
+[2025-10-24 18:56:11 +0000] [4553] [INFO] Booting worker with pid: 4553
+[2025-10-24 18:56:11 +0000] [4554] [INFO] Booting worker with pid: 4554
+[2025-10-24 18:56:11 +0000] [4555] [INFO] Booting worker with pid: 4555
+[2025-10-24 18:56:12 +0000] [4556] [INFO] Booting worker with pid: 4556
+[2025-10-24 18:56:12 +0000] [4557] [INFO] Booting worker with pid: 4557
+[2025-10-24 18:56:12 +0000] [4558] [INFO] Booting worker with pid: 4558
+[2025-10-24 18:57:58 +0000] [4544] [INFO] Worker exiting (pid: 4544)
+[2025-10-24 18:57:58 +0000] [4546] [INFO] Worker exiting (pid: 4546)
+[2025-10-24 18:57:58 +0000] [4543] [INFO] Worker exiting (pid: 4543)
+[2025-10-24 18:57:58 +0000] [4548] [INFO] Worker exiting (pid: 4548)
+[2025-10-24 18:57:58 +0000] [4542] [INFO] Worker exiting (pid: 4542)
+[2025-10-24 18:57:58 +0000] [4532] [INFO] Handling signal: term
+[2025-10-24 18:57:58 +0000] [4549] [INFO] Worker exiting (pid: 4549)
+[2025-10-24 18:57:58 +0000] [4554] [INFO] Worker exiting (pid: 4554)
+[2025-10-24 18:57:58 +0000] [4545] [INFO] Worker exiting (pid: 4545)
+[2025-10-24 18:57:58 +0000] [4547] [INFO] Worker exiting (pid: 4547)
+[2025-10-24 18:57:58 +0000] [4550] [INFO] Worker exiting (pid: 4550)
+[2025-10-24 18:57:58 +0000] [4553] [INFO] Worker exiting (pid: 4553)
+[2025-10-24 18:57:58 +0000] [4551] [INFO] Worker exiting (pid: 4551)
+[2025-10-24 18:57:58 +0000] [4552] [INFO] Worker exiting (pid: 4552)
+[2025-10-24 18:57:58 +0000] [4555] [INFO] Worker exiting (pid: 4555)
+[2025-10-24 18:57:58 +0000] [4557] [INFO] Worker exiting (pid: 4557)
+[2025-10-24 18:57:58 +0000] [4556] [INFO] Worker exiting (pid: 4556)
+[2025-10-24 18:57:58 +0000] [4532] [ERROR] Worker (pid:4552) was sent SIGTERM!
+[2025-10-24 18:57:58 +0000] [4532] [ERROR] Worker (pid:4553) was sent SIGTERM!
+[2025-10-24 18:57:58 +0000] [4532] [ERROR] Worker (pid:4554) was sent SIGTERM!
+[2025-10-24 18:57:58 +0000] [4532] [ERROR] Worker (pid:4555) was sent SIGTERM!
+[2025-10-24 18:57:58 +0000] [4532] [ERROR] Worker (pid:4556) was sent SIGTERM!
+[2025-10-24 18:57:58 +0000] [4532] [ERROR] Worker (pid:4549) was sent SIGTERM!
+[2025-10-24 18:57:58 +0000] [4532] [ERROR] Worker (pid:4557) was sent SIGTERM!
+[2025-10-24 18:57:58 +0000] [4532] [ERROR] Worker (pid:4550) was sent SIGTERM!
+[2025-10-24 18:58:09 +0000] [4558] [INFO] Worker exiting (pid: 4558)
+[2025-10-24 18:58:09 +0000] [4532] [INFO] Shutting down: Master
+[2025-10-24 18:59:02 +0000] [5184] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 18:59:02 +0000] [5184] [INFO] Listening at: http://127.0.0.1:8000 (5184)
+[2025-10-24 18:59:02 +0000] [5184] [INFO] Using worker: sync
+[2025-10-24 18:59:03 +0000] [5220] [INFO] Booting worker with pid: 5220
+[2025-10-24 18:59:03 +0000] [5221] [INFO] Booting worker with pid: 5221
+[2025-10-24 18:59:03 +0000] [5222] [INFO] Booting worker with pid: 5222
+[2025-10-24 18:59:03 +0000] [5223] [INFO] Booting worker with pid: 5223
+[2025-10-24 18:59:03 +0000] [5224] [INFO] Booting worker with pid: 5224
+[2025-10-24 18:59:03 +0000] [5225] [INFO] Booting worker with pid: 5225
+[2025-10-24 18:59:03 +0000] [5226] [INFO] Booting worker with pid: 5226
+[2025-10-24 18:59:03 +0000] [5227] [INFO] Booting worker with pid: 5227
+[2025-10-24 18:59:03 +0000] [5228] [INFO] Booting worker with pid: 5228
+[2025-10-24 18:59:03 +0000] [5229] [INFO] Booting worker with pid: 5229
+[2025-10-24 18:59:03 +0000] [5230] [INFO] Booting worker with pid: 5230
+[2025-10-24 18:59:03 +0000] [5231] [INFO] Booting worker with pid: 5231
+[2025-10-24 18:59:03 +0000] [5232] [INFO] Booting worker with pid: 5232
+[2025-10-24 18:59:03 +0000] [5233] [INFO] Booting worker with pid: 5233
+[2025-10-24 18:59:03 +0000] [5234] [INFO] Booting worker with pid: 5234
+[2025-10-24 18:59:03 +0000] [5244] [INFO] Booting worker with pid: 5244
+[2025-10-24 18:59:03 +0000] [5245] [INFO] Booting worker with pid: 5245
+[2025-10-24 19:02:12 +0000] [5224] [INFO] Worker exiting (pid: 5224)
+[2025-10-24 19:02:12 +0000] [5222] [INFO] Worker exiting (pid: 5222)
+[2025-10-24 19:02:12 +0000] [5227] [INFO] Worker exiting (pid: 5227)
+[2025-10-24 19:02:12 +0000] [5221] [INFO] Worker exiting (pid: 5221)
+[2025-10-24 19:02:12 +0000] [5225] [INFO] Worker exiting (pid: 5225)
+[2025-10-24 19:02:12 +0000] [5220] [INFO] Worker exiting (pid: 5220)
+[2025-10-24 19:02:12 +0000] [5223] [INFO] Worker exiting (pid: 5223)
+[2025-10-24 19:02:12 +0000] [5184] [INFO] Handling signal: term
+[2025-10-24 19:02:12 +0000] [5226] [INFO] Worker exiting (pid: 5226)
+[2025-10-24 19:02:12 +0000] [5228] [INFO] Worker exiting (pid: 5228)
+[2025-10-24 19:02:12 +0000] [5230] [INFO] Worker exiting (pid: 5230)
+[2025-10-24 19:02:12 +0000] [5229] [INFO] Worker exiting (pid: 5229)
+[2025-10-24 19:02:12 +0000] [5234] [INFO] Worker exiting (pid: 5234)
+[2025-10-24 19:02:12 +0000] [5244] [INFO] Worker exiting (pid: 5244)
+[2025-10-24 19:02:12 +0000] [5231] [INFO] Worker exiting (pid: 5231)
+[2025-10-24 19:02:12 +0000] [5232] [INFO] Worker exiting (pid: 5232)
+[2025-10-24 19:02:12 +0000] [5233] [INFO] Worker exiting (pid: 5233)
+[2025-10-24 19:02:12 +0000] [5245] [INFO] Worker exiting (pid: 5245)
+[2025-10-24 19:02:12 +0000] [5184] [INFO] Shutting down: Master
+[2025-10-24 19:02:14 +0000] [6025] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 19:02:14 +0000] [6025] [INFO] Listening at: http://127.0.0.1:8000 (6025)
+[2025-10-24 19:02:14 +0000] [6025] [INFO] Using worker: sync
+[2025-10-24 19:02:14 +0000] [6032] [INFO] Booting worker with pid: 6032
+[2025-10-24 19:02:14 +0000] [6033] [INFO] Booting worker with pid: 6033
+[2025-10-24 19:02:14 +0000] [6034] [INFO] Booting worker with pid: 6034
+[2025-10-24 19:02:14 +0000] [6035] [INFO] Booting worker with pid: 6035
+[2025-10-24 19:02:14 +0000] [6036] [INFO] Booting worker with pid: 6036
+[2025-10-24 19:02:14 +0000] [6037] [INFO] Booting worker with pid: 6037
+[2025-10-24 19:02:14 +0000] [6038] [INFO] Booting worker with pid: 6038
+[2025-10-24 19:02:14 +0000] [6039] [INFO] Booting worker with pid: 6039
+[2025-10-24 19:02:14 +0000] [6040] [INFO] Booting worker with pid: 6040
+[2025-10-24 19:02:14 +0000] [6041] [INFO] Booting worker with pid: 6041
+[2025-10-24 19:02:14 +0000] [6042] [INFO] Booting worker with pid: 6042
+[2025-10-24 19:02:14 +0000] [6043] [INFO] Booting worker with pid: 6043
+[2025-10-24 19:02:14 +0000] [6044] [INFO] Booting worker with pid: 6044
+[2025-10-24 19:02:14 +0000] [6045] [INFO] Booting worker with pid: 6045
+[2025-10-24 19:02:14 +0000] [6046] [INFO] Booting worker with pid: 6046
+[2025-10-24 19:02:14 +0000] [6047] [INFO] Booting worker with pid: 6047
+[2025-10-24 19:02:15 +0000] [6048] [INFO] Booting worker with pid: 6048
+[2025-10-24 19:03:05 +0000] [6193] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 19:03:05 +0000] [6193] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:03:05 +0000] [6193] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:03:06 +0000] [6193] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:03:06 +0000] [6193] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:03:07 +0000] [6193] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:03:07 +0000] [6193] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:03:08 +0000] [6193] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:03:08 +0000] [6193] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:03:09 +0000] [6193] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:03:09 +0000] [6193] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:03:10 +0000] [6193] [ERROR] Can't connect to ('127.0.0.1', 8000)
+[2025-10-24 19:03:11 +0000] [6218] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 19:03:11 +0000] [6218] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:03:11 +0000] [6218] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:03:12 +0000] [6218] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:03:12 +0000] [6218] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:03:13 +0000] [6218] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:03:13 +0000] [6218] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:03:14 +0000] [6218] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:03:14 +0000] [6218] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:03:15 +0000] [6218] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:03:15 +0000] [6218] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:03:16 +0000] [6218] [ERROR] Can't connect to ('127.0.0.1', 8000)
+[2025-10-24 19:03:18 +0000] [6240] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 19:03:18 +0000] [6240] [INFO] Listening at: http://127.0.0.1:8000 (6240)
+[2025-10-24 19:03:18 +0000] [6240] [INFO] Using worker: sync
+[2025-10-24 19:03:18 +0000] [6241] [INFO] Booting worker with pid: 6241
+[2025-10-24 19:03:18 +0000] [6242] [INFO] Booting worker with pid: 6242
+[2025-10-24 19:03:18 +0000] [6243] [INFO] Booting worker with pid: 6243
+[2025-10-24 19:03:18 +0000] [6244] [INFO] Booting worker with pid: 6244
+[2025-10-24 19:03:18 +0000] [6245] [INFO] Booting worker with pid: 6245
+[2025-10-24 19:03:18 +0000] [6246] [INFO] Booting worker with pid: 6246
+[2025-10-24 19:03:19 +0000] [6247] [INFO] Booting worker with pid: 6247
+[2025-10-24 19:03:19 +0000] [6248] [INFO] Booting worker with pid: 6248
+[2025-10-24 19:03:19 +0000] [6249] [INFO] Booting worker with pid: 6249
+[2025-10-24 19:03:19 +0000] [6250] [INFO] Booting worker with pid: 6250
+[2025-10-24 19:03:19 +0000] [6257] [INFO] Booting worker with pid: 6257
+[2025-10-24 19:03:19 +0000] [6258] [INFO] Booting worker with pid: 6258
+[2025-10-24 19:03:19 +0000] [6259] [INFO] Booting worker with pid: 6259
+[2025-10-24 19:03:19 +0000] [6260] [INFO] Booting worker with pid: 6260
+[2025-10-24 19:03:19 +0000] [6261] [INFO] Booting worker with pid: 6261
+[2025-10-24 19:03:19 +0000] [6262] [INFO] Booting worker with pid: 6262
+[2025-10-24 19:03:19 +0000] [6263] [INFO] Booting worker with pid: 6263
+[2025-10-24 19:04:50 +0000] [6243] [INFO] Worker exiting (pid: 6243)
+[2025-10-24 19:04:50 +0000] [6241] [INFO] Worker exiting (pid: 6241)
+[2025-10-24 19:04:50 +0000] [6242] [INFO] Worker exiting (pid: 6242)
+[2025-10-24 19:04:50 +0000] [6245] [INFO] Worker exiting (pid: 6245)
+[2025-10-24 19:04:50 +0000] [6244] [INFO] Worker exiting (pid: 6244)
+[2025-10-24 19:04:50 +0000] [6240] [INFO] Handling signal: term
+[2025-10-24 19:04:50 +0000] [6257] [INFO] Worker exiting (pid: 6257)
+[2025-10-24 19:04:50 +0000] [6258] [INFO] Worker exiting (pid: 6258)
+[2025-10-24 19:04:50 +0000] [6246] [INFO] Worker exiting (pid: 6246)
+[2025-10-24 19:04:50 +0000] [6250] [INFO] Worker exiting (pid: 6250)
+[2025-10-24 19:04:50 +0000] [6260] [INFO] Worker exiting (pid: 6260)
+[2025-10-24 19:04:50 +0000] [6248] [INFO] Worker exiting (pid: 6248)
+[2025-10-24 19:04:50 +0000] [6247] [INFO] Worker exiting (pid: 6247)
+[2025-10-24 19:04:50 +0000] [6249] [INFO] Worker exiting (pid: 6249)
+[2025-10-24 19:04:50 +0000] [6262] [INFO] Worker exiting (pid: 6262)
+[2025-10-24 19:04:50 +0000] [6259] [INFO] Worker exiting (pid: 6259)
+[2025-10-24 19:04:50 +0000] [6263] [INFO] Worker exiting (pid: 6263)
+[2025-10-24 19:04:50 +0000] [6261] [INFO] Worker exiting (pid: 6261)
+[2025-10-24 19:04:50 +0000] [6240] [ERROR] Worker (pid:6243) was sent SIGTERM!
+[2025-10-24 19:04:50 +0000] [6240] [ERROR] Worker (pid:6249) was sent SIGTERM!
+[2025-10-24 19:04:50 +0000] [6240] [ERROR] Worker (pid:6257) was sent SIGTERM!
+[2025-10-24 19:04:50 +0000] [6240] [ERROR] Worker (pid:6258) was sent SIGTERM!
+[2025-10-24 19:04:50 +0000] [6240] [ERROR] Worker (pid:6245) was sent SIGTERM!
+[2025-10-24 19:04:50 +0000] [6240] [ERROR] Worker (pid:6259) was sent SIGTERM!
+[2025-10-24 19:04:50 +0000] [6240] [ERROR] Worker (pid:6242) was sent SIGTERM!
+--- Logging error ---
+[2025-10-24 19:04:50 +0000] [6240] [ERROR] Worker (pid:6247) was sent SIGTERM!
+[2025-10-24 19:04:50 +0000] [6240] [ERROR] Worker (pid:6248) was sent SIGTERM!
+[2025-10-24 19:04:50 +0000] [6240] [ERROR] Worker (pid:6250) was sent SIGTERM!
+[2025-10-24 19:04:50 +0000] [6240] [ERROR] Worker (pid:6260) was sent SIGTERM!
+[2025-10-24 19:04:50 +0000] [6240] [ERROR] Worker (pid:6261) was sent SIGTERM!
+[2025-10-24 19:04:50 +0000] [6240] [ERROR] Worker (pid:6262) was sent SIGTERM!
+[2025-10-24 19:04:50 +0000] [6240] [ERROR] Worker (pid:6263) was sent SIGTERM!
+[2025-10-24 19:04:50 +0000] [6240] [ERROR] Worker (pid:6244) was sent SIGTERM!
+[2025-10-24 19:04:50 +0000] [6240] [ERROR] Worker (pid:6241) was sent SIGTERM!
+Traceback (most recent call last):
+  File "/home/shubham/frappe-bench/env/lib/python3.12/site-packages/gunicorn/arbiter.py", line 225, in run
+    handler()
+  File "/home/shubham/frappe-bench/env/lib/python3.12/site-packages/gunicorn/arbiter.py", line 258, in handle_term
+    raise StopIteration
+StopIteration
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/logging/__init__.py", line 1163, in emit
+    stream.write(msg + self.terminator)
+RuntimeError: reentrant call inside <_io.BufferedWriter name='<stderr>'>
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/logging/__init__.py", line 1163, in emit
+    stream.write(msg + self.terminator)
+  File "/home/shubham/frappe-bench/env/lib/python3.12/site-packages/gunicorn/arbiter.py", line 243, in handle_chld
+    self.reap_workers()
+  File "/home/shubham/frappe-bench/env/lib/python3.12/site-packages/gunicorn/arbiter.py", line 555, in reap_workers
+    self.log.error(msg)
+  File "/home/shubham/frappe-bench/env/lib/python3.12/site-packages/gunicorn/glogging.py", line 271, in error
+    self.error_log.error(msg, *args, **kwargs)
+  File "/usr/lib/python3.12/logging/__init__.py", line 1568, in error
+    self._log(ERROR, msg, args, **kwargs)
+  File "/usr/lib/python3.12/logging/__init__.py", line 1684, in _log
+    self.handle(record)
+  File "/usr/lib/python3.12/logging/__init__.py", line 1700, in handle
+    self.callHandlers(record)
+  File "/usr/lib/python3.12/logging/__init__.py", line 1762, in callHandlers
+    hdlr.handle(record)
+  File "/usr/lib/python3.12/logging/__init__.py", line 1028, in handle
+    self.emit(record)
+  File "/usr/lib/python3.12/logging/__init__.py", line 1168, in emit
+    self.handleError(record)
+  File "/usr/lib/python3.12/logging/__init__.py", line 1081, in handleError
+    sys.stderr.write('--- Logging error ---\n')
+RuntimeError: reentrant call inside <_io.BufferedWriter name='<stderr>'>
+Call stack:
+  File "/home/shubham/frappe-bench/env/bin/gunicorn", line 7, in <module>
+    sys.exit(run())
+  File "/home/shubham/frappe-bench/env/lib/python3.12/site-packages/gunicorn/app/wsgiapp.py", line 66, in run
+    WSGIApplication("%(prog)s [OPTIONS] [APP_MODULE]", prog=prog).run()
+  File "/home/shubham/frappe-bench/env/lib/python3.12/site-packages/gunicorn/app/base.py", line 235, in run
+    super().run()
+  File "/home/shubham/frappe-bench/env/lib/python3.12/site-packages/gunicorn/app/base.py", line 71, in run
+    Arbiter(self).run()
+  File "/home/shubham/frappe-bench/env/lib/python3.12/site-packages/gunicorn/arbiter.py", line 228, in run
+    self.halt()
+  File "/home/shubham/frappe-bench/env/lib/python3.12/site-packages/gunicorn/arbiter.py", line 343, in halt
+    self.stop()
+  File "/home/shubham/frappe-bench/env/lib/python3.12/site-packages/gunicorn/arbiter.py", line 397, in stop
+    time.sleep(0.1)
+  File "/home/shubham/frappe-bench/env/lib/python3.12/site-packages/gunicorn/arbiter.py", line 243, in handle_chld
+    self.reap_workers()
+  File "/home/shubham/frappe-bench/env/lib/python3.12/site-packages/gunicorn/arbiter.py", line 555, in reap_workers
+    self.log.error(msg)
+  File "/home/shubham/frappe-bench/env/lib/python3.12/site-packages/gunicorn/glogging.py", line 271, in error
+    self.error_log.error(msg, *args, **kwargs)
+Message: 'Worker (pid:6242) was sent SIGTERM!'
+Arguments: ()
+[2025-10-24 19:05:20 +0000] [6240] [INFO] Shutting down: Master
+[2025-10-24 19:06:14 +0000] [6977] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 19:06:14 +0000] [6977] [INFO] Listening at: http://127.0.0.1:8000 (6977)
+[2025-10-24 19:06:14 +0000] [6977] [INFO] Using worker: sync
+[2025-10-24 19:06:14 +0000] [7004] [INFO] Booting worker with pid: 7004
+[2025-10-24 19:06:14 +0000] [7005] [INFO] Booting worker with pid: 7005
+[2025-10-24 19:06:14 +0000] [7006] [INFO] Booting worker with pid: 7006
+[2025-10-24 19:06:15 +0000] [7010] [INFO] Booting worker with pid: 7010
+[2025-10-24 19:06:15 +0000] [7011] [INFO] Booting worker with pid: 7011
+[2025-10-24 19:06:15 +0000] [7012] [INFO] Booting worker with pid: 7012
+[2025-10-24 19:06:15 +0000] [7013] [INFO] Booting worker with pid: 7013
+[2025-10-24 19:06:15 +0000] [7014] [INFO] Booting worker with pid: 7014
+[2025-10-24 19:06:15 +0000] [7015] [INFO] Booting worker with pid: 7015
+[2025-10-24 19:06:15 +0000] [7016] [INFO] Booting worker with pid: 7016
+[2025-10-24 19:06:15 +0000] [7017] [INFO] Booting worker with pid: 7017
+[2025-10-24 19:06:15 +0000] [7018] [INFO] Booting worker with pid: 7018
+[2025-10-24 19:06:15 +0000] [7019] [INFO] Booting worker with pid: 7019
+[2025-10-24 19:06:15 +0000] [7020] [INFO] Booting worker with pid: 7020
+[2025-10-24 19:06:15 +0000] [7021] [INFO] Booting worker with pid: 7021
+[2025-10-24 19:06:15 +0000] [7024] [INFO] Booting worker with pid: 7024
+[2025-10-24 19:06:15 +0000] [7025] [INFO] Booting worker with pid: 7025
+[2025-10-24 19:06:27 +0000] [7004] [INFO] Worker exiting (pid: 7004)
+[2025-10-24 19:06:27 +0000] [7016] [INFO] Worker exiting (pid: 7016)
+[2025-10-24 19:06:27 +0000] [7006] [INFO] Worker exiting (pid: 7006)
+[2025-10-24 19:06:27 +0000] [7010] [INFO] Worker exiting (pid: 7010)
+[2025-10-24 19:06:27 +0000] [7012] [INFO] Worker exiting (pid: 7012)
+[2025-10-24 19:06:27 +0000] [7011] [INFO] Worker exiting (pid: 7011)
+[2025-10-24 19:06:27 +0000] [7005] [INFO] Worker exiting (pid: 7005)
+[2025-10-24 19:06:27 +0000] [6977] [INFO] Handling signal: term
+[2025-10-24 19:06:27 +0000] [7017] [INFO] Worker exiting (pid: 7017)
+[2025-10-24 19:06:27 +0000] [7014] [INFO] Worker exiting (pid: 7014)
+[2025-10-24 19:06:27 +0000] [7013] [INFO] Worker exiting (pid: 7013)
+[2025-10-24 19:06:27 +0000] [7024] [INFO] Worker exiting (pid: 7024)
+[2025-10-24 19:06:27 +0000] [7019] [INFO] Worker exiting (pid: 7019)
+[2025-10-24 19:06:27 +0000] [7018] [INFO] Worker exiting (pid: 7018)
+[2025-10-24 19:06:27 +0000] [7021] [INFO] Worker exiting (pid: 7021)
+[2025-10-24 19:06:27 +0000] [7015] [INFO] Worker exiting (pid: 7015)
+[2025-10-24 19:06:27 +0000] [7020] [INFO] Worker exiting (pid: 7020)
+[2025-10-24 19:06:27 +0000] [7025] [INFO] Worker exiting (pid: 7025)
+[2025-10-24 19:06:27 +0000] [6977] [ERROR] Worker (pid:7017) was sent SIGTERM!
+[2025-10-24 19:06:27 +0000] [6977] [ERROR] Worker (pid:7005) was sent SIGTERM!
+[2025-10-24 19:06:27 +0000] [6977] [ERROR] Worker (pid:7024) was sent SIGTERM!
+[2025-10-24 19:06:27 +0000] [6977] [ERROR] Worker (pid:7012) was sent SIGTERM!
+[2025-10-24 19:06:27 +0000] [6977] [ERROR] Worker (pid:7006) was sent SIGTERM!
+[2025-10-24 19:06:27 +0000] [6977] [ERROR] Worker (pid:7015) was sent SIGTERM!
+[2025-10-24 19:06:27 +0000] [6977] [ERROR] Worker (pid:7011) was sent SIGTERM!
+[2025-10-24 19:06:27 +0000] [6977] [ERROR] Worker (pid:7019) was sent SIGTERM!
+[2025-10-24 19:06:27 +0000] [6977] [ERROR] Worker (pid:7014) was sent SIGTERM!
+[2025-10-24 19:06:27 +0000] [6977] [ERROR] Worker (pid:7020) was sent SIGTERM!
+[2025-10-24 19:06:27 +0000] [6977] [ERROR] Worker (pid:7021) was sent SIGTERM!
+[2025-10-24 19:06:27 +0000] [6977] [ERROR] Worker (pid:7018) was sent SIGTERM!
+[2025-10-24 19:06:27 +0000] [6977] [ERROR] Worker (pid:7004) was sent SIGTERM!
+[2025-10-24 19:06:27 +0000] [6977] [ERROR] Worker (pid:7025) was sent SIGTERM!
+[2025-10-24 19:06:27 +0000] [6977] [ERROR] Worker (pid:7016) was sent SIGTERM!
+[2025-10-24 19:06:27 +0000] [6977] [ERROR] Worker (pid:7010) was sent SIGTERM!
+[2025-10-24 19:06:27 +0000] [6977] [ERROR] Worker (pid:7013) was sent SIGTERM!
+[2025-10-24 19:06:27 +0000] [6977] [INFO] Shutting down: Master
+[2025-10-24 19:07:23 +0000] [7739] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 19:07:23 +0000] [7739] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:07:23 +0000] [7739] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:07:24 +0000] [7739] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:07:24 +0000] [7739] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:07:25 +0000] [7739] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:07:25 +0000] [7739] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:07:26 +0000] [7739] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:07:26 +0000] [7739] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:07:27 +0000] [7739] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:07:27 +0000] [7739] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:07:28 +0000] [7739] [ERROR] Can't connect to ('127.0.0.1', 8000)
+[2025-10-24 19:07:30 +0000] [7801] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 19:07:30 +0000] [7801] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:07:30 +0000] [7801] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:07:31 +0000] [7801] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:07:31 +0000] [7801] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:07:32 +0000] [7801] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:07:32 +0000] [7801] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:07:33 +0000] [7801] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:07:33 +0000] [7801] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:07:34 +0000] [7801] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:07:34 +0000] [7801] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:07:35 +0000] [7801] [ERROR] Can't connect to ('127.0.0.1', 8000)
+[2025-10-24 19:07:37 +0000] [7921] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 19:07:37 +0000] [7921] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:07:37 +0000] [7921] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:07:38 +0000] [7921] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:07:38 +0000] [7921] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:07:39 +0000] [7921] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:07:39 +0000] [7921] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:07:40 +0000] [7921] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:07:40 +0000] [7921] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:07:41 +0000] [7921] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:07:41 +0000] [7921] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:07:42 +0000] [7921] [ERROR] Can't connect to ('127.0.0.1', 8000)
+[2025-10-24 19:07:42 +0000] [8051] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 19:07:42 +0000] [8051] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:07:42 +0000] [8051] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:07:43 +0000] [8051] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:07:43 +0000] [8051] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:07:44 +0000] [8051] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:07:44 +0000] [8051] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:07:45 +0000] [8051] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:07:45 +0000] [8051] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:07:46 +0000] [8051] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:07:46 +0000] [8051] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:07:47 +0000] [8051] [ERROR] Can't connect to ('127.0.0.1', 8000)
+[2025-10-24 19:07:49 +0000] [8168] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 19:07:49 +0000] [8168] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:07:49 +0000] [8168] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:07:51 +0000] [8168] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:07:51 +0000] [8168] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:07:52 +0000] [8168] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:07:52 +0000] [8168] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:07:53 +0000] [8168] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:07:53 +0000] [8168] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:07:54 +0000] [8168] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:07:54 +0000] [8168] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:07:55 +0000] [8168] [ERROR] Can't connect to ('127.0.0.1', 8000)
+[2025-10-24 19:07:57 +0000] [8196] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 19:07:57 +0000] [8196] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:07:57 +0000] [8196] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:07:58 +0000] [8196] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:07:58 +0000] [8196] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:07:59 +0000] [8196] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:07:59 +0000] [8196] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:08:00 +0000] [8196] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:08:00 +0000] [8196] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:08:01 +0000] [8196] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:08:01 +0000] [8196] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:08:02 +0000] [8196] [ERROR] Can't connect to ('127.0.0.1', 8000)
+[2025-10-24 19:08:03 +0000] [8374] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 19:08:03 +0000] [8374] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:08:03 +0000] [8374] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:08:04 +0000] [8374] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:08:04 +0000] [8374] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:08:05 +0000] [8374] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:08:05 +0000] [8374] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:08:06 +0000] [8374] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:08:06 +0000] [8374] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:08:07 +0000] [8374] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:08:07 +0000] [8374] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:08:08 +0000] [8374] [ERROR] Can't connect to ('127.0.0.1', 8000)
+[2025-10-24 19:08:10 +0000] [8497] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 19:08:10 +0000] [8497] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:08:10 +0000] [8497] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:08:11 +0000] [8497] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:08:11 +0000] [8497] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:08:12 +0000] [8497] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:08:12 +0000] [8497] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:08:13 +0000] [8497] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:08:13 +0000] [8497] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:08:14 +0000] [8497] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:08:14 +0000] [8497] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:08:15 +0000] [8497] [ERROR] Can't connect to ('127.0.0.1', 8000)
+[2025-10-24 19:08:17 +0000] [8621] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 19:08:17 +0000] [8621] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:08:17 +0000] [8621] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:08:18 +0000] [8621] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:08:18 +0000] [8621] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:08:19 +0000] [8621] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:08:19 +0000] [8621] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:08:20 +0000] [8621] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:08:20 +0000] [8621] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:08:21 +0000] [8621] [ERROR] Connection in use: ('127.0.0.1', 8000)
+[2025-10-24 19:08:21 +0000] [8621] [ERROR] connection to ('127.0.0.1', 8000) failed: [Errno 98] Address already in use
+[2025-10-24 19:08:22 +0000] [8621] [ERROR] Can't connect to ('127.0.0.1', 8000)
+[2025-10-24 19:08:24 +0000] [8672] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 19:08:24 +0000] [8672] [INFO] Listening at: http://127.0.0.1:8000 (8672)
+[2025-10-24 19:08:24 +0000] [8672] [INFO] Using worker: sync
+[2025-10-24 19:08:24 +0000] [8682] [INFO] Booting worker with pid: 8682
+[2025-10-24 19:08:24 +0000] [8683] [INFO] Booting worker with pid: 8683
+[2025-10-24 19:08:24 +0000] [8684] [INFO] Booting worker with pid: 8684
+[2025-10-24 19:08:24 +0000] [8685] [INFO] Booting worker with pid: 8685
+[2025-10-24 19:08:24 +0000] [8686] [INFO] Booting worker with pid: 8686
+[2025-10-24 19:08:24 +0000] [8687] [INFO] Booting worker with pid: 8687
+[2025-10-24 19:08:24 +0000] [8688] [INFO] Booting worker with pid: 8688
+[2025-10-24 19:08:24 +0000] [8696] [INFO] Booting worker with pid: 8696
+[2025-10-24 19:08:24 +0000] [8697] [INFO] Booting worker with pid: 8697
+[2025-10-24 19:08:24 +0000] [8698] [INFO] Booting worker with pid: 8698
+[2025-10-24 19:08:25 +0000] [8699] [INFO] Booting worker with pid: 8699
+[2025-10-24 19:08:25 +0000] [8700] [INFO] Booting worker with pid: 8700
+[2025-10-24 19:08:25 +0000] [8701] [INFO] Booting worker with pid: 8701
+[2025-10-24 19:08:25 +0000] [8702] [INFO] Booting worker with pid: 8702
+[2025-10-24 19:08:25 +0000] [8703] [INFO] Booting worker with pid: 8703
+[2025-10-24 19:08:25 +0000] [8704] [INFO] Booting worker with pid: 8704
+[2025-10-24 19:08:25 +0000] [8705] [INFO] Booting worker with pid: 8705
+[2025-10-24 19:09:41 +0000] [8685] [INFO] Worker exiting (pid: 8685)
+[2025-10-24 19:09:41 +0000] [8684] [INFO] Worker exiting (pid: 8684)
+[2025-10-24 19:09:41 +0000] [8682] [INFO] Worker exiting (pid: 8682)
+[2025-10-24 19:09:41 +0000] [8686] [INFO] Worker exiting (pid: 8686)
+[2025-10-24 19:09:41 +0000] [8687] [INFO] Worker exiting (pid: 8687)
+[2025-10-24 19:09:41 +0000] [8697] [INFO] Worker exiting (pid: 8697)
+[2025-10-24 19:09:41 +0000] [8683] [INFO] Worker exiting (pid: 8683)
+[2025-10-24 19:09:41 +0000] [8672] [INFO] Handling signal: term
+[2025-10-24 19:09:41 +0000] [8700] [INFO] Worker exiting (pid: 8700)
+[2025-10-24 19:09:41 +0000] [8702] [INFO] Worker exiting (pid: 8702)
+[2025-10-24 19:09:41 +0000] [8698] [INFO] Worker exiting (pid: 8698)
+[2025-10-24 19:09:41 +0000] [8699] [INFO] Worker exiting (pid: 8699)
+[2025-10-24 19:09:41 +0000] [8704] [INFO] Worker exiting (pid: 8704)
+[2025-10-24 19:09:41 +0000] [8701] [INFO] Worker exiting (pid: 8701)
+[2025-10-24 19:09:41 +0000] [8705] [INFO] Worker exiting (pid: 8705)
+[2025-10-24 19:09:41 +0000] [8696] [INFO] Worker exiting (pid: 8696)
+[2025-10-24 19:09:41 +0000] [8672] [ERROR] Worker (pid:8685) was sent SIGTERM!
+[2025-10-24 19:09:41 +0000] [8703] [INFO] Worker exiting (pid: 8703)
+[2025-10-24 19:09:41 +0000] [8672] [ERROR] Worker (pid:8686) was sent SIGTERM!
+[2025-10-24 19:09:41 +0000] [8688] [INFO] Worker exiting (pid: 8688)
+[2025-10-24 19:09:41 +0000] [8672] [ERROR] Worker (pid:8684) was sent SIGTERM!
+[2025-10-24 19:09:41 +0000] [8672] [ERROR] Worker (pid:8701) was sent SIGTERM!
+[2025-10-24 19:09:41 +0000] [8672] [ERROR] Worker (pid:8700) was sent SIGTERM!
+[2025-10-24 19:09:41 +0000] [8672] [ERROR] Worker (pid:8687) was sent SIGTERM!
+[2025-10-24 19:09:41 +0000] [8672] [ERROR] Worker (pid:8696) was sent SIGTERM!
+[2025-10-24 19:09:41 +0000] [8672] [ERROR] Worker (pid:8682) was sent SIGTERM!
+[2025-10-24 19:09:41 +0000] [8672] [ERROR] Worker (pid:8697) was sent SIGTERM!
+[2025-10-24 19:09:41 +0000] [8672] [ERROR] Worker (pid:8688) was sent SIGTERM!
+[2025-10-24 19:09:41 +0000] [8672] [ERROR] Worker (pid:8702) was sent SIGTERM!
+[2025-10-24 19:09:41 +0000] [8672] [ERROR] Worker (pid:8703) was sent SIGTERM!
+[2025-10-24 19:09:41 +0000] [8672] [ERROR] Worker (pid:8704) was sent SIGTERM!
+[2025-10-24 19:09:41 +0000] [8672] [ERROR] Worker (pid:8698) was sent SIGTERM!
+[2025-10-24 19:09:41 +0000] [8672] [ERROR] Worker (pid:8683) was sent SIGTERM!
+[2025-10-24 19:09:41 +0000] [8672] [ERROR] Worker (pid:8705) was sent SIGTERM!
+[2025-10-24 19:09:41 +0000] [8672] [ERROR] Worker (pid:8699) was sent SIGTERM!
+[2025-10-24 19:09:41 +0000] [8672] [INFO] Shutting down: Master
+[2025-10-24 19:10:34 +0000] [9170] [INFO] Starting gunicorn 23.0.0
+[2025-10-24 19:10:34 +0000] [9170] [INFO] Listening at: http://127.0.0.1:8000 (9170)
+[2025-10-24 19:10:34 +0000] [9170] [INFO] Using worker: sync
+[2025-10-24 19:10:34 +0000] [9215] [INFO] Booting worker with pid: 9215
+[2025-10-24 19:10:34 +0000] [9216] [INFO] Booting worker with pid: 9216
+[2025-10-24 19:10:34 +0000] [9217] [INFO] Booting worker with pid: 9217
+[2025-10-24 19:10:34 +0000] [9218] [INFO] Booting worker with pid: 9218
+[2025-10-24 19:10:35 +0000] [9219] [INFO] Booting worker with pid: 9219
+[2025-10-24 19:10:35 +0000] [9220] [INFO] Booting worker with pid: 9220
+[2025-10-24 19:10:35 +0000] [9221] [INFO] Booting worker with pid: 9221
+[2025-10-24 19:10:35 +0000] [9222] [INFO] Booting worker with pid: 9222
+[2025-10-24 19:10:35 +0000] [9223] [INFO] Booting worker with pid: 9223
+[2025-10-24 19:10:35 +0000] [9224] [INFO] Booting worker with pid: 9224
+[2025-10-24 19:10:35 +0000] [9225] [INFO] Booting worker with pid: 9225
+[2025-10-24 19:10:35 +0000] [9226] [INFO] Booting worker with pid: 9226
+[2025-10-24 19:10:35 +0000] [9227] [INFO] Booting worker with pid: 9227
+[2025-10-24 19:10:35 +0000] [9228] [INFO] Booting worker with pid: 9228
+[2025-10-24 19:10:35 +0000] [9229] [INFO] Booting worker with pid: 9229
+[2025-10-24 19:10:35 +0000] [9230] [INFO] Booting worker with pid: 9230
+[2025-10-24 19:10:35 +0000] [9231] [INFO] Booting worker with pid: 9231

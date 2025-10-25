@@ -1,0 +1,657 @@
+Backup failed for Site myerp.local. Database or site_config.json may be corrupted
+Traceback with variables (most recent call last):
+  File "apps/frappe/frappe/commands/site.py", line 843, in backup
+    odb = scheduled_backup(
+      context = {'sites': ['myerp.local', 'site1.localhost'], 'force': False, 'verbose': True, 'profile': False}
+      with_files = False
+      backup_path = None
+      backup_path_db = None
+      backup_path_files = None
+      backup_path_private_files = None
+      backup_path_conf = None
+      ignore_backup_conf = False
+      verbose = True
+      compress = False
+      include = ''
+      exclude = ''
+      old_backup_metadata = False
+      scheduled_backup = <function scheduled_backup at 0x7ab1140d0400>
+      exit_code = 0
+      rollback_callback = None
+      site = 'myerp.local'
+  File "apps/frappe/frappe/utils/backups.py", line 568, in scheduled_backup
+    return new_backup(
+      older_than = 6
+      ignore_files = True
+      backup_path = None
+      backup_path_db = None
+      backup_path_files = None
+      backup_path_private_files = None
+      backup_path_conf = None
+      ignore_conf = False
+      include_doctypes = ''
+      exclude_doctypes = ''
+      compress = False
+      force = True
+      verbose = True
+      old_backup_metadata = False
+      rollback_callback = <frappe.utils.CallbackManager object at 0x7ab1138e3880>
+  File "apps/frappe/frappe/utils/backups.py", line 626, in new_backup
+    odb.get_backup(older_than, ignore_files, force=force)
+      older_than = 6
+      ignore_files = True
+      backup_path = None
+      backup_path_db = None
+      backup_path_files = None
+      backup_path_private_files = None
+      backup_path_conf = None
+      ignore_conf = False
+      include_doctypes = ''
+      exclude_doctypes = ''
+      compress = False
+      force = True
+      verbose = True
+      old_backup_metadata = False
+      rollback_callback = <frappe.utils.CallbackManager object at 0x7ab1138e3880>
+      odb = <frappe.utils.backups.BackupGenerator object at 0x7ab1138e3920>
+  File "apps/frappe/frappe/utils/backups.py", line 192, in get_backup
+    self.set_backup_file_name()
+      self = <frappe.utils.backups.BackupGenerator object at 0x7ab1138e3920>
+      older_than = 6
+      ignore_files = True
+      force = True
+      last_db = False
+      last_file = False
+      last_private_file = False
+      site_config_backup_path = False
+  File "apps/frappe/frappe/utils/backups.py", line 214, in set_backup_file_name
+    enc = "-enc" if frappe.get_system_settings("encrypt_backup") else ""
+      self = <frappe.utils.backups.BackupGenerator object at 0x7ab1138e3920>
+      partial = ''
+      ext = 'tar'
+  File "apps/frappe/frappe/__init__.py", line 2355, in get_system_settings
+    local.system_settings = system_settings = get_cached_doc("System Settings")
+      key = ********
+      system_settings = None
+  File "apps/frappe/frappe/__init__.py", line 1182, in get_cached_doc
+    doc = get_doc(*args, **kwargs)
+      args = ('System Settings',)
+      kwargs = {}
+      key = ********
+      doc = None
+  File "apps/frappe/frappe/__init__.py", line 1308, in get_doc
+    return frappe.model.document.get_doc(*args, **kwargs)
+      args = ('System Settings',)
+      kwargs = {}
+      frappe = <module 'frappe' from 'apps/frappe/frappe/__init__.py'>
+  File "apps/frappe/frappe/model/document.py", line 83, in get_doc
+    controller = get_controller(doctype)
+      args = ('System Settings',)
+      kwargs = {}
+      doctype = 'System Settings'
+  File "apps/frappe/frappe/model/base_document.py", line 71, in get_controller
+    site_controllers[doctype] = import_controller(doctype)
+      doctype = 'System Settings'
+      site_controllers = {}
+  File "apps/frappe/frappe/model/base_document.py", line 82, in import_controller
+    doctype_info = frappe.db.get_value("DocType", doctype, ("module", "custom", "is_tree"), as_dict=True)
+      doctype = 'System Settings'
+      Document = <class 'frappe.model.document.Document'>
+      NestedSet = <class 'frappe.utils.nestedset.NestedSet'>
+      module_name = 'Core'
+  File "apps/frappe/frappe/database/database.py", line 514, in get_value
+    result = self.get_values(
+      self = <frappe.database.mariadb.database.MariaDBDatabase object at 0x7ab115e52540>
+      doctype = 'DocType'
+      filters = 'System Settings'
+      fieldname = ('module', 'custom', 'is_tree')
+      ignore = None
+      as_dict = True
+      debug = False
+      order_by = 'KEEP_DEFAULT_ORDERING'
+      cache = False
+      for_update = False
+      run = True
+      pluck = False
+      distinct = False
+      skip_locked = False
+      wait = True
+  File "apps/frappe/frappe/database/database.py", line 643, in get_values
+    out = self.get_values_from_single(
+      self = <frappe.database.mariadb.database.MariaDBDatabase object at 0x7ab115e52540>
+      doctype = 'DocType'
+      filters = 'System Settings'
+      fieldname = ('module', 'custom', 'is_tree')
+      ignore = None
+      as_dict = True
+      debug = False
+      order_by = 'modified'
+      update = None
+      cache = False
+      for_update = False
+      run = True
+      pluck = False
+      distinct = False
+      limit = 1
+      skip_locked = False
+      wait = True
+      out = None
+      fields = ('module', 'custom', 'is_tree')
+  File "apps/frappe/frappe/database/database.py", line 698, in get_values_from_single
+    ).run(pluck=pluck, debug=debug, as_dict=False)
+      self = <frappe.database.mariadb.database.MariaDBDatabase object at 0x7ab115e52540>
+      fields = ('module', 'custom', 'is_tree')
+      filters = 'System Settings'
+      doctype = 'DocType'
+      as_dict = True
+      debug = False
+      update = None
+      run = True
+      pluck = False
+      distinct = False
+  File "apps/frappe/frappe/query_builder/utils.py", line 87, in execute_query
+    result = frappe.db.sql(query, params, *args, **kwargs)  # nosemgrep
+      query = 'SELECT `field`,`value` FROM `tabSingles` WHERE `field` IN (%(param1)s,%(param2)s,%(param3)s) AND `doctype`=%(param4)s'
+      args = ()
+      kwargs = {'pluck': False, 'debug': False, 'as_dict': False}
+      child_queries = []
+      params = {'param1': 'module', 'param2': 'custom', 'param3': 'is_tree', 'param4': 'DocType'}
+      execute_child_queries = <function patch_query_execute.<locals>.execute_child_queries at 0x7ab1138dcd60>
+      prepare_query = <function patch_query_execute.<locals>.prepare_query at 0x7ab1138dce00>
+  File "apps/frappe/frappe/database/database.py", line 230, in sql
+    self._cursor.execute(query, values)
+      self = <frappe.database.mariadb.database.MariaDBDatabase object at 0x7ab115e52540>
+      query = 'SELECT `field`,`value` FROM `tabSingles` WHERE `field` IN (%(param1)s,%(param2)s,%(param3)s) AND `doctype`=%(param4)s'
+      values = {'param1': 'module', 'param2': 'custom', 'param3': 'is_tree', 'param4': 'DocType'}
+      as_dict = False
+      as_list = 0
+      debug = False
+      ignore_ddl = 0
+      auto_commit = 0
+      update = None
+      explain = False
+      run = True
+      pluck = False
+      as_iterator = False
+      trace_id = None
+  File "env/lib/python3.12/site-packages/pymysql/cursors.py", line 153, in execute
+    result = self._query(query)
+      self = <pymysql.cursors.Cursor object at 0x7ab1149dbc80>
+      query = "SELECT `field`,`value` FROM `tabSingles` WHERE `field` IN ('module','custom','is_tree') AND `doctype`='DocType'"
+      args = {'param1': 'module', 'param2': 'custom', 'param3': 'is_tree', 'param4': 'DocType'}
+  File "env/lib/python3.12/site-packages/pymysql/cursors.py", line 322, in _query
+    conn.query(q)
+      self = <pymysql.cursors.Cursor object at 0x7ab1149dbc80>
+      q = "SELECT `field`,`value` FROM `tabSingles` WHERE `field` IN ('module','custom','is_tree') AND `doctype`='DocType'"
+      conn = <pymysql.connections.Connection object at 0x7ab113986570>
+  File "env/lib/python3.12/site-packages/pymysql/connections.py", line 563, in query
+    self._affected_rows = self._read_query_result(unbuffered=unbuffered)
+      self = <pymysql.connections.Connection object at 0x7ab113986570>
+      sql = b"SELECT `field`,`value` FROM `tabSingles` WHERE `field` IN ('module','custom','is_tree') AND `doctype`='DocType'"
+      unbuffered = False
+  File "env/lib/python3.12/site-packages/pymysql/connections.py", line 825, in _read_query_result
+    result.read()
+      self = <pymysql.connections.Connection object at 0x7ab113986570>
+      unbuffered = False
+      result = <pymysql.connections.MySQLResult object at 0x7ab11416a450>
+  File "env/lib/python3.12/site-packages/pymysql/connections.py", line 1199, in read
+    first_packet = self.connection._read_packet()
+      self = <pymysql.connections.MySQLResult object at 0x7ab11416a450>
+  File "env/lib/python3.12/site-packages/pymysql/connections.py", line 775, in _read_packet
+    packet.raise_for_error()
+      self = <pymysql.connections.Connection object at 0x7ab113986570>
+      packet_type = <class 'pymysql.protocol.MysqlPacket'>
+      buff = bytearray(b"\xffz\x04#42S02Table \'_7adfb4b7b7c5eebf.tabSingles\' doesn\'t exist")
+      packet_header = b';\x00\x00\x01'
+      btrl = 59
+      btrh = 0
+      packet_number = 1
+      bytes_to_read = 59
+      recv_data = b"\xffz\x04#42S02Table '_7adfb4b7b7c5eebf.tabSingles' doesn't exist"
+      packet = <pymysql.protocol.MysqlPacket object at 0x7ab112d0e170>
+  File "env/lib/python3.12/site-packages/pymysql/protocol.py", line 219, in raise_for_error
+    err.raise_mysql_exception(self._data)
+      self = <pymysql.protocol.MysqlPacket object at 0x7ab112d0e170>
+      errno = 1146
+  File "env/lib/python3.12/site-packages/pymysql/err.py", line 150, in raise_mysql_exception
+    raise errorclass(errno, errval)
+      data = b"\xffz\x04#42S02Table '_7adfb4b7b7c5eebf.tabSingles' doesn't exist"
+      errno = 1146
+      errval = "Table '_7adfb4b7b7c5eebf.tabSingles' doesn't exist"
+      errorclass = <class 'pymysql.err.ProgrammingError'>
+pymysql.err.ProgrammingError: (1146, "Table '_7adfb4b7b7c5eebf.tabSingles' doesn't exist")
+Backup failed for Site site1.localhost. Database or site_config.json may be corrupted
+Traceback with variables (most recent call last):
+  File "apps/frappe/frappe/commands/site.py", line 843, in backup
+    odb = scheduled_backup(
+      context = {'sites': ['myerp.local', 'site1.localhost'], 'force': False, 'verbose': True, 'profile': False}
+      with_files = False
+      backup_path = None
+      backup_path_db = None
+      backup_path_files = None
+      backup_path_private_files = None
+      backup_path_conf = None
+      ignore_backup_conf = False
+      verbose = True
+      compress = False
+      include = ''
+      exclude = ''
+      old_backup_metadata = False
+      scheduled_backup = <function scheduled_backup at 0x7ab1140d0400>
+      exit_code = 1
+      rollback_callback = None
+      site = 'site1.localhost'
+  File "apps/frappe/frappe/utils/backups.py", line 568, in scheduled_backup
+    return new_backup(
+      older_than = 6
+      ignore_files = True
+      backup_path = None
+      backup_path_db = None
+      backup_path_files = None
+      backup_path_private_files = None
+      backup_path_conf = None
+      ignore_conf = False
+      include_doctypes = ''
+      exclude_doctypes = ''
+      compress = False
+      force = True
+      verbose = True
+      old_backup_metadata = False
+      rollback_callback = <frappe.utils.CallbackManager object at 0x7ab115e52530>
+  File "apps/frappe/frappe/utils/backups.py", line 626, in new_backup
+    odb.get_backup(older_than, ignore_files, force=force)
+      older_than = 6
+      ignore_files = True
+      backup_path = None
+      backup_path_db = None
+      backup_path_files = None
+      backup_path_private_files = None
+      backup_path_conf = None
+      ignore_conf = False
+      include_doctypes = ''
+      exclude_doctypes = ''
+      compress = False
+      force = True
+      verbose = True
+      old_backup_metadata = False
+      rollback_callback = <frappe.utils.CallbackManager object at 0x7ab115e52530>
+      odb = <frappe.utils.backups.BackupGenerator object at 0x7ab11698a750>
+  File "apps/frappe/frappe/utils/backups.py", line 192, in get_backup
+    self.set_backup_file_name()
+      self = <frappe.utils.backups.BackupGenerator object at 0x7ab11698a750>
+      older_than = 6
+      ignore_files = True
+      force = True
+      last_db = False
+      last_file = False
+      last_private_file = False
+      site_config_backup_path = False
+  File "apps/frappe/frappe/utils/backups.py", line 214, in set_backup_file_name
+    enc = "-enc" if frappe.get_system_settings("encrypt_backup") else ""
+      self = <frappe.utils.backups.BackupGenerator object at 0x7ab11698a750>
+      partial = ''
+      ext = 'tar'
+  File "apps/frappe/frappe/__init__.py", line 2355, in get_system_settings
+    local.system_settings = system_settings = get_cached_doc("System Settings")
+      key = ********
+      system_settings = None
+  File "apps/frappe/frappe/__init__.py", line 1182, in get_cached_doc
+    doc = get_doc(*args, **kwargs)
+      args = ('System Settings',)
+      kwargs = {}
+      key = ********
+      doc = None
+  File "apps/frappe/frappe/__init__.py", line 1308, in get_doc
+    return frappe.model.document.get_doc(*args, **kwargs)
+      args = ('System Settings',)
+      kwargs = {}
+      frappe = <module 'frappe' from 'apps/frappe/frappe/__init__.py'>
+  File "apps/frappe/frappe/model/document.py", line 83, in get_doc
+    controller = get_controller(doctype)
+      args = ('System Settings',)
+      kwargs = {}
+      doctype = 'System Settings'
+  File "apps/frappe/frappe/model/base_document.py", line 71, in get_controller
+    site_controllers[doctype] = import_controller(doctype)
+      doctype = 'System Settings'
+      site_controllers = {}
+  File "apps/frappe/frappe/model/base_document.py", line 82, in import_controller
+    doctype_info = frappe.db.get_value("DocType", doctype, ("module", "custom", "is_tree"), as_dict=True)
+      doctype = 'System Settings'
+      Document = <class 'frappe.model.document.Document'>
+      NestedSet = <class 'frappe.utils.nestedset.NestedSet'>
+      module_name = 'Core'
+  File "apps/frappe/frappe/database/database.py", line 514, in get_value
+    result = self.get_values(
+      self = <frappe.database.mariadb.database.MariaDBDatabase object at 0x7ab1139853d0>
+      doctype = 'DocType'
+      filters = 'System Settings'
+      fieldname = ('module', 'custom', 'is_tree')
+      ignore = None
+      as_dict = True
+      debug = False
+      order_by = 'KEEP_DEFAULT_ORDERING'
+      cache = False
+      for_update = False
+      run = True
+      pluck = False
+      distinct = False
+      skip_locked = False
+      wait = True
+  File "apps/frappe/frappe/database/database.py", line 643, in get_values
+    out = self.get_values_from_single(
+      self = <frappe.database.mariadb.database.MariaDBDatabase object at 0x7ab1139853d0>
+      doctype = 'DocType'
+      filters = 'System Settings'
+      fieldname = ('module', 'custom', 'is_tree')
+      ignore = None
+      as_dict = True
+      debug = False
+      order_by = 'modified'
+      update = None
+      cache = False
+      for_update = False
+      run = True
+      pluck = False
+      distinct = False
+      limit = 1
+      skip_locked = False
+      wait = True
+      out = None
+      fields = ('module', 'custom', 'is_tree')
+  File "apps/frappe/frappe/database/database.py", line 698, in get_values_from_single
+    ).run(pluck=pluck, debug=debug, as_dict=False)
+      self = <frappe.database.mariadb.database.MariaDBDatabase object at 0x7ab1139853d0>
+      fields = ('module', 'custom', 'is_tree')
+      filters = 'System Settings'
+      doctype = 'DocType'
+      as_dict = True
+      debug = False
+      update = None
+      run = True
+      pluck = False
+      distinct = False
+  File "apps/frappe/frappe/query_builder/utils.py", line 87, in execute_query
+    result = frappe.db.sql(query, params, *args, **kwargs)  # nosemgrep
+      query = 'SELECT `field`,`value` FROM `tabSingles` WHERE `field` IN (%(param1)s,%(param2)s,%(param3)s) AND `doctype`=%(param4)s'
+      args = ()
+      kwargs = {'pluck': False, 'debug': False, 'as_dict': False}
+      child_queries = []
+      params = {'param1': 'module', 'param2': 'custom', 'param3': 'is_tree', 'param4': 'DocType'}
+      execute_child_queries = <function patch_query_execute.<locals>.execute_child_queries at 0x7ab1138dcd60>
+      prepare_query = <function patch_query_execute.<locals>.prepare_query at 0x7ab1138dce00>
+  File "apps/frappe/frappe/database/database.py", line 230, in sql
+    self._cursor.execute(query, values)
+      self = <frappe.database.mariadb.database.MariaDBDatabase object at 0x7ab1139853d0>
+      query = 'SELECT `field`,`value` FROM `tabSingles` WHERE `field` IN (%(param1)s,%(param2)s,%(param3)s) AND `doctype`=%(param4)s'
+      values = {'param1': 'module', 'param2': 'custom', 'param3': 'is_tree', 'param4': 'DocType'}
+      as_dict = False
+      as_list = 0
+      debug = False
+      ignore_ddl = 0
+      auto_commit = 0
+      update = None
+      explain = False
+      run = True
+      pluck = False
+      as_iterator = False
+      trace_id = None
+  File "env/lib/python3.12/site-packages/pymysql/cursors.py", line 153, in execute
+    result = self._query(query)
+      self = <pymysql.cursors.Cursor object at 0x7ab1153da630>
+      query = "SELECT `field`,`value` FROM `tabSingles` WHERE `field` IN ('module','custom','is_tree') AND `doctype`='DocType'"
+      args = {'param1': 'module', 'param2': 'custom', 'param3': 'is_tree', 'param4': 'DocType'}
+  File "env/lib/python3.12/site-packages/pymysql/cursors.py", line 322, in _query
+    conn.query(q)
+      self = <pymysql.cursors.Cursor object at 0x7ab1153da630>
+      q = "SELECT `field`,`value` FROM `tabSingles` WHERE `field` IN ('module','custom','is_tree') AND `doctype`='DocType'"
+      conn = <pymysql.connections.Connection object at 0x7ab11416a450>
+  File "env/lib/python3.12/site-packages/pymysql/connections.py", line 563, in query
+    self._affected_rows = self._read_query_result(unbuffered=unbuffered)
+      self = <pymysql.connections.Connection object at 0x7ab11416a450>
+      sql = b"SELECT `field`,`value` FROM `tabSingles` WHERE `field` IN ('module','custom','is_tree') AND `doctype`='DocType'"
+      unbuffered = False
+  File "env/lib/python3.12/site-packages/pymysql/connections.py", line 825, in _read_query_result
+    result.read()
+      self = <pymysql.connections.Connection object at 0x7ab11416a450>
+      unbuffered = False
+      result = <pymysql.connections.MySQLResult object at 0x7ab112d28500>
+  File "env/lib/python3.12/site-packages/pymysql/connections.py", line 1199, in read
+    first_packet = self.connection._read_packet()
+      self = <pymysql.connections.MySQLResult object at 0x7ab112d28500>
+  File "env/lib/python3.12/site-packages/pymysql/connections.py", line 775, in _read_packet
+    packet.raise_for_error()
+      self = <pymysql.connections.Connection object at 0x7ab11416a450>
+      packet_type = <class 'pymysql.protocol.MysqlPacket'>
+      buff = bytearray(b"\xffz\x04#42S02Table \'_7adfb4b7b7c5eebf.tabSingles\' doesn\'t exist")
+      packet_header = b';\x00\x00\x01'
+      btrl = 59
+      btrh = 0
+      packet_number = 1
+      bytes_to_read = 59
+      recv_data = b"\xffz\x04#42S02Table '_7adfb4b7b7c5eebf.tabSingles' doesn't exist"
+      packet = <pymysql.protocol.MysqlPacket object at 0x7ab112d29e40>
+  File "env/lib/python3.12/site-packages/pymysql/protocol.py", line 219, in raise_for_error
+    err.raise_mysql_exception(self._data)
+      self = <pymysql.protocol.MysqlPacket object at 0x7ab112d29e40>
+      errno = 1146
+  File "env/lib/python3.12/site-packages/pymysql/err.py", line 150, in raise_mysql_exception
+    raise errorclass(errno, errval)
+      data = b"\xffz\x04#42S02Table '_7adfb4b7b7c5eebf.tabSingles' doesn't exist"
+      errno = 1146
+      errval = "Table '_7adfb4b7b7c5eebf.tabSingles' doesn't exist"
+      errorclass = <class 'pymysql.err.ProgrammingError'>
+pymysql.err.ProgrammingError: (1146, "Table '_7adfb4b7b7c5eebf.tabSingles' doesn't exist")
+set -o pipefail; /usr/bin/mariadb-dump --user=_7adfb4b7b7c5eebf --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _7adfb4b7b7c5eebf | /usr/bin/gzip >> ./myerp.local/private/backups/20251025_113043-myerp_local-database.sql.gz
+
+Backup Summary for myerp.local at 2025-10-25 11:30:46.691742
+Config  : ./myerp.local/private/backups/20251025_113043-myerp_local-site_config_backup.json 94.0B
+Database: ./myerp.local/private/backups/20251025_113043-myerp_local-database.sql.gz         768.1KiB
+Backup for Site myerp.local has been successfully completed
+Backup failed for Site site1.localhost. Database or site_config.json may be corrupted
+Traceback with variables (most recent call last):
+  File "apps/frappe/frappe/commands/site.py", line 843, in backup
+    odb = scheduled_backup(
+      context = {'sites': ['myerp.local', 'site1.localhost'], 'force': False, 'verbose': True, 'profile': False}
+      with_files = False
+      backup_path = None
+      backup_path_db = None
+      backup_path_files = None
+      backup_path_private_files = None
+      backup_path_conf = None
+      ignore_backup_conf = False
+      verbose = True
+      compress = False
+      include = ''
+      exclude = ''
+      old_backup_metadata = False
+      scheduled_backup = <function scheduled_backup at 0x788f72708400>
+      exit_code = 0
+      rollback_callback = None
+      site = 'site1.localhost'
+      odb = <frappe.utils.backups.BackupGenerator object at 0x788f726f75c0>
+  File "apps/frappe/frappe/utils/backups.py", line 568, in scheduled_backup
+    return new_backup(
+      older_than = 6
+      ignore_files = True
+      backup_path = None
+      backup_path_db = None
+      backup_path_files = None
+      backup_path_private_files = None
+      backup_path_conf = None
+      ignore_conf = False
+      include_doctypes = ''
+      exclude_doctypes = ''
+      compress = False
+      force = True
+      verbose = True
+      old_backup_metadata = False
+      rollback_callback = <frappe.utils.CallbackManager object at 0x788f726f4b80>
+  File "apps/frappe/frappe/utils/backups.py", line 605, in new_backup
+    odb = BackupGenerator(
+      older_than = 6
+      ignore_files = True
+      backup_path = None
+      backup_path_db = None
+      backup_path_files = None
+      backup_path_private_files = None
+      backup_path_conf = None
+      ignore_conf = False
+      include_doctypes = ''
+      exclude_doctypes = ''
+      compress = False
+      force = True
+      verbose = True
+      old_backup_metadata = False
+      rollback_callback = <frappe.utils.CallbackManager object at 0x788f726f4b80>
+  File "apps/frappe/frappe/utils/backups.py", line 89, in __init__
+    self.setup_backup_tables()
+      self = <frappe.utils.backups.BackupGenerator object at 0x788f7388a030>
+      db_name = '_a3143c890a806087'
+      user = '_a3143c890a806087'
+      password = ********
+      backup_path = None
+      backup_path_db = None
+      backup_path_files = None
+      backup_path_private_files = None
+      db_socket = None
+      db_host = '127.0.0.1'
+      db_port = '3306'
+      db_type = 'mariadb'
+      backup_path_conf = None
+      ignore_conf = False
+      compress_files = False
+      include_doctypes = ''
+      exclude_doctypes = ''
+      verbose = True
+      old_backup_metadata = False
+      rollback_callback = <frappe.utils.CallbackManager object at 0x788f726f4b80>
+      site = 'site1.localhost'
+  File "apps/frappe/frappe/utils/backups.py", line 121, in setup_backup_tables
+    existing_tables = frappe.db.get_tables()
+      self = <frappe.utils.backups.BackupGenerator object at 0x788f7388a030>
+  File "apps/frappe/frappe/database/mariadb/database.py", line 491, in get_tables
+    .run(pluck=True)
+      self = <frappe.database.mariadb.database.MariaDBDatabase object at 0x788f726f7770>
+      cached = True
+      to_query = True
+      tables = None
+      information_schema = <pypika.queries.Schema object at 0x788f727a1160>
+  File "apps/frappe/frappe/query_builder/utils.py", line 87, in execute_query
+    result = frappe.db.sql(query, params, *args, **kwargs)  # nosemgrep
+      query = 'SELECT `table_name` FROM `information_schema`.`tables` WHERE `table_schema`=%(param1)s'
+      args = ()
+      kwargs = {'pluck': True}
+      child_queries = []
+      params = {'param1': '_a3143c890a806087'}
+      execute_child_queries = <function patch_query_execute.<locals>.execute_child_queries at 0x788f726f0d60>
+      prepare_query = <function patch_query_execute.<locals>.prepare_query at 0x788f726f0e00>
+  File "apps/frappe/frappe/database/database.py", line 207, in sql
+    self.connect()
+      self = <frappe.database.mariadb.database.MariaDBDatabase object at 0x788f726f7770>
+      query = 'SELECT `table_name` FROM `information_schema`.`tables` WHERE `table_schema`=%(param1)s'
+      values = {'param1': '_a3143c890a806087'}
+      as_dict = 0
+      as_list = 0
+      debug = False
+      ignore_ddl = 0
+      auto_commit = 0
+      update = None
+      explain = False
+      run = True
+      pluck = True
+      as_iterator = False
+  File "apps/frappe/frappe/database/database.py", line 112, in connect
+    self._conn: MariadbConnection | PostgresConnection = self.get_connection()
+      self = <frappe.database.mariadb.database.MariaDBDatabase object at 0x788f726f7770>
+  File "apps/frappe/frappe/database/mariadb/database.py", line 108, in get_connection
+    conn = self._get_connection()
+      self = <frappe.database.mariadb.database.MariaDBDatabase object at 0x788f726f7770>
+  File "apps/frappe/frappe/database/mariadb/database.py", line 114, in _get_connection
+    return self.create_connection()
+      self = <frappe.database.mariadb.database.MariaDBDatabase object at 0x788f726f7770>
+  File "apps/frappe/frappe/database/mariadb/database.py", line 117, in create_connection
+    return pymysql.connect(**self.get_connection_settings())
+      self = <frappe.database.mariadb.database.MariaDBDatabase object at 0x788f726f7770>
+  File "env/lib/python3.12/site-packages/pymysql/connections.py", line 361, in __init__
+    self.connect()
+      self = <pymysql.connections.Connection object at 0x788f726f4b60>
+      user = '_a3143c890a806087'
+      password = ********
+      host = '127.0.0.1'
+      database = '_a3143c890a806087'
+      unix_socket = None
+      port = 3306
+      charset = 'utf8mb4'
+      collation = 'utf8mb4_unicode_ci'
+      sql_mode = None
+      read_default_file = None
+      conv = {<class 'bool'>: <function escape_bool at 0x788f72604900>, <class 'int'>: <function escape_int at 0x788f726049a0>, <class 'float'>: <function escape_float at 0x788f72604a40>, <class 'str'>: <function escape_str at 0x788f72604cc0>, <class 'bytes'>: <function escape_bytes at 0x788f72604c20>, <class 'tuple'>: <function escape_sequence at 0x788f726047c0>, <class 'list'>: <function escape_sequence at 0x788f726047c0>, <class 'set'>: <function escape_sequence at 0x788f726047c0>, <class 'frozenset'>: <function escape_sequence at 0x788f726047c0>, <class 'dict'>: <function escape_dict at 0x788f72604720>, <class 'NoneType'>: <function escape_None at 0x788f72604d60>, <class 'datetime.date'>: <function escape_date at 0x788f72604fe0>, <class 'datetime.datetime'>: <function escape_datetime at 0x788f72604f40>, <class 'datetime.timedelta'>: <function escape_timedelta at 0x788f72604e00>, <class 'datetime.time'>: <function escape_time at 0x788f72604ea0>, <class 'time.struct_time'>: <function escape_struc...
+      use_unicode = True
+      client_flag = 3842573
+      cursorclass = <class 'pymysql.cursors.Cursor'>
+      init_command = None
+      connect_timeout = 10
+      read_default_group = None
+      autocommit = False
+      local_infile = False
+      max_allowed_packet = 16777216
+      defer_connect = False
+      auth_plugin_map = None
+      read_timeout = None
+      write_timeout = None
+      bind_address = None
+      binary_prefix = False
+      program_name = None
+      server_public_key = ********
+      ssl = None
+      ssl_ca = None
+      ssl_cert = None
+      ssl_disabled = None
+      ssl_key = ********
+      ssl_key_password = ********
+      ssl_verify_cert = None
+      ssl_verify_identity = None
+      compress = None
+      named_pipe = None
+      passwd = ********
+      db = None
+  File "env/lib/python3.12/site-packages/pymysql/connections.py", line 669, in connect
+    self._request_authentication()
+      self = <pymysql.connections.Connection object at 0x788f726f4b60>
+      sock = <socket.socket [closed] fd=-1, family=2, type=1, proto=6>
+      kwargs = {}
+  File "env/lib/python3.12/site-packages/pymysql/connections.py", line 957, in _request_authentication
+    auth_packet = self._read_packet()
+      self = <pymysql.connections.Connection object at 0x788f726f4b60>
+      charset_id = 45
+      data_init = b'\r\xa2:\x00\xff\xff\xff\x00-\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+      data = b'\r\xa2:\x00\xff\xff\xff\x00-\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00_a3143c890a806087\x00\x14B\x13d}\xba9\x89F\xc2\xdeB\x97\x0e%P\xd1p\xd2v\xce_a3143c890a806087\x00mysql_native_password\x006\x0c_client_name\x07pymysql\x0f_client_version\x051.1.1\x04_pid\x0511381'
+      authresp = b'B\x13d}\xba9\x89F\xc2\xdeB\x97\x0e%P\xd1p\xd2v\xce'
+      plugin_name = b'mysql_native_password'
+      connect_attrs = b'\x0c_client_name\x07pymysql\x0f_client_version\x051.1.1\x04_pid\x0511381'
+      k = b'_pid'
+      v = b'11381'
+  File "env/lib/python3.12/site-packages/pymysql/connections.py", line 775, in _read_packet
+    packet.raise_for_error()
+      self = <pymysql.connections.Connection object at 0x788f726f4b60>
+      packet_type = <class 'pymysql.protocol.MysqlPacket'>
+      buff = bytearray(b"\xff\x15\x04#28000Access denied for user \'_a3143c890a806087\'@\'localhost\' (using password: YES)")
+      packet_header = b'U\x00\x00\x02'
+      btrl = 85
+      btrh = 0
+      packet_number = 2
+      bytes_to_read = 85
+      recv_data = b"\xff\x15\x04#28000Access denied for user '_a3143c890a806087'@'localhost' (using password: YES)"
+      packet = <pymysql.protocol.MysqlPacket object at 0x788f71b2b250>
+  File "env/lib/python3.12/site-packages/pymysql/protocol.py", line 219, in raise_for_error
+    err.raise_mysql_exception(self._data)
+      self = <pymysql.protocol.MysqlPacket object at 0x788f71b2b250>
+      errno = 1045
+  File "env/lib/python3.12/site-packages/pymysql/err.py", line 150, in raise_mysql_exception
+    raise errorclass(errno, errval)
+      data = b"\xff\x15\x04#28000Access denied for user '_a3143c890a806087'@'localhost' (using password: YES)"
+      errno = 1045
+      errval = "Access denied for user '_a3143c890a806087'@'localhost' (using password: YES)"
+      errorclass = <class 'pymysql.err.OperationalError'>
+pymysql.err.OperationalError: (1045, "Access denied for user '_a3143c890a806087'@'localhost' (using password: YES)")

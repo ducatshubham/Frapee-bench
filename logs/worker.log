@@ -1,0 +1,502 @@
+2025-10-24 12:36:29,317 Worker rq:worker:50ad23373a9d45cbb08d903f1123dd3b started with PID 34029, version 1.15.1
+2025-10-24 12:36:29,317 Subscribing to channel rq:pubsub:50ad23373a9d45cbb08d903f1123dd3b
+2025-10-24 12:36:29,318 Worker rq:worker:b4589979f50e4c67b0537d63a06b8839 started with PID 34030, version 1.15.1
+2025-10-24 12:36:29,318 *** Listening on home-shubham-frappe-bench:short, home-shubham-frappe-bench:default...
+2025-10-24 12:36:29,318 Subscribing to channel rq:pubsub:b4589979f50e4c67b0537d63a06b8839
+2025-10-24 12:36:29,319 Cleaning registries for queue: home-shubham-frappe-bench:short
+2025-10-24 12:36:29,319 *** Listening on home-shubham-frappe-bench:long, home-shubham-frappe-bench:default, home-shubham-frappe-bench:short...
+2025-10-24 12:36:29,320 Cleaning registries for queue: home-shubham-frappe-bench:long
+2025-10-24 12:36:29,320 Cleaning registries for queue: home-shubham-frappe-bench:default
+2025-10-24 12:38:04,206 Worker 50ad23373a9d45cbb08d903f1123dd3b [PID 34029]: warm shut down requested
+2025-10-24 12:38:04,206 Worker b4589979f50e4c67b0537d63a06b8839 [PID 34030]: warm shut down requested
+[91mPlease make sure that Redis Queue runs @ redis://127.0.0.1:11000. Redis reported error: MISCONF Redis is configured to save RDB snapshots, but it's currently unable to persist to disk. Commands that may modify the data set are disabled, because this instance is configured to report errors during writes if RDB snapshotting fails (stop-writes-on-bgsave-error option). Please check the Redis logs for details about the RDB error.[0m
+[91mPlease make sure that Redis Queue runs @ redis://127.0.0.1:11000. Redis reported error: MISCONF Redis is configured to save RDB snapshots, but it's currently unable to persist to disk. Commands that may modify the data set are disabled, because this instance is configured to report errors during writes if RDB snapshotting fails (stop-writes-on-bgsave-error option). Please check the Redis logs for details about the RDB error.[0m
+[91mPlease make sure that Redis Queue runs @ redis://127.0.0.1:11000. Redis reported error: MISCONF Redis is configured to save RDB snapshots, but it's currently unable to persist to disk. Commands that may modify the data set are disabled, because this instance is configured to report errors during writes if RDB snapshotting fails (stop-writes-on-bgsave-error option). Please check the Redis logs for details about the RDB error.[0m
+[91mPlease make sure that Redis Queue runs @ redis://127.0.0.1:11000. Redis reported error: MISCONF Redis is configured to save RDB snapshots, but it's currently unable to persist to disk. Commands that may modify the data set are disabled, because this instance is configured to report errors during writes if RDB snapshotting fails (stop-writes-on-bgsave-error option). Please check the Redis logs for details about the RDB error.[0m
+[91mPlease make sure that Redis Queue runs @ redis://127.0.0.1:11000. Redis reported error: MISCONF Redis is configured to save RDB snapshots, but it's currently unable to persist to disk. Commands that may modify the data set are disabled, because this instance is configured to report errors during writes if RDB snapshotting fails (stop-writes-on-bgsave-error option). Please check the Redis logs for details about the RDB error.[0m
+[91mPlease make sure that Redis Queue runs @ redis://127.0.0.1:11000. Redis reported error: MISCONF Redis is configured to save RDB snapshots, but it's currently unable to persist to disk. Commands that may modify the data set are disabled, because this instance is configured to report errors during writes if RDB snapshotting fails (stop-writes-on-bgsave-error option). Please check the Redis logs for details about the RDB error.[0m
+[91mPlease make sure that Redis Queue runs @ redis://127.0.0.1:11000. Redis reported error: MISCONF Redis is configured to save RDB snapshots, but it's currently unable to persist to disk. Commands that may modify the data set are disabled, because this instance is configured to report errors during writes if RDB snapshotting fails (stop-writes-on-bgsave-error option). Please check the Redis logs for details about the RDB error.[0m
+[91mPlease make sure that Redis Queue runs @ redis://127.0.0.1:11000. Redis reported error: MISCONF Redis is configured to save RDB snapshots, but it's currently unable to persist to disk. Commands that may modify the data set are disabled, because this instance is configured to report errors during writes if RDB snapshotting fails (stop-writes-on-bgsave-error option). Please check the Redis logs for details about the RDB error.[0m
+[91mPlease make sure that Redis Queue runs @ redis://127.0.0.1:11000. Redis reported error: MISCONF Redis is configured to save RDB snapshots, but it's currently unable to persist to disk. Commands that may modify the data set are disabled, because this instance is configured to report errors during writes if RDB snapshotting fails (stop-writes-on-bgsave-error option). Please check the Redis logs for details about the RDB error.[0m
+[91mPlease make sure that Redis Queue runs @ redis://127.0.0.1:11000. Redis reported error: MISCONF Redis is configured to save RDB snapshots, but it's currently unable to persist to disk. Commands that may modify the data set are disabled, because this instance is configured to report errors during writes if RDB snapshotting fails (stop-writes-on-bgsave-error option). Please check the Redis logs for details about the RDB error.[0m
+[91mPlease make sure that Redis Queue runs @ redis://127.0.0.1:11000. Redis reported error: MISCONF Redis is configured to save RDB snapshots, but it's currently unable to persist to disk. Commands that may modify the data set are disabled, because this instance is configured to report errors during writes if RDB snapshotting fails (stop-writes-on-bgsave-error option). Please check the Redis logs for details about the RDB error.[0m
+[91mPlease make sure that Redis Queue runs @ redis://127.0.0.1:11000. Redis reported error: MISCONF Redis is configured to save RDB snapshots, but it's currently unable to persist to disk. Commands that may modify the data set are disabled, because this instance is configured to report errors during writes if RDB snapshotting fails (stop-writes-on-bgsave-error option). Please check the Redis logs for details about the RDB error.[0m
+[91mPlease make sure that Redis Queue runs @ redis://127.0.0.1:11000. Redis reported error: MISCONF Redis is configured to save RDB snapshots, but it's currently unable to persist to disk. Commands that may modify the data set are disabled, because this instance is configured to report errors during writes if RDB snapshotting fails (stop-writes-on-bgsave-error option). Please check the Redis logs for details about the RDB error.[0m
+[91mPlease make sure that Redis Queue runs @ redis://127.0.0.1:11000. Redis reported error: MISCONF Redis is configured to save RDB snapshots, but it's currently unable to persist to disk. Commands that may modify the data set are disabled, because this instance is configured to report errors during writes if RDB snapshotting fails (stop-writes-on-bgsave-error option). Please check the Redis logs for details about the RDB error.[0m
+[91mPlease make sure that Redis Queue runs @ redis://127.0.0.1:11000. Redis reported error: MISCONF Redis is configured to save RDB snapshots, but it's currently unable to persist to disk. Commands that may modify the data set are disabled, because this instance is configured to report errors during writes if RDB snapshotting fails (stop-writes-on-bgsave-error option). Please check the Redis logs for details about the RDB error.[0m
+[91mPlease make sure that Redis Queue runs @ redis://127.0.0.1:11000. Redis reported error: MISCONF Redis is configured to save RDB snapshots, but it's currently unable to persist to disk. Commands that may modify the data set are disabled, because this instance is configured to report errors during writes if RDB snapshotting fails (stop-writes-on-bgsave-error option). Please check the Redis logs for details about the RDB error.[0m
+[91mPlease make sure that Redis Queue runs @ redis://127.0.0.1:11000. Redis reported error: MISCONF Redis is configured to save RDB snapshots, but it's currently unable to persist to disk. Commands that may modify the data set are disabled, because this instance is configured to report errors during writes if RDB snapshotting fails (stop-writes-on-bgsave-error option). Please check the Redis logs for details about the RDB error.[0m
+[91mPlease make sure that Redis Queue runs @ redis://127.0.0.1:11000. Redis reported error: MISCONF Redis is configured to save RDB snapshots, but it's currently unable to persist to disk. Commands that may modify the data set are disabled, because this instance is configured to report errors during writes if RDB snapshotting fails (stop-writes-on-bgsave-error option). Please check the Redis logs for details about the RDB error.[0m
+[91mPlease make sure that Redis Queue runs @ redis://127.0.0.1:11000. Redis reported error: MISCONF Redis is configured to save RDB snapshots, but it's currently unable to persist to disk. Commands that may modify the data set are disabled, because this instance is configured to report errors during writes if RDB snapshotting fails (stop-writes-on-bgsave-error option). Please check the Redis logs for details about the RDB error.[0m
+[91mPlease make sure that Redis Queue runs @ redis://127.0.0.1:11000. Redis reported error: MISCONF Redis is configured to save RDB snapshots, but it's currently unable to persist to disk. Commands that may modify the data set are disabled, because this instance is configured to report errors during writes if RDB snapshotting fails (stop-writes-on-bgsave-error option). Please check the Redis logs for details about the RDB error.[0m
+[91mPlease make sure that Redis Queue runs @ redis://127.0.0.1:11000. Redis reported error: MISCONF Redis is configured to save RDB snapshots, but it's currently unable to persist to disk. Commands that may modify the data set are disabled, because this instance is configured to report errors during writes if RDB snapshotting fails (stop-writes-on-bgsave-error option). Please check the Redis logs for details about the RDB error.[0m
+[91mPlease make sure that Redis Queue runs @ redis://127.0.0.1:11000. Redis reported error: MISCONF Redis is configured to save RDB snapshots, but it's currently unable to persist to disk. Commands that may modify the data set are disabled, because this instance is configured to report errors during writes if RDB snapshotting fails (stop-writes-on-bgsave-error option). Please check the Redis logs for details about the RDB error.[0m
+2025-10-24 12:40:40,681 Worker rq:worker:b6d0cb58a98c4b33a40669d102307450 started with PID 35569, version 1.15.1
+2025-10-24 12:40:40,681 Subscribing to channel rq:pubsub:b6d0cb58a98c4b33a40669d102307450
+2025-10-24 12:40:40,683 *** Listening on home-shubham-frappe-bench:long, home-shubham-frappe-bench:default, home-shubham-frappe-bench:short...
+2025-10-24 12:40:40,693 Worker rq:worker:73069607783d409fb28b2bcc2f6f5553 started with PID 35568, version 1.15.1
+2025-10-24 12:40:40,693 Subscribing to channel rq:pubsub:73069607783d409fb28b2bcc2f6f5553
+2025-10-24 12:40:40,694 *** Listening on home-shubham-frappe-bench:short, home-shubham-frappe-bench:default...
+2025-10-24 12:41:41,817 Worker 73069607783d409fb28b2bcc2f6f5553 [PID 35568]: warm shut down requested
+2025-10-24 12:41:41,817 Worker b6d0cb58a98c4b33a40669d102307450 [PID 35569]: warm shut down requested
+2025-10-24 12:41:45,716 Worker rq:worker:cba124f0ce54455180db9519a89136f9 started with PID 36016, version 1.15.1
+2025-10-24 12:41:45,716 Subscribing to channel rq:pubsub:cba124f0ce54455180db9519a89136f9
+2025-10-24 12:41:45,717 *** Listening on home-shubham-frappe-bench:short, home-shubham-frappe-bench:default...
+2025-10-24 12:41:45,718 Worker rq:worker:ff7ee129848848e8a013e24320b1fff7 started with PID 36017, version 1.15.1
+2025-10-24 12:41:45,718 Cleaning registries for queue: home-shubham-frappe-bench:short
+2025-10-24 12:41:45,718 Subscribing to channel rq:pubsub:ff7ee129848848e8a013e24320b1fff7
+2025-10-24 12:41:45,719 Cleaning registries for queue: home-shubham-frappe-bench:default
+2025-10-24 12:41:45,719 *** Listening on home-shubham-frappe-bench:long, home-shubham-frappe-bench:default, home-shubham-frappe-bench:short...
+2025-10-24 12:41:45,720 Cleaning registries for queue: home-shubham-frappe-bench:long
+2025-10-24 12:56:06,764 Worker cba124f0ce54455180db9519a89136f9 [PID 36016]: warm shut down requested
+2025-10-24 12:56:06,763 Worker ff7ee129848848e8a013e24320b1fff7 [PID 36017]: warm shut down requested
+2025-10-24 12:56:06,790 Unsubscribing from channel rq:pubsub:cba124f0ce54455180db9519a89136f9
+2025-10-24 12:56:06,790 Unsubscribing from channel rq:pubsub:ff7ee129848848e8a013e24320b1fff7
+2025-10-24 12:56:09,064 Worker rq:worker:7cbbd323fac44f61bdb61c210367d791 started with PID 40129, version 1.15.1
+2025-10-24 12:56:09,064 Subscribing to channel rq:pubsub:7cbbd323fac44f61bdb61c210367d791
+2025-10-24 12:56:09,065 *** Listening on home-shubham-frappe-bench:short, home-shubham-frappe-bench:default...
+2025-10-24 12:56:09,065 Worker rq:worker:2d0b41d5ae524f7fb72512f19c5cc628 started with PID 40130, version 1.15.1
+2025-10-24 12:56:09,065 Subscribing to channel rq:pubsub:2d0b41d5ae524f7fb72512f19c5cc628
+2025-10-24 12:56:09,066 *** Listening on home-shubham-frappe-bench:long, home-shubham-frappe-bench:default, home-shubham-frappe-bench:short...
+2025-10-24 13:02:10,264 home-shubham-frappe-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'erpnext.projects.doctype.project.project.collect_project_stat..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::erpnext.projects.doctype.project.project.collect_project_status)
+2025-10-24 13:02:10,266 home-shubham-frappe-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'erpnext.projects.doctype.project.project.hourly_reminder'}, method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::erpnext.projects.doctype.project.project.hourly_reminder)
+2025-10-24 13:02:11,220 home-shubham-frappe-bench:default: Job OK (myerp.local::scheduled_job::erpnext.projects.doctype.project.project.collect_project_status)
+2025-10-24 13:02:11,221 Result is kept for 600 seconds
+2025-10-24 13:02:11,225 home-shubham-frappe-bench:default: Job OK (myerp.local::scheduled_job::erpnext.projects.doctype.project.project.hourly_reminder)
+2025-10-24 13:02:11,225 Result is kept for 600 seconds
+2025-10-24 13:02:11,229 home-shubham-frappe-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'erpnext.accounts.doctype.gl_entry.gl_entry.rename_gle_sle_doc..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::erpnext.accounts.doctype.gl_entry.gl_entry.rename_gle_sle_docs)
+2025-10-24 13:02:11,234 home-shubham-frappe-bench:long: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'erpnext.stock.doctype.repost_item_valuation.repost_item_valua..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::erpnext.stock.doctype.repost_item_valuation.repost_item_valuation.repost_entries)
+2025-10-24 13:02:11,539 home-shubham-frappe-bench:long: Job OK (myerp.local::scheduled_job::erpnext.stock.doctype.repost_item_valuation.repost_item_valuation.repost_entries)
+2025-10-24 13:02:11,539 Result is kept for 600 seconds
+2025-10-24 13:02:11,546 home-shubham-frappe-bench:long: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.desk.page.backups.backups.delete_downloadable_backups'..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::frappe.desk.page.backups.backups.delete_downloadable_backups)
+2025-10-24 13:02:11,558 home-shubham-frappe-bench:default: Job OK (myerp.local::scheduled_job::erpnext.accounts.doctype.gl_entry.gl_entry.rename_gle_sle_docs)
+2025-10-24 13:02:11,558 Result is kept for 600 seconds
+2025-10-24 13:02:11,565 home-shubham-frappe-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.utils.global_search.sync_global_search'}, method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::frappe.utils.global_search.sync_global_search)
+2025-10-24 13:02:11,846 home-shubham-frappe-bench:default: Job OK (myerp.local::scheduled_job::frappe.utils.global_search.sync_global_search)
+2025-10-24 13:02:11,846 Result is kept for 600 seconds
+2025-10-24 13:02:11,852 home-shubham-frappe-bench:long: Job OK (myerp.local::scheduled_job::frappe.desk.page.backups.backups.delete_downloadable_backups)
+2025-10-24 13:02:11,852 home-shubham-frappe-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.model.utils.link_count.update_link_count'}, method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::frappe.model.utils.link_count.update_link_count)
+2025-10-24 13:02:11,852 Result is kept for 600 seconds
+2025-10-24 13:02:11,857 home-shubham-frappe-bench:long: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.model.utils.user_settings.sync_user_settings'}, method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::frappe.model.utils.user_settings.sync_user_settings)
+2025-10-24 13:02:12,007 home-shubham-frappe-bench:long: Job OK (myerp.local::scheduled_job::frappe.model.utils.user_settings.sync_user_settings)
+2025-10-24 13:02:12,008 Result is kept for 600 seconds
+2025-10-24 13:02:12,009 home-shubham-frappe-bench:default: Job OK (myerp.local::scheduled_job::frappe.model.utils.link_count.update_link_count)
+2025-10-24 13:02:12,009 Result is kept for 600 seconds
+2025-10-24 13:02:12,015 home-shubham-frappe-bench:long: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'erpnext.utilities.bulk_transaction.retry'}, method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::erpnext.utilities.bulk_transaction.retry)
+2025-10-24 13:02:12,017 home-shubham-frappe-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.pulse.client.send_queued_events'}, method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::frappe.pulse.client.send_queued_events)
+2025-10-24 13:02:12,227 home-shubham-frappe-bench:default: Job OK (myerp.local::scheduled_job::frappe.pulse.client.send_queued_events)
+2025-10-24 13:02:12,227 Result is kept for 600 seconds
+2025-10-24 13:02:12,232 home-shubham-frappe-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.email.doctype.newsletter.newsletter.send_scheduled_ema..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::frappe.email.doctype.newsletter.newsletter.send_scheduled_email)
+2025-10-24 13:02:12,366 home-shubham-frappe-bench:long: Job OK (myerp.local::scheduled_job::erpnext.utilities.bulk_transaction.retry)
+2025-10-24 13:02:12,366 Result is kept for 600 seconds
+2025-10-24 13:02:12,373 home-shubham-frappe-bench:long: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.core.doctype.prepared_report.prepared_report.expire_st..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::frappe.core.doctype.prepared_report.prepared_report.expire_stalled_report)
+2025-10-24 13:02:12,490 home-shubham-frappe-bench:default: Job OK (myerp.local::scheduled_job::frappe.email.doctype.newsletter.newsletter.send_scheduled_email)
+2025-10-24 13:02:12,491 Result is kept for 600 seconds
+2025-10-24 13:02:12,498 home-shubham-frappe-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'erpnext.erpnext_integrations.doctype.plaid_settings.plaid_set..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::erpnext.erpnext_integrations.doctype.plaid_settings.plaid_settings.automatic_synchronization)
+2025-10-24 13:02:12,587 home-shubham-frappe-bench:long: Job OK (myerp.local::scheduled_job::frappe.core.doctype.prepared_report.prepared_report.expire_stalled_report)
+2025-10-24 13:02:12,588 Result is kept for 600 seconds
+2025-10-24 13:02:12,593 home-shubham-frappe-bench:long: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.twofactor.delete_all_barcodes_for_users'}, method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::frappe.twofactor.delete_all_barcodes_for_users)
+2025-10-24 13:02:12,735 home-shubham-frappe-bench:default: Job OK (myerp.local::scheduled_job::erpnext.erpnext_integrations.doctype.plaid_settings.plaid_settings.automatic_synchronization)
+2025-10-24 13:02:12,735 Result is kept for 600 seconds
+2025-10-24 13:02:12,742 home-shubham-frappe-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.deferred_insert.save_to_db'}, method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::frappe.deferred_insert.save_to_db)
+2025-10-24 13:02:12,773 home-shubham-frappe-bench:long: Job OK (myerp.local::scheduled_job::frappe.twofactor.delete_all_barcodes_for_users)
+2025-10-24 13:02:12,773 Result is kept for 600 seconds
+2025-10-24 13:02:12,780 home-shubham-frappe-bench:long: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.website.doctype.web_page.web_page.check_publish_status..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::frappe.website.doctype.web_page.web_page.check_publish_status)
+2025-10-24 13:02:12,900 home-shubham-frappe-bench:default: Job OK (myerp.local::scheduled_job::frappe.deferred_insert.save_to_db)
+2025-10-24 13:02:12,900 Result is kept for 600 seconds
+2025-10-24 13:02:12,906 home-shubham-frappe-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'erpnext.utilities.doctype.video.video.update_youtube_data'}, method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::erpnext.utilities.doctype.video.video.update_youtube_data)
+2025-10-24 13:02:13,013 home-shubham-frappe-bench:long: Job OK (myerp.local::scheduled_job::frappe.website.doctype.web_page.web_page.check_publish_status)
+2025-10-24 13:02:13,013 Result is kept for 600 seconds
+2025-10-24 13:02:13,019 home-shubham-frappe-bench:long: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.oauth.delete_oauth2_data'}, method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::frappe.oauth.delete_oauth2_data)
+2025-10-24 13:02:13,228 home-shubham-frappe-bench:default: Job OK (myerp.local::scheduled_job::erpnext.utilities.doctype.video.video.update_youtube_data)
+2025-10-24 13:02:13,228 home-shubham-frappe-bench:long: Job OK (myerp.local::scheduled_job::frappe.oauth.delete_oauth2_data)
+2025-10-24 13:02:13,229 Result is kept for 600 seconds
+2025-10-24 13:02:13,229 Result is kept for 600 seconds
+2025-10-24 13:02:13,238 home-shubham-frappe-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'erpnext.manufacturing.doctype.bom_update_log.bom_update_log.r..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::erpnext.manufacturing.doctype.bom_update_log.bom_update_log.resume_bom_cost_update_jobs)
+2025-10-24 13:02:13,238 home-shubham-frappe-bench:long: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.desk.form.document_follow.send_hourly_updates'}, method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::frappe.desk.form.document_follow.send_hourly_updates)
+2025-10-24 13:02:13,416 home-shubham-frappe-bench:long: Job OK (myerp.local::scheduled_job::frappe.desk.form.document_follow.send_hourly_updates)
+2025-10-24 13:02:13,416 Result is kept for 600 seconds
+2025-10-24 13:02:13,422 home-shubham-frappe-bench:long: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.website.doctype.personal_data_deletion_request.persona..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::frappe.website.doctype.personal_data_deletion_request.personal_data_deletion_request.process_data_deletion_request)
+2025-10-24 13:02:13,469 home-shubham-frappe-bench:default: Job OK (myerp.local::scheduled_job::erpnext.manufacturing.doctype.bom_update_log.bom_update_log.resume_bom_cost_update_jobs)
+2025-10-24 13:02:13,469 Result is kept for 600 seconds
+2025-10-24 13:02:13,478 home-shubham-frappe-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.email.queue.flush'}, method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::frappe.email.queue.flush)
+2025-10-24 13:02:13,685 home-shubham-frappe-bench:long: Job OK (myerp.local::scheduled_job::frappe.website.doctype.personal_data_deletion_request.personal_data_deletion_request.process_data_deletion_request)
+2025-10-24 13:02:13,685 Result is kept for 600 seconds
+2025-10-24 13:02:13,691 home-shubham-frappe-bench:long: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.desk.utils.delete_old_exported_report_files'}, method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::frappe.desk.utils.delete_old_exported_report_files)
+2025-10-24 13:02:13,787 home-shubham-frappe-bench:default: Job OK (myerp.local::scheduled_job::frappe.email.queue.flush)
+2025-10-24 13:02:13,787 Result is kept for 600 seconds
+2025-10-24 13:02:13,793 home-shubham-frappe-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.monitor.flush'}, method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::frappe.monitor.flush)
+2025-10-24 13:02:13,908 home-shubham-frappe-bench:long: Job OK (myerp.local::scheduled_job::frappe.desk.utils.delete_old_exported_report_files)
+2025-10-24 13:02:13,908 Result is kept for 600 seconds
+2025-10-24 13:02:13,915 home-shubham-frappe-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.integrations.doctype.google_calendar.google_calendar.s..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::frappe.integrations.doctype.google_calendar.google_calendar.sync)
+2025-10-24 13:02:13,917 home-shubham-frappe-bench:default: Job OK (myerp.local::scheduled_job::frappe.monitor.flush)
+2025-10-24 13:02:13,917 Result is kept for 600 seconds
+2025-10-24 13:02:13,923 home-shubham-frappe-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.email.doctype.email_account.email_account.notify_unrep..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::frappe.email.doctype.email_account.email_account.notify_unreplied)
+2025-10-24 13:02:14,147 home-shubham-frappe-bench:default: Job OK (myerp.local::scheduled_job::frappe.email.doctype.email_account.email_account.notify_unreplied)
+2025-10-24 13:02:14,147 Result is kept for 600 seconds
+2025-10-24 13:02:14,154 home-shubham-frappe-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'erpnext.projects.doctype.project.project.project_status_updat..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::erpnext.projects.doctype.project.project.project_status_update_reminder)
+2025-10-24 13:02:14,240 home-shubham-frappe-bench:default: Job OK (myerp.local::scheduled_job::frappe.integrations.doctype.google_calendar.google_calendar.sync)
+2025-10-24 13:02:14,241 Result is kept for 600 seconds
+2025-10-24 13:02:14,248 home-shubham-frappe-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.search.sqlite_search.build_index_if_not_exists'}, method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::frappe.search.sqlite_search.build_index_if_not_exists)
+2025-10-24 13:02:14,344 home-shubham-frappe-bench:default: Job OK (myerp.local::scheduled_job::erpnext.projects.doctype.project.project.project_status_update_reminder)
+2025-10-24 13:02:14,344 Result is kept for 600 seconds
+2025-10-24 13:02:14,351 home-shubham-frappe-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.email.queue.retry_sending_emails'}, method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::frappe.email.queue.retry_sending_emails)
+2025-10-24 13:02:14,401 home-shubham-frappe-bench:default: Job OK (myerp.local::scheduled_job::frappe.search.sqlite_search.build_index_if_not_exists)
+2025-10-24 13:02:14,402 Result is kept for 600 seconds
+2025-10-24 13:02:14,408 home-shubham-frappe-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.automation.doctype.reminder.reminder.send_reminders'}, method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::frappe.automation.doctype.reminder.reminder.send_reminders)
+2025-10-24 13:02:14,499 home-shubham-frappe-bench:default: Job OK (myerp.local::scheduled_job::frappe.email.queue.retry_sending_emails)
+2025-10-24 13:02:14,500 Result is kept for 600 seconds
+2025-10-24 13:02:14,506 home-shubham-frappe-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.email.doctype.email_account.email_account.pull'}, method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::frappe.email.doctype.email_account.email_account.pull)
+2025-10-24 13:02:14,610 home-shubham-frappe-bench:default: Job OK (myerp.local::scheduled_job::frappe.automation.doctype.reminder.reminder.send_reminders)
+2025-10-24 13:02:14,610 Result is kept for 600 seconds
+2025-10-24 13:02:14,677 home-shubham-frappe-bench:default: Job OK (myerp.local::scheduled_job::frappe.email.doctype.email_account.email_account.pull)
+2025-10-24 13:02:14,677 Result is kept for 600 seconds
+2025-10-24 13:08:10,886 home-shubham-frappe-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.integrations.doctype.google_calendar.google_calendar.s..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::frappe.integrations.doctype.google_calendar.google_calendar.sync)
+2025-10-24 13:08:10,894 home-shubham-frappe-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.monitor.flush'}, method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::frappe.monitor.flush)
+2025-10-24 13:08:11,028 home-shubham-frappe-bench:default: Job OK (myerp.local::scheduled_job::frappe.monitor.flush)
+2025-10-24 13:08:11,028 Result is kept for 600 seconds
+2025-10-24 13:08:11,034 Cleaning registries for queue: home-shubham-frappe-bench:short
+2025-10-24 13:08:11,036 Cleaning registries for queue: home-shubham-frappe-bench:default
+2025-10-24 13:08:11,040 home-shubham-frappe-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.email.queue.flush'}, method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::frappe.email.queue.flush)
+2025-10-24 13:08:11,128 home-shubham-frappe-bench:default: Job OK (myerp.local::scheduled_job::frappe.integrations.doctype.google_calendar.google_calendar.sync)
+2025-10-24 13:08:11,129 Result is kept for 600 seconds
+2025-10-24 13:08:11,134 Cleaning registries for queue: home-shubham-frappe-bench:long
+2025-10-24 13:08:11,137 home-shubham-frappe-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.email.queue.retry_sending_emails'}, method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::frappe.email.queue.retry_sending_emails)
+2025-10-24 13:08:11,241 home-shubham-frappe-bench:default: Job OK (myerp.local::scheduled_job::frappe.email.queue.flush)
+2025-10-24 13:08:11,242 Result is kept for 600 seconds
+2025-10-24 13:08:11,248 home-shubham-frappe-bench:default: Job OK (myerp.local::scheduled_job::frappe.email.queue.retry_sending_emails)
+2025-10-24 13:08:11,249 Result is kept for 600 seconds
+2025-10-24 13:10:10,971 home-shubham-frappe-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.email.queue.flush'}, method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::frappe.email.queue.flush)
+2025-10-24 13:10:10,976 home-shubham-frappe-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.monitor.flush'}, method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::frappe.monitor.flush)
+2025-10-24 13:10:11,111 home-shubham-frappe-bench:default: Job OK (myerp.local::scheduled_job::frappe.monitor.flush)
+2025-10-24 13:10:11,111 Result is kept for 600 seconds
+2025-10-24 13:10:11,118 home-shubham-frappe-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.email.doctype.email_account.email_account.pull'}, method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::frappe.email.doctype.email_account.email_account.pull)
+2025-10-24 13:10:11,193 home-shubham-frappe-bench:default: Job OK (myerp.local::scheduled_job::frappe.email.queue.flush)
+2025-10-24 13:10:11,193 Result is kept for 600 seconds
+2025-10-24 13:10:11,200 home-shubham-frappe-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.integrations.doctype.google_calendar.google_calendar.s..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::frappe.integrations.doctype.google_calendar.google_calendar.sync)
+2025-10-24 13:10:11,320 home-shubham-frappe-bench:default: Job OK (myerp.local::scheduled_job::frappe.email.doctype.email_account.email_account.pull)
+2025-10-24 13:10:11,320 Result is kept for 600 seconds
+2025-10-24 13:10:11,326 home-shubham-frappe-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.email.queue.retry_sending_emails'}, method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::frappe.email.queue.retry_sending_emails)
+2025-10-24 13:10:11,403 home-shubham-frappe-bench:default: Job OK (myerp.local::scheduled_job::frappe.integrations.doctype.google_calendar.google_calendar.sync)
+2025-10-24 13:10:11,403 Result is kept for 600 seconds
+2025-10-24 13:10:11,455 home-shubham-frappe-bench:default: Job OK (myerp.local::scheduled_job::frappe.email.queue.retry_sending_emails)
+2025-10-24 13:10:11,455 Result is kept for 600 seconds
+2025-10-24 13:21:11,181 home-shubham-frappe-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.automation.doctype.reminder.reminder.send_reminders'}, method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::frappe.automation.doctype.reminder.reminder.send_reminders)
+2025-10-24 13:21:11,184 home-shubham-frappe-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.deferred_insert.save_to_db'}, method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::frappe.deferred_insert.save_to_db)
+2025-10-24 13:21:11,466 home-shubham-frappe-bench:default: Job OK (myerp.local::scheduled_job::frappe.deferred_insert.save_to_db)
+2025-10-24 13:21:11,466 Result is kept for 600 seconds
+2025-10-24 13:21:11,472 home-shubham-frappe-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.integrations.doctype.google_calendar.google_calendar.s..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::frappe.integrations.doctype.google_calendar.google_calendar.sync)
+2025-10-24 13:21:11,477 home-shubham-frappe-bench:default: Job OK (myerp.local::scheduled_job::frappe.automation.doctype.reminder.reminder.send_reminders)
+2025-10-24 13:21:11,478 Result is kept for 600 seconds
+2025-10-24 13:21:11,485 home-shubham-frappe-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.search.sqlite_search.build_index_if_not_exists'}, method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::frappe.search.sqlite_search.build_index_if_not_exists)
+2025-10-24 13:21:11,630 home-shubham-frappe-bench:default: Job OK (myerp.local::scheduled_job::frappe.search.sqlite_search.build_index_if_not_exists)
+2025-10-24 13:21:11,630 Result is kept for 600 seconds
+2025-10-24 13:21:11,636 home-shubham-frappe-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'erpnext.manufacturing.doctype.bom_update_log.bom_update_log.r..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::erpnext.manufacturing.doctype.bom_update_log.bom_update_log.resume_bom_cost_update_jobs)
+2025-10-24 13:21:11,713 home-shubham-frappe-bench:default: Job OK (myerp.local::scheduled_job::frappe.integrations.doctype.google_calendar.google_calendar.sync)
+2025-10-24 13:21:11,714 Result is kept for 600 seconds
+2025-10-24 13:21:11,720 home-shubham-frappe-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.email.doctype.email_account.email_account.notify_unrep..., method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::frappe.email.doctype.email_account.email_account.notify_unreplied)
+2025-10-24 13:21:11,798 home-shubham-frappe-bench:default: Job OK (myerp.local::scheduled_job::erpnext.manufacturing.doctype.bom_update_log.bom_update_log.resume_bom_cost_update_jobs)
+2025-10-24 13:21:11,798 Result is kept for 600 seconds
+2025-10-24 13:21:11,805 home-shubham-frappe-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.monitor.flush'}, method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::frappe.monitor.flush)
+2025-10-24 13:21:11,900 home-shubham-frappe-bench:default: Job OK (myerp.local::scheduled_job::frappe.email.doctype.email_account.email_account.notify_unreplied)
+2025-10-24 13:21:11,901 Result is kept for 600 seconds
+2025-10-24 13:21:11,904 home-shubham-frappe-bench:default: Job OK (myerp.local::scheduled_job::frappe.monitor.flush)
+2025-10-24 13:21:11,904 Result is kept for 600 seconds
+2025-10-24 13:21:11,907 home-shubham-frappe-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.email.queue.retry_sending_emails'}, method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::frappe.email.queue.retry_sending_emails)
+2025-10-24 13:21:11,910 home-shubham-frappe-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.model.utils.link_count.update_link_count'}, method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::frappe.model.utils.link_count.update_link_count)
+2025-10-24 13:21:12,014 home-shubham-frappe-bench:default: Job OK (myerp.local::scheduled_job::frappe.email.queue.retry_sending_emails)
+2025-10-24 13:21:12,015 Result is kept for 600 seconds
+2025-10-24 13:21:12,020 home-shubham-frappe-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.email.doctype.email_account.email_account.pull'}, method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::frappe.email.doctype.email_account.email_account.pull)
+2025-10-24 13:21:12,054 home-shubham-frappe-bench:default: Job OK (myerp.local::scheduled_job::frappe.model.utils.link_count.update_link_count)
+2025-10-24 13:21:12,054 Result is kept for 600 seconds
+2025-10-24 13:21:12,060 home-shubham-frappe-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.email.queue.flush'}, method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::frappe.email.queue.flush)
+2025-10-24 13:21:12,202 home-shubham-frappe-bench:default: Job OK (myerp.local::scheduled_job::frappe.email.doctype.email_account.email_account.pull)
+2025-10-24 13:21:12,202 Result is kept for 600 seconds
+2025-10-24 13:21:12,208 home-shubham-frappe-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.pulse.client.send_queued_events'}, method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::frappe.pulse.client.send_queued_events)
+2025-10-24 13:21:12,279 home-shubham-frappe-bench:default: Job OK (myerp.local::scheduled_job::frappe.email.queue.flush)
+2025-10-24 13:21:12,279 Result is kept for 600 seconds
+2025-10-24 13:21:12,285 home-shubham-frappe-bench:default: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., kwargs={'job_type': 'frappe.utils.global_search.sync_global_search'}, method='frappe.core.doctype.scheduled_job_type.scheduled_job_type.run_scheduled_jo..., site='myerp.local', user='Administrator') (myerp.local::scheduled_job::frappe.utils.global_search.sync_global_search)
+2025-10-24 13:21:12,352 home-shubham-frappe-bench:default: Job OK (myerp.local::scheduled_job::frappe.pulse.client.send_queued_events)
+2025-10-24 13:21:12,352 Result is kept for 600 seconds
+2025-10-24 13:21:12,426 home-shubham-frappe-bench:default: Job OK (myerp.local::scheduled_job::frappe.utils.global_search.sync_global_search)
+2025-10-24 13:21:12,427 Result is kept for 600 seconds
+2025-10-24 13:34:42,483 Cleaning registries for queue: home-shubham-frappe-bench:long
+2025-10-24 13:34:42,486 Cleaning registries for queue: home-shubham-frappe-bench:default
+2025-10-24 13:34:42,488 Cleaning registries for queue: home-shubham-frappe-bench:short
+2025-10-24 13:53:30,015 Worker 2d0b41d5ae524f7fb72512f19c5cc628 [PID 40130]: warm shut down requested
+2025-10-24 13:53:30,015 Worker 7cbbd323fac44f61bdb61c210367d791 [PID 40129]: warm shut down requested
+2025-10-24 13:53:30,017 Unsubscribing from channel rq:pubsub:2d0b41d5ae524f7fb72512f19c5cc628
+2025-10-24 13:53:30,017 Unsubscribing from channel rq:pubsub:7cbbd323fac44f61bdb61c210367d791
+2025-10-24 13:53:31,021 Worker rq:worker:819d36e10d2f4443af6b6f998ffb7daa started with PID 57513, version 1.15.1
+2025-10-24 13:53:31,021 Subscribing to channel rq:pubsub:819d36e10d2f4443af6b6f998ffb7daa
+2025-10-24 13:53:31,023 *** Listening on home-shubham-frappe-bench:long, home-shubham-frappe-bench:default, home-shubham-frappe-bench:short...
+2025-10-24 13:53:31,023 Cleaning registries for queue: home-shubham-frappe-bench:long
+2025-10-24 13:53:31,025 Cleaning registries for queue: home-shubham-frappe-bench:default
+2025-10-24 13:53:31,026 Cleaning registries for queue: home-shubham-frappe-bench:short
+2025-10-24 13:53:31,038 Worker rq:worker:52e7c119c0a54d2b863c49c2fe7230f3 started with PID 57512, version 1.15.1
+2025-10-24 13:53:31,038 Subscribing to channel rq:pubsub:52e7c119c0a54d2b863c49c2fe7230f3
+2025-10-24 13:53:31,039 *** Listening on home-shubham-frappe-bench:short, home-shubham-frappe-bench:default...
+2025-10-24 13:58:02,977 Worker 52e7c119c0a54d2b863c49c2fe7230f3 [PID 57512]: warm shut down requested
+2025-10-24 13:58:02,977 Worker 819d36e10d2f4443af6b6f998ffb7daa [PID 57513]: warm shut down requested
+2025-10-24 13:58:02,978 Unsubscribing from channel rq:pubsub:52e7c119c0a54d2b863c49c2fe7230f3
+2025-10-24 13:58:02,978 Unsubscribing from channel rq:pubsub:819d36e10d2f4443af6b6f998ffb7daa
+2025-10-24 13:58:03,904 Worker rq:worker:9ed895adb9474839ab4b5026abae28b0 started with PID 58799, version 1.15.1
+2025-10-24 13:58:03,904 Subscribing to channel rq:pubsub:9ed895adb9474839ab4b5026abae28b0
+2025-10-24 13:58:03,905 *** Listening on home-shubham-frappe-bench:long, home-shubham-frappe-bench:default, home-shubham-frappe-bench:short...
+2025-10-24 13:58:03,913 Worker rq:worker:10eefeb8d90b46009722707c29f306ee started with PID 58798, version 1.15.1
+2025-10-24 13:58:03,913 Subscribing to channel rq:pubsub:10eefeb8d90b46009722707c29f306ee
+2025-10-24 13:58:03,914 *** Listening on home-shubham-frappe-bench:short, home-shubham-frappe-bench:default...
+2025-10-24 14:00:51,315 Worker 10eefeb8d90b46009722707c29f306ee [PID 58798]: warm shut down requested
+2025-10-24 14:00:51,315 Worker 9ed895adb9474839ab4b5026abae28b0 [PID 58799]: warm shut down requested
+2025-10-24 14:00:51,316 Unsubscribing from channel rq:pubsub:10eefeb8d90b46009722707c29f306ee
+2025-10-24 14:00:51,316 Unsubscribing from channel rq:pubsub:9ed895adb9474839ab4b5026abae28b0
+2025-10-24 14:00:52,271 Worker rq:worker:b1e7adc217e246a2a34c85a2414089d4 started with PID 59500, version 1.15.1
+2025-10-24 14:00:52,272 Subscribing to channel rq:pubsub:b1e7adc217e246a2a34c85a2414089d4
+2025-10-24 14:00:52,272 *** Listening on home-shubham-frappe-bench:long, home-shubham-frappe-bench:default, home-shubham-frappe-bench:short...
+2025-10-24 14:00:52,275 Worker rq:worker:99909811b8b247a7878260b15cb67149 started with PID 59499, version 1.15.1
+2025-10-24 14:00:52,275 Subscribing to channel rq:pubsub:99909811b8b247a7878260b15cb67149
+2025-10-24 14:00:52,276 *** Listening on home-shubham-frappe-bench:short, home-shubham-frappe-bench:default...
+2025-10-24 14:14:22,386 Cleaning registries for queue: home-shubham-frappe-bench:long
+2025-10-24 14:14:22,386 Cleaning registries for queue: home-shubham-frappe-bench:short
+2025-10-24 14:14:22,390 Cleaning registries for queue: home-shubham-frappe-bench:default
+2025-10-24 14:39:46,459 Worker 99909811b8b247a7878260b15cb67149 [PID 59499]: warm shut down requested
+2025-10-24 14:39:46,459 Worker b1e7adc217e246a2a34c85a2414089d4 [PID 59500]: warm shut down requested
+2025-10-24 14:39:46,464 Unsubscribing from channel rq:pubsub:99909811b8b247a7878260b15cb67149
+2025-10-24 14:39:46,464 Unsubscribing from channel rq:pubsub:b1e7adc217e246a2a34c85a2414089d4
+2025-10-24 14:39:56,165 Worker rq:worker:65bef129572c4f67b1a36816bb6be000 started with PID 71402, version 1.15.1
+2025-10-24 14:39:56,166 Subscribing to channel rq:pubsub:65bef129572c4f67b1a36816bb6be000
+2025-10-24 14:39:56,176 *** Listening on home-shubham-frappe-bench:short, home-shubham-frappe-bench:default, home-shubham-frappe-bench:long...
+2025-10-24 14:39:56,177 Cleaning registries for queue: home-shubham-frappe-bench:short
+2025-10-24 14:39:56,179 Cleaning registries for queue: home-shubham-frappe-bench:default
+2025-10-24 14:39:56,180 Cleaning registries for queue: home-shubham-frappe-bench:long
+2025-10-24 14:40:58,411 Worker 65bef129572c4f67b1a36816bb6be000 [PID 71402]: warm shut down requested
+2025-10-24 14:40:58,414 Unsubscribing from channel rq:pubsub:65bef129572c4f67b1a36816bb6be000
+2025-10-24 14:41:31,439 Worker rq:worker:7657d48da70643a0ac19dacd6b37bb32 started with PID 72408, version 1.15.1
+2025-10-24 14:41:31,439 Subscribing to channel rq:pubsub:7657d48da70643a0ac19dacd6b37bb32
+2025-10-24 14:41:31,440 *** Listening on home-shubham-frappe-bench:short, home-shubham-frappe-bench:default, home-shubham-frappe-bench:long...
+2025-10-24 14:42:03,804 Worker 7657d48da70643a0ac19dacd6b37bb32 [PID 72408]: warm shut down requested
+2025-10-24 14:42:03,813 Unsubscribing from channel rq:pubsub:7657d48da70643a0ac19dacd6b37bb32
+2025-10-24 14:42:07,178 Worker rq:worker:c73aeba77f2d4f709a8bbea801e0e7fe started with PID 72890, version 1.15.1
+2025-10-24 14:42:07,178 Subscribing to channel rq:pubsub:c73aeba77f2d4f709a8bbea801e0e7fe
+2025-10-24 14:42:07,180 *** Listening on home-shubham-frappe-bench:short, home-shubham-frappe-bench:default, home-shubham-frappe-bench:long...
+2025-10-24 14:43:13,358 Worker c73aeba77f2d4f709a8bbea801e0e7fe [PID 72890]: warm shut down requested
+2025-10-24 14:43:13,361 Unsubscribing from channel rq:pubsub:c73aeba77f2d4f709a8bbea801e0e7fe
+2025-10-24 14:46:47,541 Worker rq:worker:6b73b0add8af4bb88c67ca17b38f53d7 started with PID 74682, version 1.15.1
+2025-10-24 14:46:47,542 Subscribing to channel rq:pubsub:6b73b0add8af4bb88c67ca17b38f53d7
+2025-10-24 14:46:47,543 *** Listening on home-shubham-frappe-bench:short, home-shubham-frappe-bench:default, home-shubham-frappe-bench:long...
+2025-10-24 14:47:30,896 Worker 6b73b0add8af4bb88c67ca17b38f53d7 [PID 74682]: warm shut down requested
+2025-10-24 14:47:30,900 Unsubscribing from channel rq:pubsub:6b73b0add8af4bb88c67ca17b38f53d7
+2025-10-24 14:56:51,350 Worker rq:worker:0c1180324cde4c5491cb7d45c9745cf3 started with PID 78129, version 1.15.1
+2025-10-24 14:56:51,350 Subscribing to channel rq:pubsub:0c1180324cde4c5491cb7d45c9745cf3
+2025-10-24 14:56:51,368 *** Listening on home-shubham-frappe-bench:short, home-shubham-frappe-bench:default, home-shubham-frappe-bench:long...
+2025-10-24 14:56:51,368 Cleaning registries for queue: home-shubham-frappe-bench:short
+2025-10-24 14:56:51,370 Cleaning registries for queue: home-shubham-frappe-bench:default
+2025-10-24 14:56:51,371 Cleaning registries for queue: home-shubham-frappe-bench:long
+2025-10-24 15:01:27,617 Worker 0c1180324cde4c5491cb7d45c9745cf3 [PID 78129]: warm shut down requested
+2025-10-24 15:02:10,068 Worker rq:worker:21c97de7d809464f8cd6bbc58683a2a8 started with PID 80819, version 1.15.1
+2025-10-24 15:02:10,068 Subscribing to channel rq:pubsub:21c97de7d809464f8cd6bbc58683a2a8
+2025-10-24 15:02:10,069 *** Listening on home-shubham-frappe-bench:short, home-shubham-frappe-bench:default, home-shubham-frappe-bench:long...
+2025-10-24 15:02:37,022 Worker 21c97de7d809464f8cd6bbc58683a2a8 [PID 80819]: warm shut down requested
+2025-10-24 15:02:37,029 Unsubscribing from channel rq:pubsub:21c97de7d809464f8cd6bbc58683a2a8
+2025-10-24 15:02:51,721 Worker rq:worker:06e34bbba296419c835e6eb3f98963ea started with PID 81455, version 1.15.1
+2025-10-24 15:02:51,721 Subscribing to channel rq:pubsub:06e34bbba296419c835e6eb3f98963ea
+2025-10-24 15:02:51,722 *** Listening on home-shubham-frappe-bench:short, home-shubham-frappe-bench:default, home-shubham-frappe-bench:long...
+2025-10-24 15:03:39,489 Worker 06e34bbba296419c835e6eb3f98963ea [PID 81455]: warm shut down requested
+2025-10-24 15:03:39,495 Unsubscribing from channel rq:pubsub:06e34bbba296419c835e6eb3f98963ea
+2025-10-24 17:37:44,154 Worker rq:worker:328eef31ba894f5aa4f67e47040db69f started with PID 86454, version 1.15.1
+2025-10-24 17:37:44,155 Subscribing to channel rq:pubsub:328eef31ba894f5aa4f67e47040db69f
+2025-10-24 17:37:44,157 *** Listening on home-shubham-frappe-bench:short, home-shubham-frappe-bench:default, home-shubham-frappe-bench:long...
+2025-10-24 17:37:44,158 Cleaning registries for queue: home-shubham-frappe-bench:short
+2025-10-24 17:37:44,163 Cleaning registries for queue: home-shubham-frappe-bench:default
+2025-10-24 17:37:44,166 Cleaning registries for queue: home-shubham-frappe-bench:long
+2025-10-24 17:47:34,497 Worker 328eef31ba894f5aa4f67e47040db69f [PID 86454]: warm shut down requested
+2025-10-24 17:47:44,229 Worker rq:worker:a50b83df6b074ce6bc95fa45c6f725bd started with PID 90691, version 1.15.1
+2025-10-24 17:47:44,230 Subscribing to channel rq:pubsub:a50b83df6b074ce6bc95fa45c6f725bd
+2025-10-24 17:47:44,231 *** Listening on home-shubham-frappe-bench:short, home-shubham-frappe-bench:default, home-shubham-frappe-bench:long...
+2025-10-24 17:50:36,203 Worker a50b83df6b074ce6bc95fa45c6f725bd [PID 90691]: warm shut down requested
+2025-10-24 17:50:36,206 Unsubscribing from channel rq:pubsub:a50b83df6b074ce6bc95fa45c6f725bd
+2025-10-24 18:00:00,371 Worker rq:worker:809ccf50420445528da3a63596711e13 started with PID 95070, version 1.15.1
+2025-10-24 18:00:00,372 Subscribing to channel rq:pubsub:809ccf50420445528da3a63596711e13
+2025-10-24 18:00:00,373 *** Listening on home-shubham-frappe-bench:short, home-shubham-frappe-bench:default, home-shubham-frappe-bench:long...
+2025-10-24 18:00:00,374 Cleaning registries for queue: home-shubham-frappe-bench:short
+2025-10-24 18:00:00,375 Cleaning registries for queue: home-shubham-frappe-bench:default
+2025-10-24 18:00:00,376 Cleaning registries for queue: home-shubham-frappe-bench:long
+2025-10-24 18:00:58,664 Worker 809ccf50420445528da3a63596711e13 [PID 95070]: warm shut down requested
+2025-10-24 18:00:58,666 Unsubscribing from channel rq:pubsub:809ccf50420445528da3a63596711e13
+2025-10-24 18:01:18,429 Worker rq:worker:db1600e841ac42df96deedabcf9a195a started with PID 96210, version 1.15.1
+2025-10-24 18:01:18,429 Subscribing to channel rq:pubsub:db1600e841ac42df96deedabcf9a195a
+2025-10-24 18:01:18,430 *** Listening on home-shubham-frappe-bench:short, home-shubham-frappe-bench:default...
+2025-10-24 18:01:18,439 Worker rq:worker:04ecddcc463240bba052ad4ae7ae145a started with PID 96211, version 1.15.1
+2025-10-24 18:01:18,440 Subscribing to channel rq:pubsub:04ecddcc463240bba052ad4ae7ae145a
+2025-10-24 18:01:18,440 *** Listening on home-shubham-frappe-bench:long, home-shubham-frappe-bench:default, home-shubham-frappe-bench:short...
+2025-10-24 18:04:00,919 Worker 04ecddcc463240bba052ad4ae7ae145a [PID 96211]: warm shut down requested
+2025-10-24 18:04:00,919 Worker db1600e841ac42df96deedabcf9a195a [PID 96210]: warm shut down requested
+2025-10-24 18:04:00,920 Unsubscribing from channel rq:pubsub:db1600e841ac42df96deedabcf9a195a
+2025-10-24 18:04:00,920 Unsubscribing from channel rq:pubsub:04ecddcc463240bba052ad4ae7ae145a
+2025-10-24 18:04:03,399 Worker rq:worker:bab99de2cffe46bdaee8856eabf058bc started with PID 96947, version 1.15.1
+2025-10-24 18:04:03,400 Subscribing to channel rq:pubsub:bab99de2cffe46bdaee8856eabf058bc
+2025-10-24 18:04:03,402 *** Listening on home-shubham-frappe-bench:short, home-shubham-frappe-bench:default...
+2025-10-24 18:04:03,452 Worker rq:worker:39053afd9804453d88d2ab7ca4648211 started with PID 96948, version 1.15.1
+2025-10-24 18:04:03,453 Subscribing to channel rq:pubsub:39053afd9804453d88d2ab7ca4648211
+2025-10-24 18:04:03,454 *** Listening on home-shubham-frappe-bench:long, home-shubham-frappe-bench:default, home-shubham-frappe-bench:short...
+2025-10-24 18:05:08,395 Worker 39053afd9804453d88d2ab7ca4648211 [PID 96948]: warm shut down requested
+2025-10-24 18:05:08,396 Worker bab99de2cffe46bdaee8856eabf058bc [PID 96947]: warm shut down requested
+2025-10-24 18:05:08,397 Unsubscribing from channel rq:pubsub:bab99de2cffe46bdaee8856eabf058bc
+2025-10-24 18:05:08,397 Unsubscribing from channel rq:pubsub:39053afd9804453d88d2ab7ca4648211
+2025-10-24 18:05:11,682 Worker rq:worker:6982b53e042143eab5c3c959d51efb0d started with PID 97302, version 1.15.1
+2025-10-24 18:05:11,682 Subscribing to channel rq:pubsub:6982b53e042143eab5c3c959d51efb0d
+2025-10-24 18:05:11,683 *** Listening on home-shubham-frappe-bench:long, home-shubham-frappe-bench:default, home-shubham-frappe-bench:short...
+2025-10-24 18:05:11,697 Worker rq:worker:0a93beee22d649cbb3f9e7dd34f64bed started with PID 97301, version 1.15.1
+2025-10-24 18:05:11,698 Subscribing to channel rq:pubsub:0a93beee22d649cbb3f9e7dd34f64bed
+2025-10-24 18:05:11,698 *** Listening on home-shubham-frappe-bench:short, home-shubham-frappe-bench:default...
+2025-10-24 18:18:41,776 Cleaning registries for queue: home-shubham-frappe-bench:short
+2025-10-24 18:18:41,776 Cleaning registries for queue: home-shubham-frappe-bench:long
+2025-10-24 18:18:41,778 Cleaning registries for queue: home-shubham-frappe-bench:default
+2025-10-24 18:22:45,268 Worker rq:worker:5adfe21c5d0246c1b3b7e99dd7b64fe7 started with PID 446, version 1.15.1
+2025-10-24 18:22:45,269 Subscribing to channel rq:pubsub:5adfe21c5d0246c1b3b7e99dd7b64fe7
+2025-10-24 18:22:45,271 *** Listening on home-shubham-frappe-bench:long, home-shubham-frappe-bench:default, home-shubham-frappe-bench:short...
+2025-10-24 18:22:45,272 Cleaning registries for queue: home-shubham-frappe-bench:long
+2025-10-24 18:22:45,273 Worker rq:worker:d3e3392b7fb146d498dc749948f44e81 started with PID 441, version 1.15.1
+2025-10-24 18:22:45,273 Subscribing to channel rq:pubsub:d3e3392b7fb146d498dc749948f44e81
+2025-10-24 18:22:45,273 Cleaning registries for queue: home-shubham-frappe-bench:default
+2025-10-24 18:22:45,275 *** Listening on home-shubham-frappe-bench:short, home-shubham-frappe-bench:default...
+2025-10-24 18:22:45,275 Cleaning registries for queue: home-shubham-frappe-bench:short
+2025-10-24 18:26:57,155 Worker d3e3392b7fb146d498dc749948f44e81 [PID 441]: warm shut down requested
+2025-10-24 18:26:57,155 Worker 5adfe21c5d0246c1b3b7e99dd7b64fe7 [PID 446]: warm shut down requested
+2025-10-24 18:26:57,156 Unsubscribing from channel rq:pubsub:d3e3392b7fb146d498dc749948f44e81
+2025-10-24 18:26:57,163 Unsubscribing from channel rq:pubsub:5adfe21c5d0246c1b3b7e99dd7b64fe7
+2025-10-24 18:30:42,601 Worker rq:worker:1a61eb9fe11a405bbe41682b433d2095 started with PID 1154, version 1.15.1
+2025-10-24 18:30:42,602 Subscribing to channel rq:pubsub:1a61eb9fe11a405bbe41682b433d2095
+2025-10-24 18:30:42,603 *** Listening on home-shubham-frappe-bench:short, home-shubham-frappe-bench:default...
+2025-10-24 18:30:42,639 Worker rq:worker:f7553aebd68244bfb72ff1eeb660a25e started with PID 1155, version 1.15.1
+2025-10-24 18:30:42,639 Subscribing to channel rq:pubsub:f7553aebd68244bfb72ff1eeb660a25e
+2025-10-24 18:30:42,640 *** Listening on home-shubham-frappe-bench:long, home-shubham-frappe-bench:default, home-shubham-frappe-bench:short...
+2025-10-24 18:42:37,045 Cleaning registries for queue: home-shubham-frappe-bench:short
+2025-10-24 18:42:37,046 Cleaning registries for queue: home-shubham-frappe-bench:long
+2025-10-24 18:42:37,048 Cleaning registries for queue: home-shubham-frappe-bench:default
+2025-10-24 18:48:05,820 Worker 1a61eb9fe11a405bbe41682b433d2095 [PID 1154]: warm shut down requested
+2025-10-24 18:48:05,820 Worker f7553aebd68244bfb72ff1eeb660a25e [PID 1155]: warm shut down requested
+2025-10-24 18:48:05,821 Unsubscribing from channel rq:pubsub:f7553aebd68244bfb72ff1eeb660a25e
+2025-10-24 18:48:05,822 Unsubscribing from channel rq:pubsub:1a61eb9fe11a405bbe41682b433d2095
+2025-10-24 18:48:52,636 Worker rq:worker:84cabb817bf348a1bb0e875a32634f29 started with PID 2611, version 1.15.1
+2025-10-24 18:48:52,636 Subscribing to channel rq:pubsub:84cabb817bf348a1bb0e875a32634f29
+2025-10-24 18:48:52,637 *** Listening on home-shubham-frappe-bench:short, home-shubham-frappe-bench:default, home-shubham-frappe-bench:long...
+2025-10-24 18:48:52,637 Cleaning registries for queue: home-shubham-frappe-bench:short
+2025-10-24 18:48:52,638 Cleaning registries for queue: home-shubham-frappe-bench:default
+2025-10-24 18:48:52,639 Cleaning registries for queue: home-shubham-frappe-bench:long
+2025-10-24 18:48:59,775 Worker rq:worker:55987f9a19ec4c13bd891b9cbae6986c started with PID 2706, version 1.15.1
+2025-10-24 18:48:59,775 Subscribing to channel rq:pubsub:55987f9a19ec4c13bd891b9cbae6986c
+2025-10-24 18:48:59,777 *** Listening on home-shubham-frappe-bench:short, home-shubham-frappe-bench:default...
+2025-10-24 18:48:59,792 Worker rq:worker:e33547cd44cd401e88974c7857fd7530 started with PID 2707, version 1.15.1
+2025-10-24 18:48:59,792 Subscribing to channel rq:pubsub:e33547cd44cd401e88974c7857fd7530
+2025-10-24 18:48:59,793 *** Listening on home-shubham-frappe-bench:long, home-shubham-frappe-bench:default, home-shubham-frappe-bench:short...
+2025-10-24 18:52:18,187 Worker 84cabb817bf348a1bb0e875a32634f29 [PID 2611]: warm shut down requested
+2025-10-24 18:52:18,189 Unsubscribing from channel rq:pubsub:84cabb817bf348a1bb0e875a32634f29
+2025-10-24 18:54:01,975 Worker rq:worker:2a98071e015f4e41853ef2678c40eedb started with PID 3740, version 1.15.1
+2025-10-24 18:54:01,976 Subscribing to channel rq:pubsub:2a98071e015f4e41853ef2678c40eedb
+2025-10-24 18:54:01,977 *** Listening on home-shubham-frappe-bench:short, home-shubham-frappe-bench:default, home-shubham-frappe-bench:long...
+2025-10-24 18:54:02,275 Worker 2a98071e015f4e41853ef2678c40eedb [PID 3740]: warm shut down requested
+2025-10-24 18:54:02,276 Unsubscribing from channel rq:pubsub:2a98071e015f4e41853ef2678c40eedb
+2025-10-24 18:54:38,238 Worker rq:worker:d86f5924309840e0b5c4aa4d3980c802 started with PID 4057, version 1.15.1
+2025-10-24 18:54:38,238 Subscribing to channel rq:pubsub:d86f5924309840e0b5c4aa4d3980c802
+2025-10-24 18:54:38,239 *** Listening on home-shubham-frappe-bench:short, home-shubham-frappe-bench:default, home-shubham-frappe-bench:long...
+2025-10-24 18:54:38,550 Worker d86f5924309840e0b5c4aa4d3980c802 [PID 4057]: warm shut down requested
+2025-10-24 18:54:38,551 Unsubscribing from channel rq:pubsub:d86f5924309840e0b5c4aa4d3980c802
+2025-10-24 18:57:58,911 Worker 55987f9a19ec4c13bd891b9cbae6986c [PID 2706]: warm shut down requested
+2025-10-24 18:57:58,911 Worker e33547cd44cd401e88974c7857fd7530 [PID 2707]: warm shut down requested
+2025-10-24 18:59:02,829 Worker rq:worker:c09d2fb6d7494790bc5f88ebbd8cee08 started with PID 5188, version 1.15.1
+2025-10-24 18:59:02,830 Subscribing to channel rq:pubsub:c09d2fb6d7494790bc5f88ebbd8cee08
+2025-10-24 18:59:02,831 *** Listening on home-shubham-frappe-bench:long, home-shubham-frappe-bench:default, home-shubham-frappe-bench:short...
+2025-10-24 18:59:02,835 Worker rq:worker:32c4787a80454c5b8f9acc34d254ae6c started with PID 5187, version 1.15.1
+2025-10-24 18:59:02,835 Subscribing to channel rq:pubsub:32c4787a80454c5b8f9acc34d254ae6c
+2025-10-24 18:59:02,836 *** Listening on home-shubham-frappe-bench:short, home-shubham-frappe-bench:default...
+2025-10-24 19:04:50,830 Worker c09d2fb6d7494790bc5f88ebbd8cee08 [PID 5188]: warm shut down requested
+2025-10-24 19:04:50,831 Worker 32c4787a80454c5b8f9acc34d254ae6c [PID 5187]: warm shut down requested
+2025-10-24 19:04:50,838 Unsubscribing from channel rq:pubsub:32c4787a80454c5b8f9acc34d254ae6c
+2025-10-24 19:05:16,986 Worker rq:worker:52c22de8ed2c49bfbadb57771777f706 started with PID 6672, version 1.15.1
+2025-10-24 19:05:16,986 Subscribing to channel rq:pubsub:52c22de8ed2c49bfbadb57771777f706
+2025-10-24 19:05:16,987 *** Listening on home-shubham-frappe-bench:short, home-shubham-frappe-bench:default, home-shubham-frappe-bench:long...
+2025-10-24 19:05:16,988 Cleaning registries for queue: home-shubham-frappe-bench:short
+2025-10-24 19:05:16,990 Cleaning registries for queue: home-shubham-frappe-bench:default
+2025-10-24 19:05:16,992 Cleaning registries for queue: home-shubham-frappe-bench:long
+2025-10-24 19:05:33,659 Worker 52c22de8ed2c49bfbadb57771777f706 [PID 6672]: warm shut down requested
+2025-10-24 19:05:33,660 Unsubscribing from channel rq:pubsub:52c22de8ed2c49bfbadb57771777f706
+2025-10-24 19:06:14,604 Worker rq:worker:f6e609323cef4fd9aeb194fdb222cb40 started with PID 6981, version 1.15.1
+2025-10-24 19:06:14,605 Subscribing to channel rq:pubsub:f6e609323cef4fd9aeb194fdb222cb40
+2025-10-24 19:06:14,606 *** Listening on home-shubham-frappe-bench:long, home-shubham-frappe-bench:default, home-shubham-frappe-bench:short...
+2025-10-24 19:06:14,614 Worker rq:worker:362addbc8d7d451988885c8ed7546c2d started with PID 6980, version 1.15.1
+2025-10-24 19:06:14,614 Subscribing to channel rq:pubsub:362addbc8d7d451988885c8ed7546c2d
+2025-10-24 19:06:14,615 *** Listening on home-shubham-frappe-bench:short, home-shubham-frappe-bench:default...
+2025-10-24 19:06:27,071 Worker f6e609323cef4fd9aeb194fdb222cb40 [PID 6981]: warm shut down requested
+2025-10-24 19:06:27,088 Worker 362addbc8d7d451988885c8ed7546c2d [PID 6980]: warm shut down requested
+2025-10-24 19:07:13,688 Worker rq:worker:1e797445a6eb46c592986e5d8610114e started with PID 7475, version 1.15.1
+2025-10-24 19:07:13,688 Subscribing to channel rq:pubsub:1e797445a6eb46c592986e5d8610114e
+2025-10-24 19:07:13,690 *** Listening on home-shubham-frappe-bench:short, home-shubham-frappe-bench:default, home-shubham-frappe-bench:long...
+2025-10-24 19:07:23,703 Worker rq:worker:93c9e103b1a346f48dec81caae374a15 started with PID 7744, version 1.15.1
+2025-10-24 19:07:23,703 Subscribing to channel rq:pubsub:93c9e103b1a346f48dec81caae374a15
+2025-10-24 19:07:23,707 *** Listening on home-shubham-frappe-bench:short, home-shubham-frappe-bench:default...
+2025-10-24 19:07:23,723 Worker rq:worker:6d82440802d441cbad1b9cb5447d7fa6 started with PID 7745, version 1.15.1
+2025-10-24 19:07:23,723 Subscribing to channel rq:pubsub:6d82440802d441cbad1b9cb5447d7fa6
+2025-10-24 19:07:23,724 *** Listening on home-shubham-frappe-bench:long, home-shubham-frappe-bench:default, home-shubham-frappe-bench:short...
+2025-10-24 19:08:21,651 Worker 1e797445a6eb46c592986e5d8610114e [PID 7475]: warm shut down requested
+2025-10-24 19:08:21,661 Unsubscribing from channel rq:pubsub:1e797445a6eb46c592986e5d8610114e
+2025-10-24 19:09:41,347 Worker 93c9e103b1a346f48dec81caae374a15 [PID 7744]: warm shut down requested
+2025-10-24 19:09:41,355 Worker 6d82440802d441cbad1b9cb5447d7fa6 [PID 7745]: warm shut down requested
+2025-10-24 19:09:41,356 Unsubscribing from channel rq:pubsub:93c9e103b1a346f48dec81caae374a15
+2025-10-24 19:09:41,357 Unsubscribing from channel rq:pubsub:6d82440802d441cbad1b9cb5447d7fa6
+2025-10-24 19:10:34,671 Worker rq:worker:fdaa66d62b88432b879a0caa599225f0 started with PID 9174, version 1.15.1
+2025-10-24 19:10:34,671 Subscribing to channel rq:pubsub:fdaa66d62b88432b879a0caa599225f0
+2025-10-24 19:10:34,673 *** Listening on home-shubham-frappe-bench:long, home-shubham-frappe-bench:default, home-shubham-frappe-bench:short...
+2025-10-24 19:10:34,690 Worker rq:worker:f4fb62bdf3324cfc80515c344608ddfe started with PID 9173, version 1.15.1
+2025-10-24 19:10:34,690 Subscribing to channel rq:pubsub:f4fb62bdf3324cfc80515c344608ddfe
+2025-10-24 19:10:34,692 *** Listening on home-shubham-frappe-bench:short, home-shubham-frappe-bench:default...
+2025-10-24 19:53:55,930 Cleaning registries for queue: home-shubham-frappe-bench:short
+2025-10-24 19:53:55,930 Cleaning registries for queue: home-shubham-frappe-bench:long
+2025-10-24 19:53:55,934 Cleaning registries for queue: home-shubham-frappe-bench:default
+2025-10-24 23:50:55,091 Cleaning registries for queue: home-shubham-frappe-bench:short
+2025-10-24 23:50:55,091 Cleaning registries for queue: home-shubham-frappe-bench:long
+2025-10-24 23:50:55,094 Cleaning registries for queue: home-shubham-frappe-bench:default
+2025-10-25 05:29:20,867 Cleaning registries for queue: home-shubham-frappe-bench:short
+2025-10-25 05:29:20,867 Cleaning registries for queue: home-shubham-frappe-bench:long
+2025-10-25 05:29:20,869 Cleaning registries for queue: home-shubham-frappe-bench:default
+2025-10-25 05:59:54,392 Cleaning registries for queue: home-shubham-frappe-bench:short
+2025-10-25 05:59:54,392 Cleaning registries for queue: home-shubham-frappe-bench:long
+2025-10-25 05:59:54,398 Cleaning registries for queue: home-shubham-frappe-bench:default
+2025-10-25 06:13:21,879 Unsubscribing from channel rq:pubsub:fdaa66d62b88432b879a0caa599225f0
+2025-10-25 06:13:21,976 Unsubscribing from channel rq:pubsub:f4fb62bdf3324cfc80515c344608ddfe
+2025-10-25 06:13:23,632 Worker rq:worker:1cdd868a41dc48fd93536d85ad5132ae started with PID 13186, version 1.15.1
+2025-10-25 06:13:23,633 Subscribing to channel rq:pubsub:1cdd868a41dc48fd93536d85ad5132ae
+2025-10-25 06:13:23,634 *** Listening on home-shubham-frappe-bench:long, home-shubham-frappe-bench:default, home-shubham-frappe-bench:short...
+2025-10-25 06:13:24,200 Worker rq:worker:4b6829be7b6f4b2b81a31ad95c859830 started with PID 13189, version 1.15.1
+2025-10-25 06:13:24,200 Subscribing to channel rq:pubsub:4b6829be7b6f4b2b81a31ad95c859830
+2025-10-25 06:13:24,202 *** Listening on home-shubham-frappe-bench:short, home-shubham-frappe-bench:default...
+2025-10-25 06:30:26,753 Cleaning registries for queue: home-shubham-frappe-bench:long
+2025-10-25 06:30:26,764 Cleaning registries for queue: home-shubham-frappe-bench:default
+2025-10-25 06:30:26,767 Cleaning registries for queue: home-shubham-frappe-bench:short
+2025-10-25 06:37:09,017 Unsubscribing from channel rq:pubsub:1cdd868a41dc48fd93536d85ad5132ae
+2025-10-25 06:37:09,135 Unsubscribing from channel rq:pubsub:4b6829be7b6f4b2b81a31ad95c859830
+2025-10-25 06:37:10,636 Worker rq:worker:4cfe1be87080400d937ade2a5296c821 started with PID 15176, version 1.15.1
+2025-10-25 06:37:10,636 Subscribing to channel rq:pubsub:4cfe1be87080400d937ade2a5296c821
+2025-10-25 06:37:10,638 *** Listening on home-shubham-frappe-bench:long, home-shubham-frappe-bench:default, home-shubham-frappe-bench:short...
+2025-10-25 06:37:11,178 Worker rq:worker:6e308e57498e41c6a2daa62c902ff247 started with PID 15179, version 1.15.1
+2025-10-25 06:37:11,178 Subscribing to channel rq:pubsub:6e308e57498e41c6a2daa62c902ff247
+2025-10-25 06:37:11,179 *** Listening on home-shubham-frappe-bench:short, home-shubham-frappe-bench:default...
+2025-10-25 06:43:51,432 Unsubscribing from channel rq:pubsub:4cfe1be87080400d937ade2a5296c821
+2025-10-25 06:43:52,040 Unsubscribing from channel rq:pubsub:6e308e57498e41c6a2daa62c902ff247
+2025-10-25 06:43:53,348 Worker rq:worker:a516ec16d45c4445ba9e1d3220d586ba started with PID 16326, version 1.15.1
+2025-10-25 06:43:53,348 Subscribing to channel rq:pubsub:a516ec16d45c4445ba9e1d3220d586ba
+2025-10-25 06:43:53,349 *** Listening on home-shubham-frappe-bench:long, home-shubham-frappe-bench:default, home-shubham-frappe-bench:short...
+2025-10-25 06:43:53,856 Worker rq:worker:931b71e8e8594ee6aa395f96370f3061 started with PID 16329, version 1.15.1
+2025-10-25 06:43:53,856 Subscribing to channel rq:pubsub:931b71e8e8594ee6aa395f96370f3061
+2025-10-25 06:43:53,860 *** Listening on home-shubham-frappe-bench:short, home-shubham-frappe-bench:default...
+2025-10-25 06:50:34,030 Unsubscribing from channel rq:pubsub:a516ec16d45c4445ba9e1d3220d586ba
+2025-10-25 06:50:34,646 Unsubscribing from channel rq:pubsub:931b71e8e8594ee6aa395f96370f3061
+2025-10-25 06:50:35,617 Worker rq:worker:5279a71c484f4a4abdaff9e0ff61fb32 started with PID 17523, version 1.15.1
+2025-10-25 06:50:35,617 Subscribing to channel rq:pubsub:5279a71c484f4a4abdaff9e0ff61fb32
+2025-10-25 06:50:35,618 *** Listening on home-shubham-frappe-bench:long, home-shubham-frappe-bench:default, home-shubham-frappe-bench:short...
+2025-10-25 06:50:35,618 Cleaning registries for queue: home-shubham-frappe-bench:long
+2025-10-25 06:50:35,621 Cleaning registries for queue: home-shubham-frappe-bench:default
+2025-10-25 06:50:35,622 Cleaning registries for queue: home-shubham-frappe-bench:short
+2025-10-25 06:50:36,128 Worker rq:worker:105234fea9d24b73a2dad593de3da9af started with PID 17533, version 1.15.1
+2025-10-25 06:50:36,128 Subscribing to channel rq:pubsub:105234fea9d24b73a2dad593de3da9af
+2025-10-25 06:50:36,131 *** Listening on home-shubham-frappe-bench:short, home-shubham-frappe-bench:default...
