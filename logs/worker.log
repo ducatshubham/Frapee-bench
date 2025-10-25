@@ -500,3 +500,11 @@
 2025-10-25 06:50:36,128 Worker rq:worker:105234fea9d24b73a2dad593de3da9af started with PID 17533, version 1.15.1
 2025-10-25 06:50:36,128 Subscribing to channel rq:pubsub:105234fea9d24b73a2dad593de3da9af
 2025-10-25 06:50:36,131 *** Listening on home-shubham-frappe-bench:short, home-shubham-frappe-bench:default...
+2025-10-25 06:57:16,104 Unsubscribing from channel rq:pubsub:5279a71c484f4a4abdaff9e0ff61fb32
+2025-10-25 06:57:16,712 Unsubscribing from channel rq:pubsub:105234fea9d24b73a2dad593de3da9af
+2025-10-25 06:57:17,568 Worker rq:worker:77f23733e1494b29bd8f5a064f8ef272 started with PID 19288, version 1.15.1
+2025-10-25 06:57:17,568 Subscribing to channel rq:pubsub:77f23733e1494b29bd8f5a064f8ef272
+2025-10-25 06:57:17,569 *** Listening on home-shubham-frappe-bench:long, home-shubham-frappe-bench:default, home-shubham-frappe-bench:short...
+2025-10-25 06:57:18,165 Worker rq:worker:b6360f8c95504076807035c728290b5f started with PID 19298, version 1.15.1
+2025-10-25 06:57:18,165 Subscribing to channel rq:pubsub:b6360f8c95504076807035c728290b5f
+2025-10-25 06:57:18,166 *** Listening on home-shubham-frappe-bench:short, home-shubham-frappe-bench:default...
